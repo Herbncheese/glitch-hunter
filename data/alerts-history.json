@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-popular-1795950672000-2999turtlebeachrematchwi",
+    "fingerprint": "amazon|29.99|2999turtlebeachrematchwirelesscontrollersupermariostarnintendoswitch2supermarios",
+    "title": "$29.99: Turtle Beach Rematch Wireless Controller Super Mario Star Nintendo Switch 2, Super Mario Star at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 29.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch Lite at $29.99 < $175"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20433339-29-99-turtle-beach-rematch-wireless-controller-super-mario-star-nintendo-switch-2-super-mario-star-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20433339-29-99-turtle-beach-rematch-wireless-controller-super-mario-star-nintendo-switch-2-super-mario-star-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-11-29T18:38:52.915Z",
+    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1795967002000-hyperxflipcastusbdynamic",
+    "fingerprint": "amazon|152.00|hyperxflipcastusbdynamicmicrophonefor152freeshipping",
+    "title": "HyperX FlipCast USB Dynamic Microphone for $152 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Electronics",
+    "price": 152,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $152.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
+    "triggeredAt": "2026-11-29T18:38:52.915Z",
+    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1795956517000-funkopoptvbreakingbadjes",
+    "fingerprint": "amazon|7.49|funkopoptvbreakingbadjessepinkman749freeshippingwprimeoron35",
+    "title": "Funko POP! TV: Breaking Bad - Jesse Pinkman $7.49 + Free Shipping w/ Prime or on $35+",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 7.49,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $7.49 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20433627-funko-pop-tv-breaking-bad-jesse-pinkman-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20433627-funko-pop-tv-breaking-bad-jesse-pinkman-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-11-29T18:38:52.914Z",
+    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1795937582000-1799logitechg203wiredgam",
     "fingerprint": "amazon|17.99|1799logitechg203wiredgamingmouseforlaptopcomputer8000dpiblackatamazon",
     "title": "$17.99: Logitech G203 Wired Gaming Mouse for Laptop & Computer, 8,000 DPI - Black at Amazon",
@@ -1319,90 +1403,6 @@
     "sourceUrl": "https://computers.woot.com/offers/tryx-flova-white-mid-tower-atx-pc-case",
     "triggeredAt": "2026-11-24T20:22:26.138Z",
     "triggeredAtPT": "Nov 24, 2026, 12:22:26 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "woot-1795547852997-monolitht4auditionseries",
-    "fingerprint": "woot|89.99|monolitht4auditionseriestowerspeaker",
-    "title": "Monolith T4 Audition Series Tower Speaker",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Woot",
-    "price": 89.99,
-    "was": 199.99,
-    "discountPercent": 55,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Desktop (not an accessory) at $89.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://electronics.woot.com/offers/monolith-t4-audition-series-tower-speaker",
-    "sourceUrl": "https://electronics.woot.com/offers/monolith-t4-audition-series-tower-speaker",
-    "triggeredAt": "2026-11-24T20:22:26.138Z",
-    "triggeredAtPT": "Nov 24, 2026, 12:22:26 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1795538104000-googlenestwifipro6eaxe54",
-    "fingerprint": "bestbuy|70.00|googlenestwifipro6eaxe5400meshrouterfor70freeshipping",
-    "title": "Google Nest Wifi Pro 6E AXE5400 Mesh Router for $70 + free shipping",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "DealNews Computers",
-    "price": 70,
-    "was": 200,
-    "discountPercent": 65,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "65% off new tech with usual price $200.00 (≥ 65% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/Google-Nest-Wifi-Pro-6-E-AXE5400-Mesh-Router-for-70-free-shipping/22428179.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/Google-Nest-Wifi-Pro-6-E-AXE5400-Mesh-Router-for-70-free-shipping/22428179.html?iref=rss-c39",
-    "triggeredAt": "2026-11-24T20:22:26.138Z",
-    "triggeredAtPT": "Nov 24, 2026, 12:22:26 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795491940000-targetbfdealhirorokutv32",
-    "fingerprint": "target|69.99|targetbfdealhirorokutv32720phdsmarttvflatscreenledtelevisionwithrokutvanddolbyau",
-    "title": "TARGET BF DEAL! Hiro Roku TV 32\" 720p HD Smart TV Flat Screen LED Television with Roku TV and Dolby Audio for Streaming $69.99",
-    "retailer": "Target",
-    "store": "Target",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 69.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $69.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20383206-target-bf-deal-hiro-roku-tv-32-720p-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20383206-target-bf-deal-hiro-roku-tv-32-720p-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-24T09:44:50.463Z",
-    "triggeredAtPT": "Nov 24, 2026, 1:44:50 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
