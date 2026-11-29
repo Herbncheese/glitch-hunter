@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-laptop-1795937582000-1799logitechg203wiredgam",
+    "fingerprint": "amazon|17.99|1799logitechg203wiredgamingmouseforlaptopcomputer8000dpiblackatamazon",
+    "title": "$17.99: Logitech G203 Wired Gaming Mouse for Laptop & Computer, 8,000 DPI - Black at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 17.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $17.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-11-29T10:01:46.347Z",
+    "triggeredAtPT": "Nov 29, 2026, 2:01:46 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1795915368000-funkopoptvsnl50thmarykat",
     "fingerprint": "amazon|5.99|funkopoptvsnl50thmarykatherinegallaghersuperstarofficialcomedymerch599",
     "title": "Funko POP! TV: SNL 50th - Mary Katherine Gallagher (Superstar) | Official Comedy Merch $5.99",
@@ -1373,34 +1401,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20383206-target-bf-deal-hiro-roku-tv-32-720p-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20383206-target-bf-deal-hiro-roku-tv-32-720p-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming-69-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-24T09:44:50.463Z",
-    "triggeredAtPT": "Nov 24, 2026, 1:44:50 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795491930000-topvisionsoundbarfortv50",
-    "fingerprint": "walmart|24.99|topvisionsoundbarfortv50wbluetooth54soundbarwithsubwoofer3dsurroundsoundsystemwi",
-    "title": "TOPVISION Sound Bar for TV, 50W Bluetooth 5.4 Soundbar with Subwoofer, 3D Surround Sound System with Optical/AUX/RCA/USB $24.99",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 24.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $24.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20383200-topvision-sound-bar-for-tv-50w-bluetooth-5-4-soundbar-with-subwoofer-3d-surround-sound-system-with-optical-aux-rca-usb-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20383200-topvision-sound-bar-for-tv-50w-bluetooth-5-4-soundbar-with-subwoofer-3d-surround-sound-system-with-optical-aux-rca-usb-24-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-11-24T09:44:50.463Z",
     "triggeredAtPT": "Nov 24, 2026, 1:44:50 AM PST",
     "discordStatus": "no-webhook"
