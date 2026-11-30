@@ -1,5 +1,89 @@
 [
   {
+    "id": "dealnews-computers-1796067609000-edifierg1000iirgbcompact",
+    "fingerprint": "amazon|48.00|edifierg1000iirgbcompactgamingdesktopspeakersfor48freeshipping",
+    "title": "Edifier G1000 II RGB Compact Gaming Desktop Speakers for $48 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Computers",
+    "price": 48,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $48.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Edifier-G1000-II-RGB-Compact-Gaming-Desktop-Speakers-for-48-free-shipping/22450519.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/Edifier-G1000-II-RGB-Compact-Gaming-Desktop-Speakers-for-48-free-shipping/22450519.html?iref=rss-c39",
+    "triggeredAt": "2026-11-30T22:25:45.495Z",
+    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1796068926000-sennheiserrs120wonearwir",
+    "fingerprint": "amazon|100.00|sennheiserrs120wonearwirelessheadphonesforcrystalcleartvlisteningfor100freeshipp",
+    "title": "Sennheiser RS 120-W On-Ear Wireless Headphones for Crystal-Clear TV Listening for $100 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Electronics",
+    "price": 100,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $100.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/Sennheiser/Sennheiser-RS-120-W-On-Ear-Wireless-Headphones-for-Crystal-Clear-TV-Listening-with-3-Sound-Modes/409784.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/products/Sennheiser/Sennheiser-RS-120-W-On-Ear-Wireless-Headphones-for-Crystal-Clear-TV-Listening-with-3-Sound-Modes/409784.html?iref=rss-c142",
+    "triggeredAt": "2026-11-30T22:25:45.495Z",
+    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796074731000-thelegendofzeldatearsoft",
+    "fingerprint": "woot|41.60|thelegendofzeldatearsofthekingdomnintendoswitch4160morefreeshwprime",
+    "title": "The Legend of Zelda: Tears of the Kingdom (Nintendo Switch) $41.60 & More + Free S&H w/ Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 41.6,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $41.60 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20440035-41-59-the-legend-of-zelda-tears-of-the-kingdom-more-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20440035-41-59-the-legend-of-zelda-tears-of-the-kingdom-more-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-11-30T22:25:45.495Z",
+    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "9to5toys-1796022703000-nintendoswitch2dropsto45",
     "fingerprint": "amazon|459.00|nintendoswitch2dropsto459forcybermondaybutthisdealmightbeevenbetter",
     "title": "Nintendo Switch 2 drops to $459 for Cyber Monday, but this deal might be even better",
@@ -1319,90 +1403,6 @@
     "sourceUrl": "https://www.dealnews.com/onn-43-1080-p-Smart-TV-for-89-free-shipping/22430796.html?iref=rss-c142",
     "triggeredAt": "2026-11-25T13:29:01.899Z",
     "triggeredAtPT": "Nov 25, 2026, 5:29:01 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795605541000-persona5royalstandardedi",
-    "fingerprint": "amazon|24.90|persona5royalstandardeditionnintendoswitch2490",
-    "title": "Persona 5 Royal: Standard Edition (Nintendo Switch) $24.90",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 24.9,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $24.90 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20392896-persona-5-royal-standard-edition-nintendo-switch-24-88-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20392896-persona-5-royal-standard-edition-nintendo-switch-24-88-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-25T13:29:01.899Z",
-    "triggeredAtPT": "Nov 25, 2026, 5:29:01 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1795612717000-residentevilrequiemforsw",
-    "fingerprint": "amazon|40.00|residentevilrequiemforswitch2at43offisakillerblackfridayweekdeal",
-    "title": "Resident Evil Requiem for Switch 2 at 43% off is a killer Black Friday Week deal",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 40,
-    "was": 70,
-    "discountPercent": 43,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $40.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/25/resident-evil-requiem-nintendo-switch-2/",
-    "sourceUrl": "https://9to5toys.com/2026/11/25/resident-evil-requiem-nintendo-switch-2/",
-    "triggeredAt": "2026-11-25T13:29:01.899Z",
-    "triggeredAtPT": "Nov 25, 2026, 5:29:01 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795564999000-edifierm60compactdesktop",
-    "fingerprint": "bestbuy|149.99|edifierm60compactdesktop20bluetoothspeakers3colors14999variousstores",
-    "title": "Edifier M60 Compact Desktop 2.0 Bluetooth Speakers (3 colors) - $149.99 @ Various Stores",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 149.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Desktop (not an accessory) at $149.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20390547-edifier-m60-compact-desktop-2-0-bluetooth-speakers-3-colors-149-99-various-stores?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20390547-edifier-m60-compact-desktop-2-0-bluetooth-speakers-3-colors-149-99-various-stores?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-25T07:23:54.166Z",
-    "triggeredAtPT": "Nov 24, 2026, 11:23:54 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
