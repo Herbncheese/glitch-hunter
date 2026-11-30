@@ -1,5 +1,61 @@
 [
   {
+    "id": "9to5toys-1796022703000-nintendoswitch2dropsto45",
+    "fingerprint": "amazon|459.00|nintendoswitch2dropsto459forcybermondaybutthisdealmightbeevenbetter",
+    "title": "Nintendo Switch 2 drops to $459 for Cyber Monday, but this deal might be even better",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "9to5Toys",
+    "price": 459,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $459.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/11/29/nintendo-switch-2-cyber-monday-deals/",
+    "sourceUrl": "https://9to5toys.com/2026/11/29/nintendo-switch-2-cyber-monday-deals/",
+    "triggeredAt": "2026-11-30T09:05:49.729Z",
+    "triggeredAtPT": "Nov 30, 2026, 1:05:49 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "9to5toys-1796014458000-thisswitch2gamingpillowb",
+    "fingerprint": "lowes|80.00|thisswitch2gamingpillowbundlemightbethecoziestholidaygiftfornintendofansnowatits",
+    "title": "This Switch 2 gaming pillow bundle might be the coziest holiday gift for Nintendo fans – now at its lowest price for Cyber Monday",
+    "retailer": "Lowe's",
+    "store": "Lowe's",
+    "sourceChannel": "9to5Toys",
+    "price": 80,
+    "was": 100,
+    "discountPercent": 20,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $80.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/11/29/gaming-pillow-basecase-switch-2-bundle/",
+    "sourceUrl": "https://9to5toys.com/2026/11/29/gaming-pillow-basecase-switch-2-bundle/",
+    "triggeredAt": "2026-11-30T09:05:49.729Z",
+    "triggeredAtPT": "Nov 30, 2026, 1:05:49 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1795991242000-pdpafterglowwirelessrgbg",
     "fingerprint": "amazon|24.99|pdpafterglowwirelessrgbgamingcontrollerfornintendoswitchswitch2translucent2499fr",
     "title": "Pdp Afterglow Wireless RGB Gaming Controller for Nintendo Switch & Switch 2 (Translucent) $24.99 + Free Shipping w/ Prime or on $35+",
@@ -1347,62 +1403,6 @@
     "sourceUrl": "https://slickdeals.net/f/20390547-edifier-m60-compact-desktop-2-0-bluetooth-speakers-3-colors-149-99-various-stores?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-11-25T07:23:54.166Z",
     "triggeredAtPT": "Nov 24, 2026, 11:23:54 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795380366000-philipshueplaygradientst",
-    "fingerprint": "bestbuy|112.49|philipshueplaygradientstriplightprofor85tvs11249freeshipping",
-    "title": "Philips Hue Play Gradient Strip Light Pro for 85\" TVs $112.49 + Free Shipping",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 112.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "85\" TV at $112.49 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20371620-philips-hue-play-gradient-strip-light-pro-for-85-tvs-112-49-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20371620-philips-hue-play-gradient-strip-light-pro-for-85-tvs-112-49-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-25T03:36:40.862Z",
-    "triggeredAtPT": "Nov 24, 2026, 7:36:40 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1795550364000-tcl40q3cr1080pqledsmartt",
-    "fingerprint": "bestbuy|100.00|tcl40q3cr1080pqledsmarttvwithrokufor100freeshipping",
-    "title": "TCL 40\" Q3CR 1080p QLED Smart TV with Roku for $100 + free shipping",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "DealNews Electronics",
-    "price": 100,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $100.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/TCL/TCL-40-Q3-CR-1080-p-QLED-Smart-TV-with-Roku/553153.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/TCL/TCL-40-Q3-CR-1080-p-QLED-Smart-TV-with-Roku/553153.html?iref=rss-c142",
-    "triggeredAt": "2026-11-24T20:22:26.138Z",
-    "triggeredAtPT": "Nov 24, 2026, 12:22:26 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
