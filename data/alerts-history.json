@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-tv-1796164363000-32insigniaf40series1080p",
+    "fingerprint": "amazon|69.99|32insigniaf40series1080pfullhddirectledsmartfiretv6999amazonbestbuy",
+    "title": "32\" Insignia F40 Series 1080P Full HD Direct LED Smart Fire TV $69.99 @Amazon/Best buy",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 69.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $69.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20457063-32-insignia-f40-series-1080p-full-hd-direct-led-smart-fire-tv-69-99-amazon-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20457063-32-insignia-f40-series-1080p-full-hd-direct-led-smart-fire-tv-69-99-amazon-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-02T08:49:30.781Z",
+    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1796201076000-thementalistthecompletes",
+    "fingerprint": "apple|14.99|thementalistthecompleteseries2008digitalhdtvshow1499viaappletv",
+    "title": "The Mentalist: The Complete Series (2008) (Digital HD TV Show) $14.99 via AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 14.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $14.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20459304-the-mentalist-the-complete-series-2008-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20459304-the-mentalist-the-complete-series-2008-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-02T08:49:30.781Z",
+    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796200109000-angelthecompleteseries19",
+    "fingerprint": "apple|13.00|angelthecompleteseries1999digitalsdtvshow13",
+    "title": "Angel: The Complete Series (1999) (Digital SD TV Show) $13",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 13,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $13.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20456253-apple-tv-has-angel-the-complete-series-digital-on-sale-for-12-99-reg-19-99-matching-its-all-time-low-price?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20456253-apple-tv-has-angel-the-complete-series-digital-on-sale-for-12-99-reg-19-99-matching-its-all-time-low-price?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-02T08:49:30.780Z",
+    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1796115429000-2488persona3reloadlaunch",
     "fingerprint": "amazon|24.88|2488persona3reloadlauncheditiongamekeycardnintendoswitch2atamazon",
     "title": "$24.88* | Persona 3 Reload: Launch Edition Game-Key Card (Nintendo Switch 2) at Amazon",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://www.dealnews.com/products/Anker/Anker-Nano-13-in-1-Laptop-Docking-Station/563969.html?iref=rss-c39",
     "triggeredAt": "2026-11-26T04:24:34.806Z",
     "triggeredAtPT": "Nov 25, 2026, 8:24:34 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795663664000-3499ultimea22chtvsoundba",
-    "fingerprint": "walmart|34.99|3499ultimea22chtvsoundbarbuiltindualsubwooferbluetooth53hdmiarcatwalmartcom",
-    "title": "$34.99: ULTIMEA 2.2ch TV Soundbar, Built-in Dual Subwoofer, Bluetooth 5.3, HDMI ARC at Walmart.com",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 34.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $34.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20400447-34-99-ultimea-2-2ch-tv-soundbar-built-in-dual-subwoofer-bluetooth-5-3-hdmi-arc-at-walmart-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20400447-34-99-ultimea-2-2ch-tv-soundbar-built-in-dual-subwoofer-bluetooth-5-3-hdmi-arc-at-walmart-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T04:24:34.806Z",
-    "triggeredAtPT": "Nov 25, 2026, 8:24:34 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795665876000-43hiro1080pfullhdsmartro",
-    "fingerprint": "target|80.00|43hiro1080pfullhdsmartrokutv80freesh",
-    "title": "43\" Hiro 1080p Full HD Smart Roku TV $80 + Free S&H",
-    "retailer": "Target",
-    "store": "Target",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 80,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $80.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20329446-80-76-red-card-target-11-22-29-hiro-roku-tv-43-1080p-full-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20329446-80-76-red-card-target-11-22-29-hiro-roku-tv-43-1080p-full-hd-smart-tv-flat-screen-led-television-with-roku-tv-and-dolby-audio-for-streaming?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T04:24:34.806Z",
-    "triggeredAtPT": "Nov 25, 2026, 8:24:34 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1795617702000-ollratvledbacklightwithc",
-    "fingerprint": "amazon|47.00|ollratvledbacklightwithcamerafor40to50tvsfor47freeshipping",
-    "title": "Ollra TV LED Backlight with Camera for 40\" to 50\" TVs for $47 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Electronics",
-    "price": 47,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $47.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/Ollra-TV-LED-Backlight-with-Camera-for-40-to-50-TVs-for-47-free-shipping/22431029.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/Ollra-TV-LED-Backlight-with-Camera-for-40-to-50-TVs-for-47-free-shipping/22431029.html?iref=rss-c142",
-    "triggeredAt": "2026-11-25T22:41:22.035Z",
-    "triggeredAtPT": "Nov 25, 2026, 2:41:22 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
