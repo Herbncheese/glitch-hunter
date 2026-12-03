@@ -1,5 +1,201 @@
 [
   {
+    "id": "dealnews-computers-1796221112000-logitechbrio1001080pwebc",
+    "fingerprint": "amazon|24.00|logitechbrio1001080pwebcamfor24freeshippingwprime",
+    "title": "Logitech Brio 100 1080p Webcam for $24 + free shipping w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Computers",
+    "price": 24,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $24.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/Logitech/Logitech-Brio-100-1080-p-Webcam/498041.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/products/Logitech/Logitech-Brio-100-1080-p-Webcam/498041.html?iref=rss-c39",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "9to5toys-1796292969000-raredealdropsofficialnin",
+    "fingerprint": "amazon|72.00|raredealdropsofficialnintendoswitch2procontrollerdownto72mightselloutquick",
+    "title": "Rare deal drops official Nintendo Switch 2 Pro Controller down to $72 (Might sell out quick)",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "9to5Toys",
+    "price": 72,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $72.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/12/03/rare-deal-official-nintendo-switch-2-pro-controller/",
+    "sourceUrl": "https://9to5toys.com/2026/12/03/rare-deal-official-nintendo-switch-2-pro-controller/",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1796244956000-2packmcfarlanetoysdcmult",
+    "fingerprint": "bestbuy|29.99|2packmcfarlanetoysdcmultiverse71batman69robinclassictvseriesactionfigurecollecto",
+    "title": "2-Pack McFarlane Toys DC Multiverse 7.1\" Batman & 6.9\" Robin Classic TV Series Action Figure (Collector Edition #5) $29.99 + Free Store Pickup at Best Buy",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 29.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $29.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20463294-2-pack-mcfarlane-toys-dc-multiverse-7-1-batman-6-9-robin-classic-tv-series-action-figure-collector-edition-5-29-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20463294-2-pack-mcfarlane-toys-dc-multiverse-7-1-batman-6-9-robin-classic-tv-series-action-figure-collector-edition-5-29-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1796284882000-gothamthecompleteseries2",
+    "fingerprint": "apple|14.99|gothamthecompleteseries2014digitalhdtvshow1499viaappletv",
+    "title": "Gotham: The Complete Series (2014) (Digital HD TV Show) $14.99 via AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 14.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $14.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20466090-gotham-the-complete-series-2014-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20466090-gotham-the-complete-series-2014-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796285127000-papermariothethousandyea",
+    "fingerprint": "woot|36.00|papermariothethousandyeardoornintendoswitch36freeshwamazonprime",
+    "title": "Paper Mario: The Thousand-Year Door (Nintendo Switch) $36 + Free S&H w/ Amazon Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 36,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $36.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20460489-35-99-paper-mario-the-thousand-year-door-nintendo-switch-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20460489-35-99-paper-mario-the-thousand-year-door-nintendo-switch-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796285080000-mcfarlanedcmultiverse71b",
+    "fingerprint": "bestbuy|30.00|mcfarlanedcmultiverse71batman69robinactionfiguresetclassictv30freesh",
+    "title": "McFarlane: DC Multiverse 7.1\" Batman & 6.9\" Robin Action Figure Set (Classic TV) $30 + Free S&H",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $30.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20463294-2-pack-mcfarlane-toys-dc-multiverse-7-1-batman-6-9-robin-classic-tv-series-action-figure-collector-edition-5-29-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20463294-2-pack-mcfarlane-toys-dc-multiverse-7-1-batman-6-9-robin-classic-tv-series-action-figure-collector-edition-5-29-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1796237173000-tagryk08aitranslationear",
+    "fingerprint": "amazon|50.00|tagryk08aitranslationearbudsfor50freeshippingwprime",
+    "title": "Tagry K08 AI Translation Earbuds for $50 + free shipping w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Electronics",
+    "price": 50,
+    "was": 230,
+    "discountPercent": 78,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "78% off a marked usual price of $230.00 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Tagry-K08-AI-Translation-Earbuds-for-50-free-shipping-w-Prime/22459141.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/Tagry-K08-AI-Translation-Earbuds-for-50-free-shipping-w-Prime/22459141.html?iref=rss-c142",
+    "triggeredAt": "2026-12-03T10:44:47.186Z",
+    "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1796164363000-32insigniaf40series1080p",
     "fingerprint": "amazon|69.99|32insigniaf40series1080pfullhddirectledsmartfiretv6999amazonbestbuy",
     "title": "32\" Insignia F40 Series 1080P Full HD Direct LED Smart Fire TV $69.99 @Amazon/Best buy",
@@ -1201,202 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20406873-7-49-funko-pop-tv-breaking-bad-heisenberg-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-11-26T22:57:39.001Z",
     "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795725910000-kanusurfgirlsreesebeachs",
-    "fingerprint": "amazon|6.24|kanusurfgirlsreesebeachsportonepieceswimsuittinasize16624atamazon",
-    "title": "Kanu Surf Girls' Reese Beach Sport One-Piece Swimsuit, Tina, Size 16 $6.24 at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 6.24,
-    "was": 26.99,
-    "discountPercent": 77,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "kids",
-        "label": "Kids Watch",
-        "reason": "Kids/baby/girls item, 77% off a marked usual price of $26.99"
-      }
-    ],
-    "ruleLabels": [
-      "Kids Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20408415-kanu-surf-girls-reese-beach-sport-one-piece-swimsuit-tina-size-16-6-24-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20408415-kanu-surf-girls-reese-beach-sport-one-piece-swimsuit-tina-size-16-6-24-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T22:57:39.001Z",
-    "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1795722594000-hp14laptopquadcoreintelc",
-    "fingerprint": "amazon|305.15|hp14laptopquadcoreintelcpuwindows11pro30515forprimemembersatamazon",
-    "title": "HP 14\" Laptop, Quad-Core Intel CPU, Windows 11 Pro $305.15 for Prime Members at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 305.15,
-    "was": 999,
-    "discountPercent": 69,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "69% off new tech with usual price $999.00 (≥ 65% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20407971-hp-14-laptop-quad-core-intel-cpu-windows-11-pro-305-15-for-prime-members-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20407971-hp-14-laptop-quad-core-intel-cpu-windows-11-pro-305-15-for-prime-members-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T22:57:39.001Z",
-    "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795694397000-preorder2999raymanlegend",
-    "fingerprint": "amazon|29.99|preorder2999raymanlegendsretoldlauncheditionnintendoswitch2atamazon",
-    "title": "[Pre-order] $29.99: Rayman Legends Retold - Launch Edition - Nintendo Switch 2 at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 29.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $29.99 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20403558-pre-order-29-99-rayman-legends-retold-launch-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20403558-pre-order-29-99-rayman-legends-retold-launch-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T14:08:46.159Z",
-    "triggeredAtPT": "Nov 26, 2026, 6:08:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795694989000-metalgearsolidmastercoll",
-    "fingerprint": "bestbuy|30.00|metalgearsolidmastercollectionvol2seriesxps5switch230freesh",
-    "title": "Metal Gear Solid: Master Collection Vol.2 (Series X, PS5, Switch 2) $30 + Free S/H",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $30.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20402271-metal-gear-solid-master-collection-vol-2-series-x-ps5-switch-2-30-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20402271-metal-gear-solid-master-collection-vol-2-series-x-ps5-switch-2-30-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T14:08:46.159Z",
-    "triggeredAtPT": "Nov 26, 2026, 6:08:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795672862000-bestbuyinsgina43f504kled",
-    "fingerprint": "bestbuy|90.00|bestbuyinsgina43f504kledsmarttv90",
-    "title": "BEST BUY Insgina 43\" F50 4k LED Smart TV $90",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 90,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $90.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20401443-best-buy-insgina-43-f50-4k-led-smart-tv-90?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20401443-best-buy-insgina-43-f50-4k-led-smart-tv-90?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T14:08:46.159Z",
-    "triggeredAtPT": "Nov 26, 2026, 6:08:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1795681985000-samsungs512gbp9switch2ex",
-    "fingerprint": "amazon|93.00|samsungs512gbp9switch2expressmicrosdcardhitslowestsincepricehikesat93nearly50off",
-    "title": "Samsung’s 512GB P9 Switch 2 Express microSD card hits lowest since price hikes at $93 (Nearly 50% off)",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 93,
-    "was": 186,
-    "discountPercent": 50,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $93.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/26/samsung-512gb-p9-switch-2-express-microsd-card-hits-lowest-since-price-hikes-2/",
-    "sourceUrl": "https://9to5toys.com/2026/11/26/samsung-512gb-p9-switch-2-express-microsd-card-hits-lowest-since-price-hikes-2/",
-    "triggeredAt": "2026-11-26T14:08:46.159Z",
-    "triggeredAtPT": "Nov 26, 2026, 6:08:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1795653366000-ankernano13in1laptopdock",
-    "fingerprint": "amazon|100.00|ankernano13in1laptopdockingstationfor100freeshipping",
-    "title": "Anker Nano 13-in-1 Laptop Docking Station for $100 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Computers",
-    "price": 100,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $100.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Anker/Anker-Nano-13-in-1-Laptop-Docking-Station/563969.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/products/Anker/Anker-Nano-13-in-1-Laptop-Docking-Station/563969.html?iref=rss-c39",
-    "triggeredAt": "2026-11-26T04:24:34.806Z",
-    "triggeredAtPT": "Nov 25, 2026, 8:24:34 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
