@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-popular-1796375680000-mlbtheshow26nintendoswit",
+    "fingerprint": "bestbuy|20.00|mlbtheshow26nintendoswitch20freeshipping",
+    "title": "MLB The Show 26 (Nintendo Switch) $20 + Free Shipping",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 20,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $20.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20473515-mlb-the-show-26-nintendo-switch-20-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20473515-mlb-the-show-26-nintendo-switch-20-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-04T16:02:13.231Z",
+    "triggeredAtPT": "Dec 4, 2026, 8:02:13 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796397309000-acera7404kwebcam30freesh",
+    "fingerprint": "amazon|30.00|acera7404kwebcam30freesh",
+    "title": "Acer A740 4K Webcam $30 + Free S&H",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $30.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20411220-acer-a740-4k-webcam-detachable-magnetic-mount-dual-ai-noise-canceling-mic-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20411220-acer-a740-4k-webcam-detachable-magnetic-mount-dual-ai-noise-canceling-mic-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-04T16:02:13.231Z",
+    "triggeredAtPT": "Dec 4, 2026, 8:02:13 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1796350159000-ac1828spaceadventurecobr",
     "fingerprint": "amazon|18.28|ac1828spaceadventurecobratheawakeningnintendoswitchatamazon",
     "title": "[AC] $18.28: Space Adventure Cobra: The Awakening - Nintendo Switch at Amazon",
@@ -1339,62 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20412138-rocketfish-extending-and-tilting-tv-wall-mount-for-most-50-100-in-tvs-black-104-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20412138-rocketfish-extending-and-tilting-tv-wall-mount-for-most-50-100-in-tvs-black-104-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T14:27:07.318Z",
-    "triggeredAtPT": "Nov 27, 2026, 6:27:07 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1795777111000-alienwareaw2726dl271440p",
-    "fingerprint": "amazon|150.00|alienwareaw2726dl271440phdr280hzipsgamingmonitorfor150freeshipping",
-    "title": "Alienware AW2726DL 27\" 1440p HDR 280Hz IPS Gaming Monitor for $150 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Computers",
-    "price": 150,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $150.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Alienware/Alienware-AW2726-DL-27-1440-p-HDR-280-Hz-IPS-Gaming-Monitor/564783.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/products/Alienware/Alienware-AW2726-DL-27-1440-p-HDR-280-Hz-IPS-Gaming-Monitor/564783.html?iref=rss-c39",
-    "triggeredAt": "2026-11-27T14:27:07.318Z",
-    "triggeredAtPT": "Nov 27, 2026, 6:27:07 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795786106000-xenobladechroniclesdefin",
-    "fingerprint": "walmart|7.00|xenobladechroniclesdefinitiveeditionupgradepacknintendoswitch2digital7",
-    "title": "Xenoblade Chronicles: Definitive Edition Upgrade Pack (Nintendo Switch 2 Digital) $7",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 7,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $7.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20411745-xenoblade-chronicles-definitive-edition-upgrade-pack-nintendo-switch-2-digital-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20411745-xenoblade-chronicles-definitive-edition-upgrade-pack-nintendo-switch-2-digital-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-11-27T14:27:07.318Z",
     "triggeredAtPT": "Nov 27, 2026, 6:27:07 AM PST",
     "discordStatus": "no-webhook"
