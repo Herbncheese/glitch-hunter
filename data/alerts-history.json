@@ -1,5 +1,117 @@
 [
   {
+    "id": "sd-popular-1796350159000-ac1828spaceadventurecobr",
+    "fingerprint": "amazon|18.28|ac1828spaceadventurecobratheawakeningnintendoswitchatamazon",
+    "title": "[AC] $18.28: Space Adventure Cobra: The Awakening - Nintendo Switch at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 18.28,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $18.28 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20471172-ac-18-28-space-adventure-cobra-the-awakening-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20471172-ac-18-28-space-adventure-cobra-the-awakening-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-04T07:16:14.068Z",
+    "triggeredAtPT": "Dec 3, 2026, 11:16:14 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1796327000000-mainstays3piecefoldingru",
+    "fingerprint": "walmart|22.97|mainstays3piecefoldingrubberwoodtvtraytablesetwstoragerackblack2297freeshippingw",
+    "title": "Mainstays 3-Piece Folding Rubberwood TV Tray Table Set w/ Storage Rack (Black) $22.97 + Free Shipping w/ Walmart+ or on $35+",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 22.97,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $22.97 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20469390-mainstays-3-piece-folding-rubberwood-tv-tray-table-set-w-storage-rack-black-22-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20469390-mainstays-3-piece-folding-rubberwood-tv-tray-table-set-w-storage-rack-black-22-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-04T07:16:14.068Z",
+    "triggeredAtPT": "Dec 3, 2026, 11:16:14 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1796326047000-gnmnv7activenoisecancell",
+    "fingerprint": "amazon|40.00|gnmnv7activenoisecancellingwirelessearbudswearhooksfor40freeshipping",
+    "title": "GNMN V7 Active Noise Cancelling Wireless Earbuds w/ Earhooks for $40 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Electronics",
+    "price": 40,
+    "was": 180,
+    "discountPercent": 78,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "78% off a marked usual price of $180.00 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/GNMN/GNMN-V7-Active-Noise-Cancelling-Wireless-Earbuds-w-Earhooks/567857.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/products/GNMN/GNMN-V7-Active-Noise-Cancelling-Wireless-Earbuds-w-Earhooks/567857.html?iref=rss-c142",
+    "triggeredAt": "2026-12-04T07:16:14.068Z",
+    "triggeredAtPT": "Dec 3, 2026, 11:16:14 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-computers-1796312576000-miniprojectorwwifiblueto",
+    "fingerprint": "walmart|60.00|miniprojectorwwifibluetoothand1080pinputfor60freeshipping",
+    "title": "Mini Projector w/ WiFi, Bluetooth, and 1080P Input for $60 + free shipping",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "DealNews Computers",
+    "price": 60,
+    "was": 299.99,
+    "discountPercent": 80,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "80% off a marked usual price of $299.99 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Mini-Projector-w-Wi-Fi-Bluetooth-and-1080-P-Input-for-60-free-shipping/22462478.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/Mini-Projector-w-Wi-Fi-Bluetooth-and-1080-P-Input-for-60-free-shipping/22462478.html?iref=rss-c39",
+    "triggeredAt": "2026-12-04T07:16:14.068Z",
+    "triggeredAtPT": "Dec 3, 2026, 11:16:14 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "dealnews-computers-1796221112000-logitechbrio1001080pwebc",
     "fingerprint": "amazon|24.00|logitechbrio1001080pwebcamfor24freeshippingwprime",
     "title": "Logitech Brio 100 1080p Webcam for $24 + free shipping w/ Prime",
@@ -1285,118 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20411745-xenoblade-chronicles-definitive-edition-upgrade-pack-nintendo-switch-2-digital-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-11-27T14:27:07.318Z",
     "triggeredAtPT": "Nov 27, 2026, 6:27:07 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795751681000-selectwalmartstoresresid",
-    "fingerprint": "walmart|30.00|selectwalmartstoresresidentevilrequiemnintendoswitch230",
-    "title": "Select Walmart Stores: Resident Evil Requiem (Nintendo Switch 2) $30",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $30.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20407332-switch-2-gkc-resident-evil-requiem-30-ymmv-regional?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20407332-switch-2-gkc-resident-evil-requiem-30-ymmv-regional?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T04:49:43.220Z",
-    "triggeredAtPT": "Nov 26, 2026, 8:49:43 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795717997000-749funkopoptvspongebobsq",
-    "fingerprint": "amazon|7.49|749funkopoptvspongebobsquarepants25thdoodlebobatamazon",
-    "title": "$7.49 | Funko POP! TV: Spongebob Squarepants 25th - DoodleBob at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 7.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $7.49 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20407365-7-49-funko-pop-tv-spongebob-squarepants-25th-doodlebob-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20407365-7-49-funko-pop-tv-spongebob-squarepants-25th-doodlebob-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T22:57:39.001Z",
-    "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1795725354000-40fsamazonmnn1561080ppor",
-    "fingerprint": "amazon|40.00|40fsamazonmnn1561080pportablemonitoripsusbchdmigamingscreenforlaptop",
-    "title": "$40 FS AMAZON MNN 15.6\" 1080P Portable Monitor IPS USB-C HDMI Gaming Screen for Laptop",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 40,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $40.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20408340-40-fs-amazon-mnn-15-6-1080p-portable-monitor-ips-usb-c-hdmi-gaming-screen-for-laptop?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20408340-40-fs-amazon-mnn-15-6-1080p-portable-monitor-ips-usb-c-hdmi-gaming-screen-for-laptop?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T22:57:39.001Z",
-    "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795714545000-749funkopoptvbreakingbad",
-    "fingerprint": "amazon|7.49|749funkopoptvbreakingbadheisenbergatamazon",
-    "title": "$7.49 | Funko POP! TV: Breaking Bad - Heisenberg at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 7.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $7.49 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20406873-7-49-funko-pop-tv-breaking-bad-heisenberg-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20406873-7-49-funko-pop-tv-breaking-bad-heisenberg-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-26T22:57:39.001Z",
-    "triggeredAtPT": "Nov 26, 2026, 2:57:39 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
