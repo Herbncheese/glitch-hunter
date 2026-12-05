@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1796442644000-horisplitpadcompactattac",
+    "fingerprint": "woot|28.00|horisplitpadcompactattachmentcontrollersetfornintendoswitch28freeshwprime",
+    "title": "Hori Split Pad Compact Attachment Controller Set for Nintendo Switch $28 + Free S&H w/ Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 28,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $28.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20476338-hori-split-pad-compact-attachment-controller-set-for-nintendo-switch-28-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20476338-hori-split-pad-compact-attachment-controller-set-for-nintendo-switch-28-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-05T04:16:48.384Z",
+    "triggeredAtPT": "Dec 4, 2026, 8:16:48 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1796375680000-mlbtheshow26nintendoswit",
     "fingerprint": "bestbuy|20.00|mlbtheshow26nintendoswitch20freeshipping",
     "title": "MLB The Show 26 (Nintendo Switch) $20 + Free Shipping",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://9to5toys.com/2026/11/27/amazon-fire-tv-stick-4k-bf/",
     "triggeredAt": "2026-11-27T22:51:16.772Z",
     "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795759918000-rocketfishextendingandti",
-    "fingerprint": "bestbuy|104.99|rocketfishextendingandtiltingtvwallmountformost50100intvsblack10499bestbuycom",
-    "title": "Rocketfish™ - Extending and Tilting TV Wall Mount for Most 50–100 in. TVs - Black $104.99 Bestbuy.com",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 104.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "100\" TV at $104.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20412138-rocketfish-extending-and-tilting-tv-wall-mount-for-most-50-100-in-tvs-black-104-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20412138-rocketfish-extending-and-tilting-tv-wall-mount-for-most-50-100-in-tvs-black-104-99-bestbuy-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T14:27:07.318Z",
-    "triggeredAtPT": "Nov 27, 2026, 6:27:07 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
