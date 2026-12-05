@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1796472114000-metaphorrefantaziostanda",
+    "fingerprint": "amazon|30.00|metaphorrefantaziostandardlauncheditionnintendoswitch230",
+    "title": "Metaphor: ReFantazio: Standard Launch Edition (Nintendo Switch 2) $30",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $30.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20473392-29-99-metaphor-refantazio-standard-launch-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20473392-29-99-metaphor-refantazio-standard-launch-edition-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-05T13:28:25.505Z",
+    "triggeredAtPT": "Dec 5, 2026, 5:28:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1796442644000-horisplitpadcompactattac",
     "fingerprint": "woot|28.00|horisplitpadcompactattachmentcontrollersetfornintendoswitch28freeshwprime",
     "title": "Hori Split Pad Compact Attachment Controller Set for Nintendo Switch $28 + Free S&H w/ Prime",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://electronics.woot.com/offers/muddy-matrix-2-0-cellular-trail-camera-w-solar-panel",
     "sourceUrl": "https://electronics.woot.com/offers/muddy-matrix-2-0-cellular-trail-camera-w-solar-panel",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1795799278000-newappletv4kcosts300buty",
-    "fingerprint": "amazon|300.00|newappletv4kcosts300butyoucanspend280lesswithamazonslatestfiretv4kstick67off",
-    "title": "New Apple TV 4K costs $300, but you can spend $280 less with Amazon’s latest Fire TV 4K Stick (67% off)",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 300,
-    "was": 909.09,
-    "discountPercent": 67,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "67% off new tech with usual price $909.09 (≥ 65% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/27/amazon-fire-tv-stick-4k-bf/",
-    "sourceUrl": "https://9to5toys.com/2026/11/27/amazon-fire-tv-stick-4k-bf/",
     "triggeredAt": "2026-11-27T22:51:16.772Z",
     "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
     "discordStatus": "no-webhook"
