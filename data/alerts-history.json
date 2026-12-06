@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-popular-1796545266000-ac1508therogueprinceofpe",
+    "fingerprint": "amazon|15.08|ac1508therogueprinceofpersianintendoswitch2atamazon",
+    "title": "[AC] $15.08 | The Rogue Prince of Persia (Nintendo Switch 2) at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 15.08,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $15.08 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20485719-ac-15-08-the-rogue-prince-of-persia-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20485719-ac-15-08-the-rogue-prince-of-persia-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-06T10:47:33.257Z",
+    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1796541497000-ymmvonn43class1080pfhdsm",
+    "fingerprint": "walmart|89.00|ymmvonn43class1080pfhdsmarttvpoweredbyvizio43s3vsb189",
+    "title": "YMMV, onn 43\" Class 1080P FHD Smart TV Powered by VIZIO, 43S3VSB1 $89",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 89,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $89.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20485392-ymmv-onn-43-class-1080p-fhd-smart-tv-powered-by-vizio-43s3vsb1-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20485392-ymmv-onn-43-class-1080p-fhd-smart-tv-powered-by-vizio-43s3vsb1-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-06T10:47:33.257Z",
+    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-monitor-1796545349000-11999lenovolegionloq27fh",
+    "fingerprint": "amazon|119.99|11999lenovolegionloq27fhd200hzgamingmonitorwithfreesyncpremiumatamazon",
+    "title": "$119.99: Lenovo Legion LOQ 27\" FHD 200Hz Gaming Monitor with FreeSync Premium at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals monitor search",
+    "price": 119.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $119.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20485731-119-99-lenovo-legion-loq-27-fhd-200hz-gaming-monitor-with-freesync-premium-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20485731-119-99-lenovo-legion-loq-27-fhd-200hz-gaming-monitor-with-freesync-premium-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-06T10:47:33.257Z",
+    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1796472114000-metaphorrefantaziostanda",
     "fingerprint": "amazon|30.00|metaphorrefantaziostandardlauncheditionnintendoswitch230",
     "title": "Metaphor: ReFantazio: Standard Launch Edition (Nintendo Switch 2) $30",
@@ -1311,90 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20420424-41-99-mcfarlane-toys-dc-direct-batman-classic-tv-series-cowl-replica-1-1-scale-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20420424-41-99-mcfarlane-toys-dc-direct-batman-classic-tv-series-cowl-replica-1-1-scale-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795815734000-superbombermancollection",
-    "fingerprint": "bestbuy|30.00|superbombermancollectionnintendoswitch30freesh",
-    "title": "Super Bomberman Collection (Nintendo Switch) $30 + Free S&H",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $30.00 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20415372-super-bomberman-collection-nintendo-switch-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20415372-super-bomberman-collection-nintendo-switch-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795815267000-starwarsoutlawsgoldediti",
-    "fingerprint": "walmart|15.00|starwarsoutlawsgoldeditionswitch2gamekeycard15",
-    "title": "Star Wars Outlaws Gold Edition (Switch 2, Game-Key Card) $15",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 15,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $15.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20416746-star-wars-outlaws-gold-edition-nintendo-switch-2-15-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20416746-star-wars-outlaws-gold-edition-nintendo-switch-2-15-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "woot-1795797014262-muddymatrix20cellulartra",
-    "fingerprint": "woot|64.99|muddymatrix20cellulartrailcamerawsolarpanel",
-    "title": "Muddy Matrix 2.0 Cellular Trail Camera w/ Solar Panel",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Woot",
-    "price": 64.99,
-    "was": 297.99,
-    "discountPercent": 78,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "78% off a marked usual price of $297.99 (≥ 70% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://electronics.woot.com/offers/muddy-matrix-2-0-cellular-trail-camera-w-solar-panel",
-    "sourceUrl": "https://electronics.woot.com/offers/muddy-matrix-2-0-cellular-trail-camera-w-solar-panel",
     "triggeredAt": "2026-11-27T22:51:16.772Z",
     "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
     "discordStatus": "no-webhook"
