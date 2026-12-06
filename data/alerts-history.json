@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1796568318000-funkopoptvsnl50thmarykat",
+    "fingerprint": "amazon|5.97|funkopoptvsnl50thmarykatherinegallaghersuperstar597freeshippingwprimeoron35",
+    "title": "Funko POP! TV: SNL 50th - Mary Katherine Gallagher (Superstar) $5.97 + Free Shipping w/ Prime or on $35+",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 5.97,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $5.97 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20486847-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-5-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20486847-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-5-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-06T18:55:46.797Z",
+    "triggeredAtPT": "Dec 6, 2026, 10:55:46 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1796545266000-ac1508therogueprinceofpe",
     "fingerprint": "amazon|15.08|ac1508therogueprinceofpersianintendoswitch2atamazon",
     "title": "[AC] $15.08 | The Rogue Prince of Persia (Nintendo Switch 2) at Amazon",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://www.dealnews.com/products/Insignia/Insignia-NS-40-F402-NA28-40-1080-p-Fire-TV/543640.html?iref=rss-c142",
     "sourceUrl": "https://www.dealnews.com/products/Insignia/Insignia-NS-40-F402-NA28-40-1080-p-Fire-TV/543640.html?iref=rss-c142",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795807775000-4199mcfarlanetoysdcdirec",
-    "fingerprint": "amazon|41.99|4199mcfarlanetoysdcdirectbatmanclassictvseriescowlreplica11scaleatamazon",
-    "title": "$41.99* | McFarlane Toys DC Direct Batman Classic TV Series Cowl Replica (1:1 Scale) at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 41.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $41.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20420424-41-99-mcfarlane-toys-dc-direct-batman-classic-tv-series-cowl-replica-1-1-scale-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20420424-41-99-mcfarlane-toys-dc-direct-batman-classic-tv-series-cowl-replica-1-1-scale-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-11-27T22:51:16.772Z",
     "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
     "discordStatus": "no-webhook"
