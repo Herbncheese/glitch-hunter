@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1796586423000-rokutvsmartminiprojector",
+    "fingerprint": "bestbuy|99.99|rokutvsmartminiprojectork200b999967off",
+    "title": "Roku TV Smart Mini Projector (K200-B) – $99.99 (67% Off)",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 99.99,
+    "was": 303,
+    "discountPercent": 67,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "67% off new tech with usual price $303.00 (≥ 65% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20487999-roku-tv-smart-mini-projector-k200-b-99-99-67-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20487999-roku-tv-smart-mini-projector-k200-b-99-99-67-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-07T00:53:25.898Z",
+    "triggeredAtPT": "Dec 6, 2026, 4:53:25 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1796568318000-funkopoptvsnl50thmarykat",
     "fingerprint": "amazon|5.97|funkopoptvsnl50thmarykatherinegallaghersuperstar597freeshippingwprimeoron35",
     "title": "Funko POP! TV: SNL 50th - Mary Katherine Gallagher (Superstar) $5.97 + Free Shipping w/ Prime or on $35+",
@@ -1368,34 +1396,6 @@
     "directBuyUrl": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
     "sourceUrl": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
     "triggeredAt": "2026-11-27T22:51:16.773Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1795802269000-insignians40f402na284010",
-    "fingerprint": "amazon|75.00|insignians40f402na28401080pfiretvfor75freeshipping",
-    "title": "Insignia NS-40F402NA28 40\" 1080p Fire TV for $75 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Electronics",
-    "price": 75,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $75.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Insignia/Insignia-NS-40-F402-NA28-40-1080-p-Fire-TV/543640.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/Insignia/Insignia-NS-40-F402-NA28-40-1080-p-Fire-TV/543640.html?iref=rss-c142",
-    "triggeredAt": "2026-11-27T22:51:16.772Z",
     "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
     "discordStatus": "no-webhook"
   }
