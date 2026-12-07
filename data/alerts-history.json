@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-popular-1796623496000-newnintendoswitch2system",
+    "fingerprint": "woot|459.99|newnintendoswitch2system45999",
+    "title": "(NEW) Nintendo Switch 2 System $459.99",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 459.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $459.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-07T09:12:11.523Z",
+    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1796621774000-capcomfightingcollection",
+    "fingerprint": "amazon|25.00|capcomfightingcollection2nintendoswitch25freeshippingwprimeoronordersover35",
+    "title": "Capcom Fighting Collection 2 (Nintendo Switch) $25 + Free Shipping w/ Prime or on orders over $35",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 25,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $25.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20489946-capcom-fighting-collection-2-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20489946-capcom-fighting-collection-2-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-07T09:12:11.523Z",
+    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "woot-1796623216925-asusprimeb760mkintelb760",
+    "fingerprint": "woot|69.99|asusprimeb760mkintelb760matxmotherboard",
+    "title": "ASUS Prime B760M-K Intel B760 mATX Motherboard",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Woot",
+    "price": 69.99,
+    "was": 199.99,
+    "discountPercent": 65,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "65% off new tech with usual price $199.99 (≥ 65% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://computers.woot.com/offers/asus-prime-b760m-k-intel-b760-matx-motherboard",
+    "sourceUrl": "https://computers.woot.com/offers/asus-prime-b760m-k-intel-b760-matx-motherboard",
+    "triggeredAt": "2026-12-07T09:12:11.523Z",
+    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1796586423000-rokutvsmartminiprojector",
     "fingerprint": "bestbuy|99.99|rokutvsmartminiprojectork200b999967off",
     "title": "Roku TV Smart Mini Projector (K200-B) – $99.99 (67% Off)",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20422986-139-99-hyperx-omen-27-g3-27-inch-fhd-240hz-ips-gaming-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-11-28T04:21:44.540Z",
     "triggeredAtPT": "Nov 27, 2026, 8:21:44 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795824469000-tcls55h21soundbarwithwir",
-    "fingerprint": "amazon|99.99|tcls55h21soundbarwithwirelesssubwooferforsmarttv9999",
-    "title": "TCL S55H 2.1 Sound Bar with Wireless Subwoofer for Smart TV ($99.99)",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 99.99,
-    "was": 159.99,
-    "discountPercent": 38,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $99.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20422881-tcl-s55h-2-1-sound-bar-with-wireless-subwoofer-for-smart-tv-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20422881-tcl-s55h-2-1-sound-bar-with-wireless-subwoofer-for-smart-tv-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-28T04:21:44.540Z",
-    "triggeredAtPT": "Nov 27, 2026, 8:21:44 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1795790251000-primemembers2packacerlap",
-    "fingerprint": "amazon|18.99|primemembers2packacerlaptopprivacyscreenformacbookair13202220251899",
-    "title": "Prime Members: (2-Pack) Acer Laptop Privacy Screen for MacBook Air 13\" (2022-2025) $18.99",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 18.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $18.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20416788-prime-members-2-pack-acer-laptop-privacy-screen-for-macbook-air-13-2022-2025-18-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20416788-prime-members-2-pack-acer-laptop-privacy-screen-for-macbook-air-13-2022-2025-18-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-27T22:51:16.773Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1795807787000-rareblackfridaydealhitsp",
-    "fingerprint": "amazon|63.00|rareblackfridaydealhitspokmonpokopiaonnintendoswitch2",
-    "title": "Rare Black Friday deal hits Pokémon Pokopia on Nintendo Switch 2",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 63,
-    "was": 69,
-    "discountPercent": 9,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $63.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
-    "sourceUrl": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
-    "triggeredAt": "2026-11-27T22:51:16.773Z",
-    "triggeredAtPT": "Nov 27, 2026, 2:51:16 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
