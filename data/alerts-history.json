@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-laptop-1796652881000-1561080pfhdipslaptopscre",
+    "fingerprint": "amazon|64.99|1561080pfhdipslaptopscreenextender6499wpromocodefreeshippingwprime",
+    "title": "15.6\" 1080P FHD IPS Laptop Screen Extender $64.99 w/ Promo Code + Free Shipping w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 64.99,
+    "was": 99.99,
+    "discountPercent": 35,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $64.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20491335-15-6-1080p-fhd-ips-laptop-screen-extender-64-99-w-promo-code-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20491335-15-6-1080p-fhd-ips-laptop-screen-extender-64-99-w-promo-code-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-07T22:52:06.541Z",
+    "triggeredAtPT": "Dec 7, 2026, 2:52:06 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-computers-1796683236000-hpsliminteln15014laptopp",
+    "fingerprint": "amazon|330.00|hpsliminteln15014laptoppcfor330freeshipping",
+    "title": "HP Slim Intel N150 14\" Laptop PC for $330 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Computers",
+    "price": 330,
+    "was": 1270,
+    "discountPercent": 74,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "74% off a marked usual price of $1270.00 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/HP-Slim-Intel-N150-14-Laptop-PC-for-330-free-shipping/22473440.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/HP-Slim-Intel-N150-14-Laptop-PC-for-330-free-shipping/22473440.html?iref=rss-c39",
+    "triggeredAt": "2026-12-07T22:52:06.541Z",
+    "triggeredAtPT": "Dec 7, 2026, 2:52:06 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1796623496000-newnintendoswitch2system",
     "fingerprint": "woot|459.99|newnintendoswitch2system45999",
     "title": "(NEW) Nintendo Switch 2 System $459.99",
@@ -1341,62 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20426535-19-99-disney-afternoon-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-11-28T13:20:15.747Z",
     "triggeredAtPT": "Nov 28, 2026, 5:20:15 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1795868354000-insigniaf40series401080p",
-    "fingerprint": "amazon|85.00|insigniaf40series401080pledsmartfiretvfor85freeshipping",
-    "title": "Insignia F40 Series 40\" 1080p LED Smart Fire TV for $85 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Electronics",
-    "price": 85,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $85.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Insignia/Insignia-40-1080-p-LED-Smart-Fire-TV/492699.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/Insignia/Insignia-40-1080-p-LED-Smart-Fire-TV/492699.html?iref=rss-c142",
-    "triggeredAt": "2026-11-28T13:20:15.747Z",
-    "triggeredAtPT": "Nov 28, 2026, 5:20:15 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-monitor-1795825665000-13999hyperxomen27g327inc",
-    "fingerprint": "amazon|139.99|13999hyperxomen27g327inchfhd240hzipsgamingmonitor",
-    "title": "$139.99: HyperX OMEN 27 G3 27-inch FHD 240Hz IPS Gaming Monitor",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals monitor search",
-    "price": 139.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $139.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20422986-139-99-hyperx-omen-27-g3-27-inch-fhd-240hz-ips-gaming-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20422986-139-99-hyperx-omen-27-g3-27-inch-fhd-240hz-ips-gaming-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-28T04:21:44.540Z",
-    "triggeredAtPT": "Nov 27, 2026, 8:21:44 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
