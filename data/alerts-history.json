@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1796708396000-motorolamotowatchfitfitn",
+    "fingerprint": "amazon|63.70|motorolamotowatchfitfitnesstrackerwgps19oledtrekkinggreenband6370freesh",
+    "title": "Motorola Moto Watch Fit Fitness Tracker w/ GPS, 1.9\" OLED & Trekking Green Band $63.70 + Free S&H",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 63.7,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $63.70 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20492568-motorola-moto-watch-fit-fitness-tracker-w-gps-1-9-oled-trekking-green-band-63-70-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20492568-motorola-moto-watch-fit-fitness-tracker-w-gps-1-9-oled-trekking-green-band-63-70-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-08T07:56:00.041Z",
+    "triggeredAtPT": "Dec 7, 2026, 11:56:00 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1796652881000-1561080pfhdipslaptopscre",
     "fingerprint": "amazon|64.99|1561080pfhdipslaptopscreenextender6499wpromocodefreeshippingwprime",
     "title": "15.6\" 1080P FHD IPS Laptop Screen Extender $64.99 w/ Promo Code + Free Shipping w/ Prime",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20347269-8bitdo-ultimate-2-bluetooth-controller-for-switch-switch-2-windows-pc-white-46-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-11-29T01:59:02.639Z",
     "triggeredAtPT": "Nov 28, 2026, 5:59:02 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795864163000-1999disneyafternooncolle",
-    "fingerprint": "amazon|19.99|1999disneyafternooncollectionnintendoswitchatamazon",
-    "title": "$19.99* | Disney Afternoon Collection (Nintendo Switch) at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 19.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $19.99 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20426535-19-99-disney-afternoon-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20426535-19-99-disney-afternoon-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-28T13:20:15.747Z",
-    "triggeredAtPT": "Nov 28, 2026, 5:20:15 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
