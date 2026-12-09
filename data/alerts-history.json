@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-laptop-1796793599000-wavlinkusbctriplemonitor",
+    "fingerprint": "newegg|119.99|wavlinkusbctriplemonitordockingstationwith100wlaptopcharging11999",
+    "title": "Wavlink USB C Triple Monitor Docking station With 100W Laptop Charging $119.99",
+    "retailer": "Newegg",
+    "store": "Newegg",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 119.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $119.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-09T18:24:42.718Z",
+    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "9to5toys-1796826914000-raredealhitsnintendoswit",
+    "fingerprint": "walmart|71.00|raredealhitsnintendoswitch2procontrollerat71ifyourequick",
+    "title": "Rare deal hits Nintendo Switch 2 Pro Controller at $71 if you’re quick",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "9to5Toys",
+    "price": 71,
+    "was": 90,
+    "discountPercent": 21,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $71.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/12/09/rare-deal-nintendo-switch-2-pro-controller/",
+    "sourceUrl": "https://9to5toys.com/2026/12/09/rare-deal-nintendo-switch-2-pro-controller/",
+    "triggeredAt": "2026-12-09T18:24:42.718Z",
+    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "9to5toys-1796825254000-ecoflow48hourholidayflas",
+    "fingerprint": "amazon|209.00|ecoflow48hourholidayflashsaledrops800walternatorchargertonew209lowpowerstationbu",
+    "title": "EcoFlow 48-hour holiday flash sale drops 800W alternator charger to new $209 low, power station bundles from $958",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "9to5Toys",
+    "price": 209,
+    "was": 958,
+    "discountPercent": 78,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "78% off a marked usual price of $958.00 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/12/09/ecoflow-48-hour-holiday-flash-sale-800w-alternator-charger/",
+    "sourceUrl": "https://9to5toys.com/2026/12/09/ecoflow-48-hour-holiday-flash-sale-800w-alternator-charger/",
+    "triggeredAt": "2026-12-09T18:24:42.718Z",
+    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1796788633000-poweraadvantagewiredcont",
     "fingerprint": "woot|13.00|poweraadvantagewiredcontrollerfornintendoswitch2mariotime13freeshwprime",
     "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 (Mario Time) $13 + Free S&H w/ Prime",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
     "triggeredAt": "2026-11-29T18:38:52.915Z",
     "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795956517000-funkopoptvbreakingbadjes",
-    "fingerprint": "amazon|7.49|funkopoptvbreakingbadjessepinkman749freeshippingwprimeoron35",
-    "title": "Funko POP! TV: Breaking Bad - Jesse Pinkman $7.49 + Free Shipping w/ Prime or on $35+",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 7.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $7.49 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20433627-funko-pop-tv-breaking-bad-jesse-pinkman-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20433627-funko-pop-tv-breaking-bad-jesse-pinkman-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-29T18:38:52.914Z",
-    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1795937582000-1799logitechg203wiredgam",
-    "fingerprint": "amazon|17.99|1799logitechg203wiredgamingmouseforlaptopcomputer8000dpiblackatamazon",
-    "title": "$17.99: Logitech G203 Wired Gaming Mouse for Laptop & Computer, 8,000 DPI - Black at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 17.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $17.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20432787-17-99-logitech-g203-wired-gaming-mouse-for-laptop-computer-8-000-dpi-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-29T10:01:46.347Z",
-    "triggeredAtPT": "Nov 29, 2026, 2:01:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795915368000-funkopoptvsnl50thmarykat",
-    "fingerprint": "amazon|5.99|funkopoptvsnl50thmarykatherinegallaghersuperstarofficialcomedymerch599",
-    "title": "Funko POP! TV: SNL 50th - Mary Katherine Gallagher (Superstar) | Official Comedy Merch $5.99",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 5.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $5.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20431017-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-official-comedy-merch-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20431017-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-official-comedy-merch-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-29T01:59:02.639Z",
-    "triggeredAtPT": "Nov 28, 2026, 5:59:02 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
