@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1796788633000-poweraadvantagewiredcont",
+    "fingerprint": "woot|13.00|poweraadvantagewiredcontrollerfornintendoswitch2mariotime13freeshwprime",
+    "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 (Mario Time) $13 + Free S&H w/ Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 13,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $13.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20495142-powera-advantage-wired-controller-for-nintendo-switch-2-mario-time-12-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20495142-powera-advantage-wired-controller-for-nintendo-switch-2-mario-time-12-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-09T04:38:32.402Z",
+    "triggeredAtPT": "Dec 8, 2026, 8:38:32 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1796716937000-ncislosangelesthecomplet",
     "fingerprint": "apple|14.99|ncislosangelesthecompleteseries2009digitalhdtvshow1499viaappletv",
     "title": "NCIS: Los Angeles: The Complete Series (2009) (Digital HD TV Show) $14.99 via AppleTV",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20431017-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-official-comedy-merch-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20431017-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-official-comedy-merch-5-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-11-29T01:59:02.639Z",
-    "triggeredAtPT": "Nov 28, 2026, 5:59:02 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1795913997000-funkopoptvbreakingbadgus",
-    "fingerprint": "amazon|7.49|funkopoptvbreakingbadgusfringofficialmerch749",
-    "title": "Funko POP! TV: Breaking Bad - Gus Fring | Official Merch $7.49",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 7.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $7.49 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20430927-funko-pop-tv-breaking-bad-gus-fring-official-merch-7-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20430927-funko-pop-tv-breaking-bad-gus-fring-official-merch-7-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-11-29T01:59:02.639Z",
     "triggeredAtPT": "Nov 28, 2026, 5:59:02 PM PST",
     "discordStatus": "no-webhook"
