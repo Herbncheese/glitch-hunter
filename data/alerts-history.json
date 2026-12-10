@@ -1,5 +1,145 @@
 [
   {
+    "id": "sd-laptop-1796850743000-lenovo156laptopcasualtop",
+    "fingerprint": "lenovo|11.99|lenovo156laptopcasualtoploadert210green1199",
+    "title": "Lenovo 15.6\" Laptop Casual Toploader T210 (Green) $11.99",
+    "retailer": "Lenovo",
+    "store": "Lenovo",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 11.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $11.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20506533-lenovo-15-6-laptop-casual-toploader-t210-green-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20506533-lenovo-15-6-laptop-casual-toploader-t210-green-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-10T07:47:22.429Z",
+    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1796882516000-mariorabbidskingdombattl",
+    "fingerprint": "bestbuy|9.49|mariorabbidskingdombattleandsparksofhopebundlenintendoswitch949atbestbuy",
+    "title": "Mario + Rabbids Kingdom Battle and Sparks of Hope Bundle - Nintendo Switch $9.49 at BestBuy",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 9.49,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $9.49 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-10T07:47:22.429Z",
+    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-laptop-1796867497000-139asuschromebookcm15lap",
+    "fingerprint": "walmart|139.00|139asuschromebookcm15laptop156fhddisplaymediatekkompanio540processor64gbstorage4",
+    "title": "$139 ASUS Chromebook CM15 Laptop, 15.6\" FHD Display, MediaTek Kompanio 540 Processor, 64GB Storage, 4GB RAM, ChromeOS, Pure Grey, CM1505CM4A-WS44G",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 139,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $139.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-10T07:47:22.429Z",
+    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796881776000-turtlebeachrematchwirele",
+    "fingerprint": "bestbuy|30.00|turtlebeachrematchwirelesscontrollerforswitchswitch2supermariostar30",
+    "title": "Turtle Beach Rematch Wireless Controller for Switch / Switch 2 (Super Mario Star) $30",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $30.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-10T07:47:22.429Z",
+    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1796843018000-birdfysmartbirdfeederwit",
+    "fingerprint": "walmart|45.00|birdfysmartbirdfeederwithcameraandlifetimefreebirdidfor45freeshipping",
+    "title": "Birdfy Smart Bird Feeder with Camera and Lifetime Free Bird ID for $45 + free shipping",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "DealNews Electronics",
+    "price": 45,
+    "was": 169.99,
+    "discountPercent": 74,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "74% off a marked usual price of $169.99 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Birdfy-Smart-Bird-Feeder-with-Camera-and-Lifetime-Free-Bird-ID-for-45-free-shipping/22481980.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/Birdfy-Smart-Bird-Feeder-with-Camera-and-Lifetime-Free-Bird-ID-for-45-free-shipping/22481980.html?iref=rss-c142",
+    "triggeredAt": "2026-12-10T07:47:22.429Z",
+    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1796793599000-wavlinkusbctriplemonitor",
     "fingerprint": "newegg|119.99|wavlinkusbctriplemonitordockingstationwith100wlaptopcharging11999",
     "title": "Wavlink USB C Triple Monitor Docking station With 100W Laptop Charging $119.99",
@@ -1257,146 +1397,6 @@
     "sourceUrl": "https://9to5toys.com/2026/11/29/nintendo-switch-2-cyber-monday-deals/",
     "triggeredAt": "2026-11-30T09:05:49.729Z",
     "triggeredAtPT": "Nov 30, 2026, 1:05:49 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1796014458000-thisswitch2gamingpillowb",
-    "fingerprint": "lowes|80.00|thisswitch2gamingpillowbundlemightbethecoziestholidaygiftfornintendofansnowatits",
-    "title": "This Switch 2 gaming pillow bundle might be the coziest holiday gift for Nintendo fans – now at its lowest price for Cyber Monday",
-    "retailer": "Lowe's",
-    "store": "Lowe's",
-    "sourceChannel": "9to5Toys",
-    "price": 80,
-    "was": 100,
-    "discountPercent": 20,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $80.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/29/gaming-pillow-basecase-switch-2-bundle/",
-    "sourceUrl": "https://9to5toys.com/2026/11/29/gaming-pillow-basecase-switch-2-bundle/",
-    "triggeredAt": "2026-11-30T09:05:49.729Z",
-    "triggeredAtPT": "Nov 30, 2026, 1:05:49 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795991242000-pdpafterglowwirelessrgbg",
-    "fingerprint": "amazon|24.99|pdpafterglowwirelessrgbgamingcontrollerfornintendoswitchswitch2translucent2499fr",
-    "title": "Pdp Afterglow Wireless RGB Gaming Controller for Nintendo Switch & Switch 2 (Translucent) $24.99 + Free Shipping w/ Prime or on $35+",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 24.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $24.99 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20436993-pdp-afterglow-wireless-rgb-gaming-controller-for-nintendo-switch-switch-2-translucent-24-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20436993-pdp-afterglow-wireless-rgb-gaming-controller-for-nintendo-switch-switch-2-translucent-24-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-30T00:46:54.019Z",
-    "triggeredAtPT": "Nov 29, 2026, 4:46:54 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1795999561000-27lenovolegionloq2710108",
-    "fingerprint": "amazon|120.00|27lenovolegionloq27101080p200hz05msipshdr10gamingmonitor120morefreesh",
-    "title": "27\" Lenovo Legion LOQ 27-10 1080p 200Hz 0.5ms IPS HDR10 Gaming Monitor $120 & More + Free S&H",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 120,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $120.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20429457-lenovo-legion-loq-27-10-gaming-monitor-27-fhd-flat-ips-200hz-0-5ms-mprt-amd-freesync-premium-hdr10-tilt-stand-2x-hdmi-2-1-and-dp-1-4-raven-black-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20429457-lenovo-legion-loq-27-10-gaming-monitor-27-fhd-flat-ips-200hz-0-5ms-mprt-amd-freesync-premium-hdr10-tilt-stand-2x-hdmi-2-1-and-dp-1-4-raven-black-119-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-30T00:46:54.019Z",
-    "triggeredAtPT": "Nov 29, 2026, 4:46:54 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1795950672000-2999turtlebeachrematchwi",
-    "fingerprint": "amazon|29.99|2999turtlebeachrematchwirelesscontrollersupermariostarnintendoswitch2supermarios",
-    "title": "$29.99: Turtle Beach Rematch Wireless Controller Super Mario Star Nintendo Switch 2, Super Mario Star at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 29.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch Lite at $29.99 < $175"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20433339-29-99-turtle-beach-rematch-wireless-controller-super-mario-star-nintendo-switch-2-super-mario-star-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20433339-29-99-turtle-beach-rematch-wireless-controller-super-mario-star-nintendo-switch-2-super-mario-star-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-11-29T18:38:52.915Z",
-    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1795967002000-hyperxflipcastusbdynamic",
-    "fingerprint": "amazon|152.00|hyperxflipcastusbdynamicmicrophonefor152freeshipping",
-    "title": "HyperX FlipCast USB Dynamic Microphone for $152 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Electronics",
-    "price": 152,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $152.00 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/Hyper-X/Hyper-X-Flip-Cast-USB-Dynamic-Microphone/516410.html?iref=rss-c142",
-    "triggeredAt": "2026-11-29T18:38:52.915Z",
-    "triggeredAtPT": "Nov 29, 2026, 10:38:52 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
