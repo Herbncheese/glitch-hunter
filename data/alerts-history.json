@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1796976061000-ballersthecompleteseries",
+    "fingerprint": "apple|9.99|ballersthecompleteseries2015digitalhdtvshow999viaappletv",
+    "title": "Ballers: The Complete Series (2015) (Digital HD TV Show) $9.99 via AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 9.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $9.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20514222-ballers-the-complete-series-2015-digital-hd-tv-show-9-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20514222-ballers-the-complete-series-2015-digital-hd-tv-show-9-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-11T15:52:30.328Z",
+    "triggeredAtPT": "Dec 11, 2026, 7:52:30 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1796914647000-12999logitechprox2supers",
     "fingerprint": "bestbuy|129.99|12999logitechprox2superstrikelightspeedlightweightwirelessgamingmousewithcustomi",
     "title": "$129.99 Logitech PRO X2 SUPERSTRIKE LIGHTSPEED Lightweight Wireless Gaming Mouse with Customizable Click Haptics for PC/Mac/Laptop - Wireless - White",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-80-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-01T11:03:22.278Z",
     "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1796067609000-edifierg1000iirgbcompact",
-    "fingerprint": "amazon|48.00|edifierg1000iirgbcompactgamingdesktopspeakersfor48freeshipping",
-    "title": "Edifier G1000 II RGB Compact Gaming Desktop Speakers for $48 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Computers",
-    "price": 48,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Desktop (not an accessory) at $48.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/Edifier-G1000-II-RGB-Compact-Gaming-Desktop-Speakers-for-48-free-shipping/22450519.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/Edifier-G1000-II-RGB-Compact-Gaming-Desktop-Speakers-for-48-free-shipping/22450519.html?iref=rss-c39",
-    "triggeredAt": "2026-11-30T22:25:45.495Z",
-    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
