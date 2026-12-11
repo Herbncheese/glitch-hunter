@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-laptop-1796914647000-12999logitechprox2supers",
+    "fingerprint": "bestbuy|129.99|12999logitechprox2superstrikelightspeedlightweightwirelessgamingmousewithcustomi",
+    "title": "$129.99 Logitech PRO X2 SUPERSTRIKE LIGHTSPEED Lightweight Wireless Gaming Mouse with Customizable Click Haptics for PC/Mac/Laptop - Wireless - White",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 129.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $129.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20509953-129-99-logitech-pro-x2-superstrike-lightspeed-lightweight-wireless-gaming-mouse-with-customizable-click-haptics-for-pc-mac-laptop-wireless-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20509953-129-99-logitech-pro-x2-superstrike-lightspeed-lightweight-wireless-gaming-mouse-with-customizable-click-haptics-for-pc-mac-laptop-wireless-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-11T00:45:08.907Z",
+    "triggeredAtPT": "Dec 10, 2026, 4:45:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1796940109000-thelegomovie2videogameni",
+    "fingerprint": "walmart|13.00|thelegomovie2videogamenintendoswitch13",
+    "title": "The LEGO Movie 2 Videogame (Nintendo Switch) $13",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 13,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $13.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-11T00:45:08.907Z",
+    "triggeredAtPT": "Dec 10, 2026, 4:45:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1796889607000-thewirethecompleteseries",
+    "fingerprint": "apple|14.99|thewirethecompleteseries2002digitalhdtvshow1499viaappletv",
+    "title": "The Wire: The Complete Series (2002) (Digital HD TV Show) $14.99 via AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 14.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $14.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20508627-the-wire-the-complete-series-2002-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20508627-the-wire-the-complete-series-2002-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-11T00:45:08.907Z",
+    "triggeredAtPT": "Dec 10, 2026, 4:45:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1796850743000-lenovo156laptopcasualtop",
     "fingerprint": "lenovo|11.99|lenovo156laptopcasualtoploadert210green1199",
     "title": "Lenovo 15.6\" Laptop Casual Toploader T210 (Green) $11.99",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://www.dealnews.com/Edifier-G1000-II-RGB-Compact-Gaming-Desktop-Speakers-for-48-free-shipping/22450519.html?iref=rss-c39",
     "triggeredAt": "2026-11-30T22:25:45.495Z",
     "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1796068926000-sennheiserrs120wonearwir",
-    "fingerprint": "amazon|100.00|sennheiserrs120wonearwirelessheadphonesforcrystalcleartvlisteningfor100freeshipp",
-    "title": "Sennheiser RS 120-W On-Ear Wireless Headphones for Crystal-Clear TV Listening for $100 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Electronics",
-    "price": 100,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $100.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Sennheiser/Sennheiser-RS-120-W-On-Ear-Wireless-Headphones-for-Crystal-Clear-TV-Listening-with-3-Sound-Modes/409784.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/Sennheiser/Sennheiser-RS-120-W-On-Ear-Wireless-Headphones-for-Crystal-Clear-TV-Listening-with-3-Sound-Modes/409784.html?iref=rss-c142",
-    "triggeredAt": "2026-11-30T22:25:45.495Z",
-    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796074731000-thelegendofzeldatearsoft",
-    "fingerprint": "woot|41.60|thelegendofzeldatearsofthekingdomnintendoswitch4160morefreeshwprime",
-    "title": "The Legend of Zelda: Tears of the Kingdom (Nintendo Switch) $41.60 & More + Free S&H w/ Prime",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 41.6,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $41.60 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20440035-41-59-the-legend-of-zelda-tears-of-the-kingdom-more-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20440035-41-59-the-legend-of-zelda-tears-of-the-kingdom-more-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-11-30T22:25:45.495Z",
-    "triggeredAtPT": "Nov 30, 2026, 2:25:45 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1796022703000-nintendoswitch2dropsto45",
-    "fingerprint": "amazon|459.00|nintendoswitch2dropsto459forcybermondaybutthisdealmightbeevenbetter",
-    "title": "Nintendo Switch 2 drops to $459 for Cyber Monday, but this deal might be even better",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 459,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $459.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/11/29/nintendo-switch-2-cyber-monday-deals/",
-    "sourceUrl": "https://9to5toys.com/2026/11/29/nintendo-switch-2-cyber-monday-deals/",
-    "triggeredAt": "2026-11-30T09:05:49.729Z",
-    "triggeredAtPT": "Nov 30, 2026, 1:05:49 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
