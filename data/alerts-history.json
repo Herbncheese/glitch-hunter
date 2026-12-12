@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1797047063000-therockfordfilesthecompl",
+    "fingerprint": "apple|19.99|therockfordfilesthecompleteseriesdigitalhdtvshow1999",
+    "title": "The Rockford Files: The Complete Series (Digital HD TV Show) $19.99",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 19.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $19.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-12T07:54:36.630Z",
+    "triggeredAtPT": "Dec 11, 2026, 11:54:36 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1796976061000-ballersthecompleteseries",
     "fingerprint": "apple|9.99|ballersthecompleteseries2015digitalhdtvshow999viaappletv",
     "title": "Ballers: The Complete Series (2015) (Digital HD TV Show) $9.99 via AppleTV",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20447709-metroid-prime-4-beyond-physical-31?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20447709-metroid-prime-4-beyond-physical-31?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796117519000-mariokart8deluxenintendo",
-    "fingerprint": "woot|34.80|mariokart8deluxenintendoswitch3480freeshwamazonprime",
-    "title": "Mario Kart 8 Deluxe (Nintendo Switch) $34.80 + Free S&H w/ Amazon Prime",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 34.8,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $34.80 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-80-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20448858-mario-kart-8-deluxe-nintendo-switch-34-80-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-01T11:03:22.278Z",
     "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
     "discordStatus": "no-webhook"
