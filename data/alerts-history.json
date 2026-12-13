@@ -1,5 +1,145 @@
 [
   {
+    "id": "sd-popular-1797139110000-supermarioodysseynintend",
+    "fingerprint": "walmart|39.88|supermarioodysseynintendoswitch3988",
+    "title": "Super Mario: Odyssey (Nintendo Switch) - $39.88",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 39.88,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $39.88 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-13T10:14:25.906Z",
+    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "bensbargains-1797151800000-supermariobroswondernint",
+    "fingerprint": "walmart|40.00|supermariobroswondernintendoswitch40atwalmart",
+    "title": "Super Mario Bros. Wonder (Nintendo Switch) $40 at Walmart",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Ben's Bargains",
+    "price": 40,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $40.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://bensbargains.com/bargain/super-mario-bros-wonder-nintendo-switch-1105381/#rss",
+    "sourceUrl": "https://bensbargains.com/bargain/super-mario-bros-wonder-nintendo-switch-1105381/#rss",
+    "triggeredAt": "2026-12-13T10:14:25.906Z",
+    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1797139208000-kirbyandtheforgottenland",
+    "fingerprint": "walmart|39.88|kirbyandtheforgottenlandnintendoswitch3988",
+    "title": "Kirby and The Forgotten Land (Nintendo Switch) - $39.88",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 39.88,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $39.88 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-13T10:14:25.906Z",
+    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1797149728000-nintendoswitch2nintendos",
+    "fingerprint": "gamestop|469.99|nintendoswitch2nintendoswitchsportsresortbundle46999freestorepickupgamestop",
+    "title": "Nintendo Switch 2 & Nintendo Switch Sports Resort Bundle $469.99 + Free store pickup @Game Stop",
+    "retailer": "GameStop",
+    "store": "GameStop",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 469.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $469.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-13T10:14:25.906Z",
+    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797153545000-suitsthecompleteseriesdi",
+    "fingerprint": "amazon|20.00|suitsthecompleteseriesdigitalhdtvshow20",
+    "title": "Suits: The Complete Series (Digital HD TV Show) $20",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 20,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $20.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20519880-appletv-suits-complete-series?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20519880-appletv-suits-complete-series?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-13T10:14:25.906Z",
+    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1797047063000-therockfordfilesthecompl",
     "fingerprint": "apple|19.99|therockfordfilesthecompleteseriesdigitalhdtvshow1999",
     "title": "The Rockford Files: The Complete Series (Digital HD TV Show) $19.99",
@@ -1257,146 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20456253-apple-tv-has-angel-the-complete-series-digital-on-sale-for-12-99-reg-19-99-matching-its-all-time-low-price?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-02T08:49:30.780Z",
     "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796115429000-2488persona3reloadlaunch",
-    "fingerprint": "amazon|24.88|2488persona3reloadlauncheditiongamekeycardnintendoswitch2atamazon",
-    "title": "$24.88* | Persona 3 Reload: Launch Edition Game-Key Card (Nintendo Switch 2) at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 24.88,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $24.88 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20452824-24-88-persona-3-reload-launch-edition-game-key-card-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20452824-24-88-persona-3-reload-launch-edition-game-key-card-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1796120109000-happrunrokutv720psmartmi",
-    "fingerprint": "amazon|100.00|happrunrokutv720psmartminiprojectorfor100wprimefreeshipping",
-    "title": "Happrun Roku TV 720p Smart Mini Projector for $100 w/ Prime + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Computers",
-    "price": 100,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $100.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Happrun/Happrun-Roku-TV-720-p-Smart-Mini-Projector/566827.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/products/Happrun/Happrun-Roku-TV-720-p-Smart-Mini-Projector/566827.html?iref=rss-c39",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796105115000-40tclq3crseries1080pfhdq",
-    "fingerprint": "bestbuy|99.99|40tclq3crseries1080pfhdqledsmarttvwithroku20269999bestbuy",
-    "title": "40\" TCL Q3CR Series 1080P FHD QLED Smart TV with Roku (2026) $99.99 @Best Buy",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 99.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $99.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20452068-40-tcl-q3cr-series-1080p-fhd-qled-smart-tv-with-roku-2026-99-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20452068-40-tcl-q3cr-series-1080p-fhd-qled-smart-tv-with-roku-2026-99-99-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796112526000-finalfantasyviiremakeint",
-    "fingerprint": "bestbuy|20.00|finalfantasyviiremakeintergradenintendoswitch220freesh",
-    "title": "Final Fantasy VII Remake Intergrade (Nintendo Switch 2) $20 + Free S&H",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 20,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $20.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20446599-final-fantasy-vii-remake-intergrade-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20446599-final-fantasy-vii-remake-intergrade-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796122252000-metroidprime4beyondninte",
-    "fingerprint": "amazon|31.20|metroidprime4beyondnintendoswitch3120freeshwamazonprime",
-    "title": "Metroid Prime 4: Beyond (Nintendo Switch) $31.20 + Free S&H w/ Amazon Prime",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 31.2,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $31.20 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20447709-metroid-prime-4-beyond-physical-31?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20447709-metroid-prime-4-beyond-physical-31?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-01T11:03:22.278Z",
-    "triggeredAtPT": "Dec 1, 2026, 3:03:22 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
