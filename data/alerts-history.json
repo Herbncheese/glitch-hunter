@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-popular-1797228249000-32999steelseriesarctisno",
+    "fingerprint": "bestbuy|329.99|32999steelseriesarctisnovaproomni24ghzwirelessovertheeargamingheadsetforps5ps4xb",
+    "title": "$329.99 SteelSeries - Arctis Nova Pro Omni 2.4 GHz Wireless Over-The-Ear Gaming Headset for PS5/PS4, Xbox One, Xbox X/S, Switch/Switch 2, PC - White Bestbuy.com",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 329.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $329.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20528082-329-99-steelseries-arctis-nova-pro-omni-2-4-ghz-wireless-over-the-ear-gaming-headset-for-ps5-ps4-xbox-one-xbox-x-s-switch-switch-2-pc-white-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20528082-329-99-steelseries-arctis-nova-pro-omni-2-4-ghz-wireless-over-the-ear-gaming-headset-for-ps5-ps4-xbox-one-xbox-x-s-switch-switch-2-pc-white-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-14T16:57:22.503Z",
+    "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "9to5toys-1797266932000-samsungs512gbp9switch2ex",
+    "fingerprint": "amazon|90.00|samsungs512gbp9switch2expressmicrosdcardhitslowestsincepricehikesat90",
+    "title": "Samsung’s 512GB P9 Switch 2 Express microSD card hits lowest since price hikes at $90",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "9to5Toys",
+    "price": 90,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $90.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://9to5toys.com/2026/12/14/samsung-512gb-p9-switch-2-express-microsd-card-lowest-since-hikes/",
+    "sourceUrl": "https://9to5toys.com/2026/12/14/samsung-512gb-p9-switch-2-express-microsd-card-lowest-since-hikes/",
+    "triggeredAt": "2026-12-14T16:57:22.503Z",
+    "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797262070000-megamanstarforcelegacyco",
+    "fingerprint": "amazon|25.00|megamanstarforcelegacycollectionnintendoswitch25",
+    "title": "Mega Man Star Force Legacy Collection (Nintendo Switch) $25",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 25,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $25.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-14T16:57:22.502Z",
+    "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797139110000-supermarioodysseynintend",
     "fingerprint": "walmart|39.88|supermarioodysseynintendoswitch3988",
     "title": "Super Mario: Odyssey (Nintendo Switch) - $39.88",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://www.dealnews.com/Tagry-K08-AI-Translation-Earbuds-for-50-free-shipping-w-Prime/22459141.html?iref=rss-c142",
     "triggeredAt": "2026-12-03T10:44:47.186Z",
     "triggeredAtPT": "Dec 3, 2026, 2:44:47 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796164363000-32insigniaf40series1080p",
-    "fingerprint": "amazon|69.99|32insigniaf40series1080pfullhddirectledsmartfiretv6999amazonbestbuy",
-    "title": "32\" Insignia F40 Series 1080P Full HD Direct LED Smart Fire TV $69.99 @Amazon/Best buy",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 69.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $69.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20457063-32-insignia-f40-series-1080p-full-hd-direct-led-smart-fire-tv-69-99-amazon-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20457063-32-insignia-f40-series-1080p-full-hd-direct-led-smart-fire-tv-69-99-amazon-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-02T08:49:30.781Z",
-    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796201076000-thementalistthecompletes",
-    "fingerprint": "apple|14.99|thementalistthecompleteseries2008digitalhdtvshow1499viaappletv",
-    "title": "The Mentalist: The Complete Series (2008) (Digital HD TV Show) $14.99 via AppleTV",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 14.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $14.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20459304-the-mentalist-the-complete-series-2008-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20459304-the-mentalist-the-complete-series-2008-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-02T08:49:30.781Z",
-    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796200109000-angelthecompleteseries19",
-    "fingerprint": "apple|13.00|angelthecompleteseries1999digitalsdtvshow13",
-    "title": "Angel: The Complete Series (1999) (Digital SD TV Show) $13",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 13,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $13.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20456253-apple-tv-has-angel-the-complete-series-digital-on-sale-for-12-99-reg-19-99-matching-its-all-time-low-price?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20456253-apple-tv-has-angel-the-complete-series-digital-on-sale-for-12-99-reg-19-99-matching-its-all-time-low-price?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-02T08:49:30.780Z",
-    "triggeredAtPT": "Dec 2, 2026, 12:49:30 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
