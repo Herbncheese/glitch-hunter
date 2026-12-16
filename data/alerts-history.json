@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1797421980000-40insigniaf40series1080p",
+    "fingerprint": "amazon|89.99|40insigniaf40series1080pfullhdsmartfiretv8999freeshipping",
+    "title": "40\" Insignia F40 Series 1080p Full HD Smart Fire TV $89.99 + Free Shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 89.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $89.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20541807-40-insignia-f40-series-1080p-full-hd-smart-fire-tv-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20541807-40-insignia-f40-series-1080p-full-hd-smart-fire-tv-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-16T17:31:33.357Z",
+    "triggeredAtPT": "Dec 16, 2026, 9:31:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "9to5toys-1797348936000-amazondropsofficialholid",
     "fingerprint": "amazon|479.00|amazondropsofficialholidayswitch2sportsresortconsolebundletoanewalltimelowat479",
     "title": "Amazon drops official holiday Switch 2 + Sports Resort Console Bundle to a new all-time low at $479",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20411220-acer-a740-4k-webcam-detachable-magnetic-mount-dual-ai-noise-canceling-mic-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-04T16:02:13.231Z",
     "triggeredAtPT": "Dec 4, 2026, 8:02:13 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796350159000-ac1828spaceadventurecobr",
-    "fingerprint": "amazon|18.28|ac1828spaceadventurecobratheawakeningnintendoswitchatamazon",
-    "title": "[AC] $18.28: Space Adventure Cobra: The Awakening - Nintendo Switch at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 18.28,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $18.28 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20471172-ac-18-28-space-adventure-cobra-the-awakening-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20471172-ac-18-28-space-adventure-cobra-the-awakening-nintendo-switch-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-04T07:16:14.068Z",
-    "triggeredAtPT": "Dec 3, 2026, 11:16:14 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
