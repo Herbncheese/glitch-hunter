@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1797506168000-battlestargalacticatheco",
+    "fingerprint": "apple|19.99|battlestargalacticathecompleteseries2005digitalhdtvshow1999viaappletv",
+    "title": "Battlestar Galactica: The Complete Series (2005) (Digital HD TV Show) $19.99 via AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 19.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $19.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T16:44:47.743Z",
+    "triggeredAtPT": "Dec 17, 2026, 8:44:47 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797455659000-spyroreignitedtrilogyact",
     "fingerprint": "walmart|17.97|spyroreignitedtrilogyactivisionnintendoswitchphysical1797",
     "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://computers.woot.com/offers/asus-prime-b760m-k-intel-b760-matx-motherboard",
     "triggeredAt": "2026-12-07T09:12:11.523Z",
     "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796586423000-rokutvsmartminiprojector",
-    "fingerprint": "bestbuy|99.99|rokutvsmartminiprojectork200b999967off",
-    "title": "Roku TV Smart Mini Projector (K200-B) – $99.99 (67% Off)",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 99.99,
-    "was": 303,
-    "discountPercent": 67,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "67% off new tech with usual price $303.00 (≥ 65% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20487999-roku-tv-smart-mini-projector-k200-b-99-99-67-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20487999-roku-tv-smart-mini-projector-k200-b-99-99-67-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-07T00:53:25.898Z",
-    "triggeredAtPT": "Dec 6, 2026, 4:53:25 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
