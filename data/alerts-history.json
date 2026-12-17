@@ -1,5 +1,117 @@
 [
   {
+    "id": "sd-popular-1797455659000-spyroreignitedtrilogyact",
+    "fingerprint": "walmart|17.97|spyroreignitedtrilogyactivisionnintendoswitchphysical1797",
+    "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 17.97,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $17.97 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T10:21:52.079Z",
+    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797493954000-metalgearsolidmastercoll",
+    "fingerprint": "bestbuy|25.00|metalgearsolidmastercollectionvol2ps5orswitch1225freesh",
+    "title": "Metal Gear Solid: Master Collection Vol.2 (PS5 or Switch 1/2) $25 + Free S&H",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 25,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $25.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T10:21:52.079Z",
+    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797487296000-thelegendofzeldaocarinao",
+    "fingerprint": "walmart|60.00|thelegendofzeldaocarinaoftimenintendoswitch260orlessfreesh",
+    "title": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) $60 or less + Free S&H",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 60,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $60.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T10:21:52.079Z",
+    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797500504000-30rockseasons17collectio",
+    "fingerprint": "apple|25.00|30rockseasons17collection2006digitalhdtvshow25",
+    "title": "30 Rock: Seasons 1-7 Collection (2006) (Digital HD TV Show) $25",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 25,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $25.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T10:21:52.079Z",
+    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797238415000-dreamworksgabbysdollhous",
     "fingerprint": "amazon|17.97|dreamworksgabbysdollhousereadytopartynintendoswitch1797freeshippingwprimeoronord",
     "title": "DreamWorks Gabby's Dollhouse: Ready to Party (Nintendo Switch) $17.97 + Free Shipping w/ Prime or on orders over $35",
@@ -1285,118 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20487999-roku-tv-smart-mini-projector-k200-b-99-99-67-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-07T00:53:25.898Z",
     "triggeredAtPT": "Dec 6, 2026, 4:53:25 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796568318000-funkopoptvsnl50thmarykat",
-    "fingerprint": "amazon|5.97|funkopoptvsnl50thmarykatherinegallaghersuperstar597freeshippingwprimeoron35",
-    "title": "Funko POP! TV: SNL 50th - Mary Katherine Gallagher (Superstar) $5.97 + Free Shipping w/ Prime or on $35+",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 5.97,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $5.97 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20486847-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-5-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20486847-funko-pop-tv-snl-50th-mary-katherine-gallagher-superstar-5-97-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-06T18:55:46.797Z",
-    "triggeredAtPT": "Dec 6, 2026, 10:55:46 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796545266000-ac1508therogueprinceofpe",
-    "fingerprint": "amazon|15.08|ac1508therogueprinceofpersianintendoswitch2atamazon",
-    "title": "[AC] $15.08 | The Rogue Prince of Persia (Nintendo Switch 2) at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 15.08,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $15.08 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20485719-ac-15-08-the-rogue-prince-of-persia-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20485719-ac-15-08-the-rogue-prince-of-persia-nintendo-switch-2-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-06T10:47:33.257Z",
-    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796541497000-ymmvonn43class1080pfhdsm",
-    "fingerprint": "walmart|89.00|ymmvonn43class1080pfhdsmarttvpoweredbyvizio43s3vsb189",
-    "title": "YMMV, onn 43\" Class 1080P FHD Smart TV Powered by VIZIO, 43S3VSB1 $89",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 89,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $89.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20485392-ymmv-onn-43-class-1080p-fhd-smart-tv-powered-by-vizio-43s3vsb1-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20485392-ymmv-onn-43-class-1080p-fhd-smart-tv-powered-by-vizio-43s3vsb1-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-06T10:47:33.257Z",
-    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-monitor-1796545349000-11999lenovolegionloq27fh",
-    "fingerprint": "amazon|119.99|11999lenovolegionloq27fhd200hzgamingmonitorwithfreesyncpremiumatamazon",
-    "title": "$119.99: Lenovo Legion LOQ 27\" FHD 200Hz Gaming Monitor with FreeSync Premium at Amazon",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals monitor search",
-    "price": 119.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $119.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20485731-119-99-lenovo-legion-loq-27-fhd-200hz-gaming-monitor-with-freesync-premium-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20485731-119-99-lenovo-legion-loq-27-fhd-200hz-gaming-monitor-with-freesync-premium-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-06T10:47:33.257Z",
-    "triggeredAtPT": "Dec 6, 2026, 2:47:33 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
