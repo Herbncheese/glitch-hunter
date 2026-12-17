@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-frontpage-1797545219000-lunarremasteredcollectio",
+    "fingerprint": "amazon|37.40|lunarremasteredcollectionnintendoswitch3740",
+    "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 37.4,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $37.40 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T23:57:45.899Z",
+    "triggeredAtPT": "Dec 17, 2026, 3:57:45 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797548547000-mackiecrstealthbardeskto",
+    "fingerprint": "bhphoto|30.00|mackiecrstealthbardesktopsoundbarwbluetooth30freesh",
+    "title": "Mackie CR StealthBar Desktop Soundbar w/ Bluetooth $30 + Free S&H",
+    "retailer": "B&H Photo",
+    "store": "B&H Photo",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $30.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20548881-mackie-cr-stealthbar-desktop-soundbar-w-bluetooth-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20548881-mackie-cr-stealthbar-desktop-soundbar-w-bluetooth-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-17T23:57:45.899Z",
+    "triggeredAtPT": "Dec 17, 2026, 3:57:45 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1797506168000-battlestargalacticatheco",
     "fingerprint": "apple|19.99|battlestargalacticathecompleteseries2005digitalhdtvshow1999viaappletv",
     "title": "Battlestar Galactica: The Complete Series (2005) (Digital HD TV Show) $19.99 via AppleTV",
@@ -1339,62 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-07T09:12:11.523Z",
-    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796621774000-capcomfightingcollection",
-    "fingerprint": "amazon|25.00|capcomfightingcollection2nintendoswitch25freeshippingwprimeoronordersover35",
-    "title": "Capcom Fighting Collection 2 (Nintendo Switch) $25 + Free Shipping w/ Prime or on orders over $35",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 25,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $25.00 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20489946-capcom-fighting-collection-2-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20489946-capcom-fighting-collection-2-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-07T09:12:11.523Z",
-    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "woot-1796623216925-asusprimeb760mkintelb760",
-    "fingerprint": "woot|69.99|asusprimeb760mkintelb760matxmotherboard",
-    "title": "ASUS Prime B760M-K Intel B760 mATX Motherboard",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Woot",
-    "price": 69.99,
-    "was": 199.99,
-    "discountPercent": 65,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "65% off new tech with usual price $199.99 (≥ 65% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://computers.woot.com/offers/asus-prime-b760m-k-intel-b760-matx-motherboard",
-    "sourceUrl": "https://computers.woot.com/offers/asus-prime-b760m-k-intel-b760-matx-motherboard",
     "triggeredAt": "2026-12-07T09:12:11.523Z",
     "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
     "discordStatus": "no-webhook"
