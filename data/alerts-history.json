@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-frontpage-1797583975000-callofdutymodernwarfare4",
+    "fingerprint": "bestbuy|40.00|callofdutymodernwarfare4ps5xboxseriesxornintendoswitch240freesh",
+    "title": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series X or Nintendo Switch 2) $40 + Free S&H",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 40,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $40.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T10:37:28.641Z",
+    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797582395000-blacksailsthecompleteser",
+    "fingerprint": "apple|10.00|blacksailsthecompleteseries2014digitalhdtvshow10",
+    "title": "Black Sails: The Complete Series (2014) (Digital HD TV Show) $10",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 10,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $10.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20547312-black-sails-complete-series-hd-digital-10-fandango-apple-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20547312-black-sails-complete-series-hd-digital-10-fandango-apple-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T10:37:28.641Z",
+    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797580945000-battlestargalacticatheco",
+    "fingerprint": "apple|20.00|battlestargalacticathecompleteseriesdigitalhdtvshow20",
+    "title": "Battlestar Galactica: The Complete Series (Digital HD TV Show) $20",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 20,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $20.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T10:37:28.641Z",
+    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797553041000-starwarsknightsoftheoldr",
     "fingerprint": "nintendo|5.99|starwarsknightsoftheoldrepublicnintendoswitch599nintendo",
     "title": "STAR WARS: Knights of the Old Republic (Nintendo Switch) - $5.99 @ Nintendo",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20496435-ncis-los-angeles-the-complete-series-2009-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-08T19:59:24.645Z",
     "triggeredAtPT": "Dec 8, 2026, 11:59:24 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1796759350000-thenorthfacejesterlaptop",
-    "fingerprint": "amazon|55.89|thenorthfacejesterlaptoppackwoodlandgrnblkhoneyedsand5589",
-    "title": "The North Face Jester Laptop Pack, Woodland Grn/Blk/Honeyed Sand - $55.89",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 55.89,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $55.89 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20499903-the-north-face-jester-laptop-pack-woodland-grn-blk-honeyed-sand-55-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20499903-the-north-face-jester-laptop-pack-woodland-grn-blk-honeyed-sand-55-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-08T19:59:24.645Z",
-    "triggeredAtPT": "Dec 8, 2026, 11:59:24 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796708396000-motorolamotowatchfitfitn",
-    "fingerprint": "amazon|63.70|motorolamotowatchfitfitnesstrackerwgps19oledtrekkinggreenband6370freesh",
-    "title": "Motorola Moto Watch Fit Fitness Tracker w/ GPS, 1.9\" OLED & Trekking Green Band $63.70 + Free S&H",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 63.7,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $63.70 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20492568-motorola-moto-watch-fit-fitness-tracker-w-gps-1-9-oled-trekking-green-band-63-70-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20492568-motorola-moto-watch-fit-fitness-tracker-w-gps-1-9-oled-trekking-green-band-63-70-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-08T07:56:00.041Z",
-    "triggeredAtPT": "Dec 7, 2026, 11:56:00 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1796652881000-1561080pfhdipslaptopscre",
-    "fingerprint": "amazon|64.99|1561080pfhdipslaptopscreenextender6499wpromocodefreeshippingwprime",
-    "title": "15.6\" 1080P FHD IPS Laptop Screen Extender $64.99 w/ Promo Code + Free Shipping w/ Prime",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 64.99,
-    "was": 99.99,
-    "discountPercent": 35,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $64.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20491335-15-6-1080p-fhd-ips-laptop-screen-extender-64-99-w-promo-code-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20491335-15-6-1080p-fhd-ips-laptop-screen-extender-64-99-w-promo-code-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-07T22:52:06.541Z",
-    "triggeredAtPT": "Dec 7, 2026, 2:52:06 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
