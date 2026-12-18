@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-popular-1797553041000-starwarsknightsoftheoldr",
+    "fingerprint": "nintendo|5.99|starwarsknightsoftheoldrepublicnintendoswitch599nintendo",
+    "title": "STAR WARS: Knights of the Old Republic (Nintendo Switch) - $5.99 @ Nintendo",
+    "retailer": "Nintendo",
+    "store": "Nintendo",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 5.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $5.99 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20551224-star-wars-knights-of-the-old-republic-nintendo-switch-5-99-nintendo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20551224-star-wars-knights-of-the-old-republic-nintendo-switch-5-99-nintendo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T04:15:38.262Z",
+    "triggeredAtPT": "Dec 17, 2026, 8:15:38 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-electronics-1797554004000-mackiecrxseriesstealthba",
+    "fingerprint": "bhphoto|30.00|mackiecrxseriesstealthbardesktoppcsoundbarfor30freeshipping",
+    "title": "Mackie CR-X Series StealthBar Desktop PC Soundbar for $30 + free shipping",
+    "retailer": "B&H Photo",
+    "store": "B&H Photo",
+    "sourceChannel": "DealNews Electronics",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $30.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
+    "triggeredAt": "2026-12-18T04:15:38.262Z",
+    "triggeredAtPT": "Dec 17, 2026, 8:15:38 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1797545219000-lunarremasteredcollectio",
     "fingerprint": "amazon|37.40|lunarremasteredcollectionnintendoswitch3740",
     "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
@@ -1341,62 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20491335-15-6-1080p-fhd-ips-laptop-screen-extender-64-99-w-promo-code-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-07T22:52:06.541Z",
     "triggeredAtPT": "Dec 7, 2026, 2:52:06 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1796683236000-hpsliminteln15014laptopp",
-    "fingerprint": "amazon|330.00|hpsliminteln15014laptoppcfor330freeshipping",
-    "title": "HP Slim Intel N150 14\" Laptop PC for $330 + free shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "DealNews Computers",
-    "price": 330,
-    "was": 1270,
-    "discountPercent": 74,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "74% off a marked usual price of $1270.00 (≥ 70% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/HP-Slim-Intel-N150-14-Laptop-PC-for-330-free-shipping/22473440.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/HP-Slim-Intel-N150-14-Laptop-PC-for-330-free-shipping/22473440.html?iref=rss-c39",
-    "triggeredAt": "2026-12-07T22:52:06.541Z",
-    "triggeredAtPT": "Dec 7, 2026, 2:52:06 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796623496000-newnintendoswitch2system",
-    "fingerprint": "woot|459.99|newnintendoswitch2system45999",
-    "title": "(NEW) Nintendo Switch 2 System $459.99",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 459.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $459.99 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20490015-new-nintendo-switch-2-system-459-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-07T09:12:11.523Z",
-    "triggeredAtPT": "Dec 7, 2026, 1:12:11 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
