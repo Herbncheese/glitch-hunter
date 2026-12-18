@@ -13,7 +13,7 @@
       "priceBasis": "labeled-was",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 315,
+      "substanceScore": 307,
       "retailer": "Walmart",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/Vamvo-Portable-1080-P-Mini-Projector-w-Wi-Fi-HDMI-USB-for-76-free-shipping/22501039.html?iref=rss-c39",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "id": "dealnews-computers-1797546164000-vamvo1080pminiprojectorw",
+      "id": "dealnews-computers-1797632027000-vamvo1080pminiprojectorw",
       "title": "Vamvo 1080p Mini Projector with WiFi and Bluetooth for $60 + free shipping",
       "skuOrAsin": "",
       "category": "tvs-monitors",
@@ -55,12 +55,12 @@
       "priceBasis": "labeled-was",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 204,
+      "substanceScore": 256,
       "retailer": "Walmart",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss-c39",
-      "timeDetected": "2026-12-17T22:22:44.000Z",
-      "detectedTimestamp": 1797546164000,
+      "timeDetected": "2026-12-18T22:13:47.000Z",
+      "detectedTimestamp": 1797632027000,
       "directBuyUrl": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss-c39",
       "specsSummary": "Looking for a stocking stuffer that doesn't feel like a cheap one, this pint-sized projector supports 1080p input and connects via Wi-Fi and Bluetooth, making it suitable for casual movie nights or streaming from a phone...",
       "checkPriceLinks": [
@@ -97,7 +97,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 35,
+      "substanceScore": 27,
       "retailer": "B&H Photo",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
@@ -141,7 +141,7 @@
       "priceBasis": "labeled-was",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 315,
+      "substanceScore": 307,
       "retailer": "Walmart",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/Vamvo-Portable-1080-P-Mini-Projector-w-Wi-Fi-HDMI-USB-for-76-free-shipping/22501039.html?iref=rss-c39",
@@ -170,51 +170,11 @@
         }
       ],
       "hotCategory": "laptops-pcs",
-      "hotScore": 162,
+      "hotScore": 159,
       "seenAtPT": "Dec 18, 2026, 12:06:26 PM PST"
     },
     {
-      "id": "sd-frontpage-1797618176000-applemacbookairlaptopwm5",
-      "title": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 999,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 63,
-      "substanceScore": 142,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:22:56.000Z",
-      "detectedTimestamp": 1797618176000,
-      "directBuyUrl": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "specsSummary": "[LIST][*]13-inch:[LIST][*]16GB Memory - 512GB SSD $999 [LIST][*] Midnight [ bestbuy.com ] [*] Skyblue [ bestbuy.com ] [*] Starlight [ bestbuy.com ] [LIST][*]13-inch:[LIST][*]16GB Memory - 512GB SSD *$999*[LIST][*]Midnigh...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20MacBook%20Air%20Laptop%20w%2F%20M5%20Chip%202026%20%3A%2013.6%22%2C%2016GB%20RAM%2C%20512GB%20SSD%20%26%20More%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 127,
-      "seenAtPT": "Dec 18, 2026, 10:22:56 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1797546164000-vamvo1080pminiprojectorw",
+      "id": "dealnews-computers-1797632027000-vamvo1080pminiprojectorw",
       "title": "Vamvo 1080p Mini Projector with WiFi and Bluetooth for $60 + free shipping",
       "skuOrAsin": "",
       "category": "tvs-monitors",
@@ -226,12 +186,12 @@
       "priceBasis": "labeled-was",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 204,
+      "substanceScore": 256,
       "retailer": "Walmart",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss-c39",
-      "timeDetected": "2026-12-17T22:22:44.000Z",
-      "detectedTimestamp": 1797546164000,
+      "timeDetected": "2026-12-18T22:13:47.000Z",
+      "detectedTimestamp": 1797632027000,
       "directBuyUrl": "https://www.dealnews.com/Vamvo-1080-p-Mini-Projector-with-Wi-Fi-and-Bluetooth-for-60-free-shipping/22501024.html?iref=rss-c39",
       "specsSummary": "Looking for a stocking stuffer that doesn't feel like a cheap one, this pint-sized projector supports 1080p input and connects via Wi-Fi and Bluetooth, making it suitable for casual movie nights or streaming from a phone...",
       "checkPriceLinks": [
@@ -255,218 +215,96 @@
         }
       ],
       "hotCategory": "phones",
-      "hotScore": 127,
-      "seenAtPT": "Dec 17, 2026, 2:22:44 PM PST"
+      "hotScore": 147,
+      "seenAtPT": "Dec 18, 2026, 2:13:47 PM PST"
     },
     {
-      "id": "sd-frontpage-1797617169000-14lenovoyoga7a2in1laptop",
-      "title": "14\" Lenovo Yoga 7a 2-in-1 Laptop: FHD+ OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB $800 + Free S&H",
+      "id": "sd-frontpage-1797628538000-shokzopenmoveopenearbone",
+      "title": "SHOKZ OpenMove Open-Ear Bone Conduction Bluetooth Sport Headphones $55 + Free S&H",
       "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 800,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 45,
-      "substanceScore": 123,
-      "retailer": "Lenovo",
-      "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:06:09.000Z",
-      "detectedTimestamp": 1797617169000,
-      "directBuyUrl": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "couponCode": "YOGAHOLIDAYS",
-      "stackInstructions": "Source mentions code YOGAHOLIDAYS. Confirm it applies at checkout.",
-      "specsSummary": "deal [ lenovo.com ] $800 + Free S/H w/ code YOGAHOLIDAYS [LIST][*]Processor: AMD Ryzen™ AI 5 430 Processor (2.00 GHz up to 4.50 GHz)[*]Operating System: Windows 11 Home 64[*]Graphic Card: Integrated AMD Radeon™ 840M[*]Me...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=14%22%20Lenovo%20Yoga%207a%202-in-1%20Laptop%3A%20FHD%2B%20OLED%20Touch%2C%20Ryzen%20AI%205%20430%2C%2016GB%20RAM%2C%201TB%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 126,
-      "seenAtPT": "Dec 18, 2026, 10:06:09 AM PST"
-    },
-    {
-      "id": "sd-frontpage-1797619598000-appleairpodsmax2wireless",
-      "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones $399 + Free S&H",
-      "skuOrAsin": "ASIN B0GSRYXZM5",
       "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 399,
+      "glitchPrice": 55,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 37,
-      "substanceScore": 92,
+      "upvoteScore": 203,
+      "substanceScore": 173,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals Frontpage",
+      "sourceUrl": "https://slickdeals.net/f/20533293-shokz-openmove-open-ear-bone-conduction-bluetooth-sport-headphones-55-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T21:15:38.000Z",
+      "detectedTimestamp": 1797628538000,
+      "directBuyUrl": "https://slickdeals.net/f/20533293-shokz-openmove-open-ear-bone-conduction-bluetooth-sport-headphones-55-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "specsSummary": "Best Buy [ bestbuy.com ] has Shokz OpenMove Bone Conduction Open-Ear Bluetooth Headphones (Gray) on sale for $54.99 . Shipping is free Product Description from Store:[LIST][*]Model: S661-ST-GY-US[*]Connectivity: Bluetoot...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=SHOKZ%20OpenMove%20Open-Ear%20Bone%20Conduction%20Bluetooth%20Sport%20Headphones%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals Frontpage",
+          "uri": "https://slickdeals.net/f/20533293-shokz-openmove-open-ear-bone-conduction-bluetooth-sport-headphones-55-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "audio",
+      "hotScore": 116,
+      "seenAtPT": "Dec 18, 2026, 1:15:38 PM PST"
+    },
+    {
+      "id": "sd-frontpage-1797636057000-cmfbynothingheadphonepro",
+      "title": "CMF by Nothing Headphone Pro ANC Wireless Headphones $49 + Free S&H",
+      "skuOrAsin": "ASIN B0FLKC5JN4",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 49,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 54,
+      "substanceScore": 113,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:46:38.000Z",
-      "detectedTimestamp": 1797619598000,
-      "directBuyUrl": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "specsSummary": "Apple AirPods Max 2 Wireless Over-Ear Headphones – Starlight | Active Noise Cancellation, Adaptive Audio, Personalized Spatial Audio, Live Translation, Bluetooth Headphones for iPhone https://www.amazon.com/dp/B0GSRYXZM5...",
+      "sourceUrl": "https://slickdeals.net/f/20514312-49-cmf-by-nothing-headphone-pro-anc-wireless-headphones-light-grey-dark-grey-light-green-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T23:20:57.000Z",
+      "detectedTimestamp": 1797636057000,
+      "directBuyUrl": "https://slickdeals.net/f/20514312-49-cmf-by-nothing-headphone-pro-anc-wireless-headphones-light-grey-dark-grey-light-green-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "specsSummary": "$49: CMF BY Nothing Headphone Pro ANC Wireless Headphones (Light Grey/Dark Grey/Light Green) at Amazon Shipping is free. https://www.amazon.com/dp/B0FLKC5JN4?psc= 1 $49: CMF BY Nothing Headphone Pro ANC Wireless Headphon...",
       "checkPriceLinks": [
         {
           "label": "camelcamelcamel price history",
-          "uri": "https://camelcamelcamel.com/product/B0GSRYXZM5"
+          "uri": "https://camelcamelcamel.com/product/B0FLKC5JN4"
         },
         {
           "label": "Keepa price history",
-          "uri": "https://keepa.com/#!product/1-B0GSRYXZM5"
+          "uri": "https://keepa.com/#!product/1-B0FLKC5JN4"
         },
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20AirPods%20Max%202%20Wireless%20Over-Ear%20Headphones%20%2B"
+          "uri": "https://www.google.com/search?tbm=shop&q=CMF%20by%20Nothing%20Headphone%20Pro%20ANC%20Wireless%20Headphones%20%2B"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20552451-apple-airpods-max-2-wireless-over-ear-headphones-starlight-blue-midnight-399-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20514312-49-cmf-by-nothing-headphone-pro-anc-wireless-headphones-light-grey-dark-grey-light-green-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "phones",
-      "hotScore": 124,
-      "seenAtPT": "Dec 18, 2026, 10:46:38 AM PST"
-    },
-    {
-      "id": "sd-frontpage-1797617588000-acerpredatororiongamingp",
-      "title": "Acer Predator Orion Gaming PC: Ultra 7 265KF, 16GB DDR5, RTX 5060 Ti, 1TB SSD $1280 + Free S&H",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1280,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 29,
-      "substanceScore": 108,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:13:08.000Z",
-      "detectedTimestamp": 1797617588000,
-      "directBuyUrl": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "specsSummary": "Best Buy has Acer Predator Orion Gaming PC (PO6-605-UB13) on sale for $1279.99 . Shipping is free . Thanks to community member yuyak for finding this deal. Specs: [LIST][*]Intel Core Ultra 7 265KF 20-cores, 20-threads (3...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Acer%20Predator%20Orion%20Gaming%20PC%3A%20Ultra%207%20265KF%2C%2016GB%20DDR5%2C%20RTX%205060%20Ti%2C%201TB%20SSD%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 115,
-      "seenAtPT": "Dec 18, 2026, 10:13:08 AM PST"
-    },
-    {
-      "id": "sd-frontpage-1797619323000-hpomnibookx16laptop16fhd",
-      "title": "HP OmniBook X 16 Laptop: 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB DDR5, 512GB $750 + Free S&H",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 750,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 26,
-      "substanceScore": 106,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:42:03.000Z",
-      "detectedTimestamp": 1797619323000,
-      "directBuyUrl": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "specsSummary": "Best Buy [ bestbuy.com ] has HP OmniBook X 16\" 1920x1200 OLED Touchscreen Laptop w/ Snapdragon X2 Elite, 24GB RAM & 512GB SSD (Deep Espresso) on sale for $749.99 . Shipping is free. Today's sale price is $200 lower than ...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%20X%2016%20Laptop%3A%2016%22%20FHD%2B%20OLED%20Touch%2C%20Snapdragon%20X2%20Elite%2C%2024GB%20DDR5%2C%20512GB%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 113,
-      "seenAtPT": "Dec 18, 2026, 10:42:03 AM PST"
-    },
-    {
-      "id": "sd-frontpage-1797625254000-lenovoyogaminidesktopcor",
-      "title": "Lenovo Yoga Mini Desktop: Core Ultra 5 325, 16GB RAM, 512GB SSD $600 + Free S&H",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 600,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 22,
-      "substanceScore": 106,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20554809-lenovo-yoga-mini-desktop-core-ultra-5-325-2026-16gb-ram-512gb-ssd-599-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T20:20:54.000Z",
-      "detectedTimestamp": 1797625254000,
-      "directBuyUrl": "https://slickdeals.net/f/20554809-lenovo-yoga-mini-desktop-core-ultra-5-325-2026-16gb-ram-512gb-ssd-599-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "specsSummary": "Lenovo Yoga Mini Desktop: Core Ultra 5 325 (2026), 16GB RAM, 512GB SSD (91E60001UT) [ bestbuy.com ] $599.99 Lenovo Yoga Mini Desktop: Core Ultra 5 325 (2026), 16GB RAM, 512GB SSD (91E60001UT) [bestbuy.com] *$599.99*",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20Yoga%20Mini%20Desktop%3A%20Core%20Ultra%205%20325%2C%2016GB%20RAM%2C%20512GB%20SSD%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20554809-lenovo-yoga-mini-desktop-core-ultra-5-325-2026-16gb-ram-512gb-ssd-599-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 111,
-      "seenAtPT": "Dec 18, 2026, 12:20:54 PM PST"
+      "hotCategory": "audio",
+      "hotScore": 110,
+      "seenAtPT": "Dec 18, 2026, 3:20:57 PM PST"
     },
     {
       "id": "9to5toys-1797601637000-microsoftsforzahorizon6e",
@@ -481,7 +319,7 @@
       "priceBasis": "percent-off",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 146,
+      "substanceScore": 138,
       "retailer": "Amazon",
       "sourceChannel": "9to5Toys",
       "sourceUrl": "https://9to5toys.com/2026/12/18/microsoft-forza-horizon-6-edition-xbox-wireless-headset-just-plunged-to-65/",
@@ -504,48 +342,56 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "consoles",
-      "hotScore": 105,
+      "hotScore": 101,
       "seenAtPT": "Dec 18, 2026, 5:47:17 AM PST"
     },
     {
-      "id": "sd-popular-1797619439000-cyberpowerpcgamingdeskto",
-      "title": "CyberPowerPC Gaming Desktop: Intel Core Ultra 7 265F, RTX 5070, 32GB DDR5, 2TB SSD $1949",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
+      "id": "sd-frontpage-1797628871000-359pclegodreamzzzseason3",
+      "title": "359-Pc LEGO Dreamzzz: Season 3: Enter the Cyber Game: Zoey's Time Owl $15",
+      "skuOrAsin": "ASIN B0DRW6KZJ2",
+      "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 1949,
+      "glitchPrice": 15,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 7,
-      "substanceScore": 87,
-      "retailer": "Sam's Club",
-      "sourceChannel": "Slickdeals Popular",
-      "sourceUrl": "https://slickdeals.net/f/20556117-cyberpowerpc-gaming-desktop-intel-core-ultra-7-265f-rtx-5070-32gb-ddr5-2tb-ssd-1949?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:43:59.000Z",
-      "detectedTimestamp": 1797619439000,
-      "directBuyUrl": "https://slickdeals.net/f/20556117-cyberpowerpc-gaming-desktop-intel-core-ultra-7-265f-rtx-5070-32gb-ddr5-2tb-ssd-1949?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "specsSummary": "CyberPowerPC Gaming Desktop, Intel Core Ultra 7 265F, NVIDIA GeForce RTX 5070 12GB, 32GB DDR5, 2TB PCIe 4.0 NVMe SSD, Windows 11 Home - Samsclub.com https://www.samsclub.co m/ip/Cyber...pe=REGU LAR CyberPowerPC Gaming De...",
+      "upvoteScore": 23,
+      "substanceScore": 77,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals Frontpage",
+      "sourceUrl": "https://slickdeals.net/f/20554611-15-359-piece-lego-dreamzzz-season-3-enter-the-cyber-game-zoey-s-time-owl-71494-2025-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T21:21:11.000Z",
+      "detectedTimestamp": 1797628871000,
+      "directBuyUrl": "https://slickdeals.net/f/20554611-15-359-piece-lego-dreamzzz-season-3-enter-the-cyber-game-zoey-s-time-owl-71494-2025-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "specsSummary": "Amazon [ amazon.com ] has 359-Piece LEGO Dreamzzz: Season 3: Enter the Cyber Game - Zoey's Time Owl (71494, 2025) for $15 . Shipping is free with Prime or on $35+ orders.[LIST][*] BrickEconomy [ brickeconomy.com ] [*] Br...",
       "checkPriceLinks": [
         {
+          "label": "camelcamelcamel price history",
+          "uri": "https://camelcamelcamel.com/product/B0DRW6KZJ2"
+        },
+        {
+          "label": "Keepa price history",
+          "uri": "https://keepa.com/#!product/1-B0DRW6KZJ2"
+        },
+        {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=CyberPowerPC%20Gaming%20Desktop%3A%20Intel%20Core%20Ultra%207%20265F%2C%20RTX%205070%2C%2032GB%20DDR5%2C%202TB%20SSD"
+          "uri": "https://www.google.com/search?tbm=shop&q=359-Pc%20LEGO%20Dreamzzz%3A%20Season%203%3A%20Enter%20the%20Cyber%20Game%3A%20Zoey's%20Time%20Owl"
         }
       ],
       "groundingSources": [
         {
-          "title": "Slickdeals Popular",
-          "uri": "https://slickdeals.net/f/20556117-cyberpowerpc-gaming-desktop-intel-core-ultra-7-265f-rtx-5070-32gb-ddr5-2tb-ssd-1949?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+          "title": "Slickdeals Frontpage",
+          "uri": "https://slickdeals.net/f/20554611-15-359-piece-lego-dreamzzz-season-3-enter-the-cyber-game-zoey-s-time-owl-71494-2025-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 94,
-      "seenAtPT": "Dec 18, 2026, 10:43:59 AM PST"
+      "hotCategory": "kids",
+      "hotScore": 91,
+      "seenAtPT": "Dec 18, 2026, 1:21:11 PM PST"
     },
     {
       "id": "dealnews-electronics-1797602179000-applewatchultra3gpscellu",
@@ -560,7 +406,7 @@
       "priceBasis": "from-to",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 167,
+      "substanceScore": 160,
       "retailer": "Best Buy",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/Apple-Watch-Ultra-3-GPS-Cellular-Last-Minute-Savings-at-Best-Buy-for-From-549-free-shipping/22515864.html?iref=rss-c142",
@@ -583,48 +429,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "wearables",
-      "hotScore": 94,
+      "hotScore": 91,
       "seenAtPT": "Dec 18, 2026, 5:56:19 AM PST"
-    },
-    {
-      "id": "sd-popular-1797619904000-samsungedueppgalaxys2625",
-      "title": "Samsung EDU/EPP Galaxy S26 256 GB $549.99 or less",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 549.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 6,
-      "substanceScore": 61,
-      "retailer": "Samsung",
-      "sourceChannel": "Slickdeals Popular",
-      "sourceUrl": "https://slickdeals.net/f/20556141-samsung-edu-epp-galaxy-s26-256-gb-549-99-or-less?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:51:44.000Z",
-      "detectedTimestamp": 1797619904000,
-      "directBuyUrl": "https://slickdeals.net/f/20556141-samsung-edu-epp-galaxy-s26-256-gb-549-99-or-less?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "specsSummary": "If you don't want S26 ultra for its size, Samsung is running good deal on base S26 too 0. Make sure to do this on an incognito browser after clearing cache and not logging into your Samsung account, not on the shop Samsu...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Samsung%20EDU%2FEPP%20Galaxy%20S26%20256%20GB%20or%20less"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Popular",
-          "uri": "https://slickdeals.net/f/20556141-samsung-edu-epp-galaxy-s26-256-gb-549-99-or-less?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "phones",
-      "hotScore": 93,
-      "seenAtPT": "Dec 18, 2026, 10:51:44 AM PST"
     },
     {
       "id": "dealnews-electronics-1797594308000-appleairpodsmax2usbcwire",
@@ -639,7 +445,7 @@
       "priceBasis": "from-to",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 129,
+      "substanceScore": 121,
       "retailer": "Best Buy",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/Apple-Air-Pods-Max-2-USB-C-Wireless-Headphones-at-Best-Buy-for-399-free-shipping/22515719.html?iref=rss-c142",
@@ -662,7 +468,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "audio",
-      "hotScore": 86,
+      "hotScore": 82,
       "seenAtPT": "Dec 18, 2026, 3:45:08 AM PST"
     },
     {
@@ -678,8 +484,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 63,
-      "substanceScore": 121,
+      "upvoteScore": 89,
+      "substanceScore": 139,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -702,48 +508,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 83,
-      "seenAtPT": "Dec 18, 2026, 1:56:28 AM PST"
-    },
-    {
-      "id": "sd-popular-1797580902000-sonyulttower10bluetoothp",
-      "title": "Sony ULT Tower 10 Bluetooth Party Speaker w/ Wireless Microphone (Black) $749 + Free Shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 749,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 32,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals Popular",
-      "sourceUrl": "https://slickdeals.net/f/20552796-sony-ult-tower-10-bluetooth-party-speaker-w-wireless-microphone-black-749-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T08:01:42.000Z",
-      "detectedTimestamp": 1797580902000,
-      "directBuyUrl": "https://slickdeals.net/f/20552796-sony-ult-tower-10-bluetooth-party-speaker-w-wireless-microphone-black-749-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "specsSummary": "Best Buy [ bestbuy.com ] has Sony ULT Tower 10 Bluetooth Party Speaker w/ Wireless Microphone (Black) on sale for $749 . Shipping is free for My Best Buy members ( free to join [ bestbuy.com ] ). Otherwise, select free s...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Sony%20ULT%20Tower%2010%20Bluetooth%20Party%20Speaker%20w%2F%20Wireless%20Microphone%20Black%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Popular",
-          "uri": "https://slickdeals.net/f/20552796-sony-ult-tower-10-bluetooth-party-speaker-w-wireless-microphone-black-749-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "audio",
       "hotScore": 80,
-      "seenAtPT": "Dec 18, 2026, 12:01:42 AM PST"
+      "seenAtPT": "Dec 18, 2026, 1:56:28 AM PST"
     },
     {
       "id": "sd-tv-1797577934000-85tclq6series4kuhdhdrqle",
@@ -758,8 +524,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 77,
-      "substanceScore": 128,
+      "upvoteScore": 87,
+      "substanceScore": 130,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20552673-85-tcl-q6-series-4k-uhd-hdr-qled-smart-google-tv-2024-599-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -782,7 +548,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 80,
+      "hotScore": 77,
       "seenAtPT": "Dec 17, 2026, 11:12:14 PM PST"
     },
     {
@@ -798,7 +564,7 @@
       "priceBasis": "from-to",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 105,
+      "substanceScore": 100,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/products/Sansui/Sansui-27-1080-p-Curved-Gaming-Monitor/573649.html?iref=rss-c39",
@@ -821,56 +587,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 79,
+      "hotScore": 75,
       "seenAtPT": "Dec 17, 2026, 2:54:57 PM PST"
-    },
-    {
-      "id": "sd-popular-1797612082000-returnalplaystation5phys",
-      "title": "Returnal - PlayStation 5 [Physical] - $28.98",
-      "skuOrAsin": "ASIN B08QFPS48J",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 28.98,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 6,
-      "substanceScore": 56,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals Popular",
-      "sourceUrl": "https://slickdeals.net/f/20555430-returnal-playstation-5-physical-28-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T16:41:22.000Z",
-      "detectedTimestamp": 1797612082000,
-      "directBuyUrl": "https://slickdeals.net/f/20555430-returnal-playstation-5-physical-28-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-      "specsSummary": "Amazon has Returnal - PlayStation 5 [Physical] for $28.98 Free shipping for Prime or $35+ https://www.amazon.com/dp/B08QFPS48J Amazon has Returnal - PlayStation 5 [Physical] for $28.98 Free shipping for Prime or $35+ htt...",
-      "checkPriceLinks": [
-        {
-          "label": "camelcamelcamel price history",
-          "uri": "https://camelcamelcamel.com/product/B08QFPS48J"
-        },
-        {
-          "label": "Keepa price history",
-          "uri": "https://keepa.com/#!product/1-B08QFPS48J"
-        },
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Returnal%20-%20PlayStation%205%20%5BPhysical%5D%20-"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals Popular",
-          "uri": "https://slickdeals.net/f/20555430-returnal-playstation-5-physical-28-98?utm_source=rss&utm_content=ht&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "consoles",
-      "hotScore": 73,
-      "seenAtPT": "Dec 18, 2026, 8:41:22 AM PST"
     },
     {
       "id": "sd-tv-1797620013000-sony85classbravia7iitrue",
@@ -885,8 +603,8 @@
       "priceBasis": "labeled-was",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 146,
+      "upvoteScore": 3,
+      "substanceScore": 139,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20556165-sony-85-class-bravia-7-ii-true-rgb-4k-hdr-google-tv-with-gemini-2799?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -909,47 +627,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 65,
-      "seenAtPT": "Dec 18, 2026, 10:53:33 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1797556817000-redragonk668108keyhotswa",
-      "title": "Redragon K668 108-Key Hot-Swappable RGB Wired Mechanical Gaming Keyboard for $35 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Markdown",
-      "isPossiblePriceError": false,
-      "originalPrice": 50,
-      "glitchPrice": 35,
-      "discountPercent": 30,
-      "priceBasis": "from-to",
-      "isVerifiedSinglePrice": false,
-      "condition": "Unverified condition",
-      "substanceScore": 75,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39",
-      "timeDetected": "2026-12-18T01:20:17.000Z",
-      "detectedTimestamp": 1797556817000,
-      "directBuyUrl": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39",
-      "specsSummary": "Amazon has this Redragon K668 keyboard for $35, down from $50. That is a new all-time low on Amazon. Hot-swappable switches can be changed without soldering, and the keyboard includes four extra hotkeys and two sets of k...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Redragon%20K668%20108-Key%20Hot-Swappable%20RGB%20Wired%20Mechanical%20Gaming%20Keyboard%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
       "hotScore": 62,
-      "seenAtPT": "Dec 17, 2026, 5:20:17 PM PST"
+      "seenAtPT": "Dec 18, 2026, 10:53:33 AM PST"
     },
     {
       "id": "sd-laptop-1797614122000-153lenovolegion5awqxgaga",
@@ -964,8 +643,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 9,
-      "substanceScore": 85,
+      "upvoteScore": 15,
+      "substanceScore": 83,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -988,8 +667,47 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 60,
+      "hotScore": 62,
       "seenAtPT": "Dec 18, 2026, 9:15:22 AM PST"
+    },
+    {
+      "id": "dealnews-computers-1797556817000-redragonk668108keyhotswa",
+      "title": "Redragon K668 108-Key Hot-Swappable RGB Wired Mechanical Gaming Keyboard for $35 + free shipping",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Markdown",
+      "isPossiblePriceError": false,
+      "originalPrice": 50,
+      "glitchPrice": 35,
+      "discountPercent": 30,
+      "priceBasis": "from-to",
+      "isVerifiedSinglePrice": false,
+      "condition": "Unverified condition",
+      "substanceScore": 67,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39",
+      "timeDetected": "2026-12-18T01:20:17.000Z",
+      "detectedTimestamp": 1797556817000,
+      "directBuyUrl": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39",
+      "specsSummary": "Amazon has this Redragon K668 keyboard for $35, down from $50. That is a new all-time low on Amazon. Hot-swappable switches can be changed without soldering, and the keyboard includes four extra hotkeys and two sets of k...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Redragon%20K668%20108-Key%20Hot-Swappable%20RGB%20Wired%20Mechanical%20Gaming%20Keyboard%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/products/Redragon/Redragon-K668-108-Key-Hot-Swappable-RGB-Wired-Mechanical-Gaming-Keyboard/573687.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 58,
+      "seenAtPT": "Dec 17, 2026, 5:20:17 PM PST"
     },
     {
       "id": "sd-laptop-1797618724000-16msicrosshairmaxqhd240h",
@@ -1004,8 +722,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 83,
+      "upvoteScore": 8,
+      "substanceScore": 80,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20556060-16-msi-crosshair-max-qhd-240hz-laptop-core-ultra-7-255hx-rtx-5060-16gb-ram-1tb-ssd-2026-1149-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1028,168 +746,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 56,
+      "hotScore": 57,
       "seenAtPT": "Dec 18, 2026, 10:32:04 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797614418000-msicrosshairlaptop16qhd2",
-      "title": "MSI Crosshair Laptop: 16\" QHD+ 240Hz, Ryzen 7 8840HX, 5060, 16GB DDR5, 1TB SSD $1099 @Walmart",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1099,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 5,
-      "substanceScore": 81,
-      "retailer": "Walmart",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T17:20:18.000Z",
-      "detectedTimestamp": 1797614418000,
-      "directBuyUrl": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Cheaper by $100 than recent FP https://www.walmart.com/ip/MSI-Cr...0881124433 [LIST][*] Model # : Crosshair A16 HX E8WFK-053US[*] Battery Type : Lithium-Polymer[*] Graphic Card : NVIDIA® GeForce RTX™ 5060 8GB Laptop GPU[...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20Crosshair%20Laptop%3A%2016%22%20QHD%2B%20240Hz%2C%20Ryzen%207%208840HX%2C%205060%2C%2016GB%20DDR5%2C%201TB%20SSD%20%40Walmart"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 56,
-      "seenAtPT": "Dec 18, 2026, 9:20:18 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797611323000-74999lenovoyoga7i2in1162",
-      "title": "$749.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Core Ultra 7 256V 16GB RAM 512GB SSD- Copilot+ PC - Luna Grey",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 749.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 6,
-      "substanceScore": 80,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T16:28:43.000Z",
-      "detectedTimestamp": 1797611323000,
-      "directBuyUrl": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "This is the same price as the Frontpage deal in September and is $20 more than the Frontpage deal in November. https://www.bestbuy.com/product/l...ku/6671006 This is the same price as the Frontpage deal in September and ...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20Yoga%207i%202-in-1%2016%22%202K%20Touchscreen%20Laptop%20Core%20Ultra%207%20256V%2016GB%20RAM%20512GB%20SSD-%20Copi"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 56,
-      "seenAtPT": "Dec 18, 2026, 8:28:43 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797619122000-hpomnibook7flip16fhdipst",
-      "title": "HP OmniBook 7 Flip: 16\" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year HP Care Pack $649",
-      "skuOrAsin": "",
-      "category": "pc-parts",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 649,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 83,
-      "retailer": "Sam's Club",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:38:42.000Z",
-      "detectedTimestamp": 1797619122000,
-      "directBuyUrl": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "HP OmniBook 7 Flip 16\" Copilot+ Next Gen AI Laptop | Intel Ultra 5 | 16GB RAM | 512 SSD | 2-Year HP Care Pack w/Accidental Damage Protection - Samsclub.com https://www.samsclub.co m/ip/HP-Om...pe=REGULAR HP OmniBook 7 Fl...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%207%20Flip%3A%2016%22%20FHD%2B%20IPS%20Touch%2C%20Intel%20Ultra%205%20226V%2C%2016GB%20LPDDR5%2C%20512GB%20SSD%20w%2F%202-Ye"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 55,
-      "seenAtPT": "Dec 18, 2026, 10:38:42 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797618840000-theomen16slim16fhdips165",
-      "title": "The OMEN 16 Slim: 16\" FHD+ IPS 165Hz, Intel Ultra 5 255H, RTX 5050, 16GB DDR5, 512SSD $999",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 999,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 83,
-      "retailer": "Sam's Club",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:34:00.000Z",
-      "detectedTimestamp": 1797618840000,
-      "directBuyUrl": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "HP OMEN 16\" 2K Gaming Laptop Intel Core Ultra 5, 16GB Memory, 512SSD, RTX 5050 - Samsclub.com https://www.samsclub.co m/ip/HP-OM...pe=REGULAR HP OMEN 16\" 2K Gaming Laptop Intel Core Ultra 5, 16GB Memory, 512SSD, RTX 5050...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=The%20OMEN%2016%20Slim%3A%2016%22%20FHD%2B%20IPS%20165Hz%2C%20Intel%20Ultra%205%20255H%2C%20RTX%205050%2C%2016GB%20DDR5%2C%20512SSD"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 55,
-      "seenAtPT": "Dec 18, 2026, 10:34:00 AM PST"
     },
     {
       "id": "sd-laptop-1797617024000-msicyborg156fhdips144hzi",
@@ -1204,8 +762,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 82,
+      "upvoteScore": 8,
+      "substanceScore": 78,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20555907-msi-cyborg-15-6-fhd-ips-144hz-intel-core-7-240h-rtx-5060-16gb-ddr5-1tb-ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1228,324 +786,248 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 55,
+      "hotScore": 56,
       "seenAtPT": "Dec 18, 2026, 10:03:44 AM PST"
     },
     {
-      "id": "bensbargains-1797624960000-legopokmoniconictrainerm",
-      "title": "LEGO Pokémon Iconic Trainer Moments Poké Ball $210 at Amazon",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 210,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 59,
-      "retailer": "Amazon",
-      "sourceChannel": "Ben's Bargains",
-      "sourceUrl": "https://bensbargains.com/bargain/lego-pok-mon-iconic-trainer-moments-pok-ball-1106676/#rss",
-      "timeDetected": "2026-12-18T20:16:00.000Z",
-      "detectedTimestamp": 1797624960000,
-      "directBuyUrl": "https://bensbargains.com/bargain/lego-pok-mon-iconic-trainer-moments-pok-ball-1106676/#rss",
-      "specsSummary": "Arrives before Christmas. Amazon has the 2386-piece LEGO Pok&eacute;mon Iconic Trainer Moments Pok&eacute; Ball (72154) on sale for $210 with free shipping. Includes 3 Minifigures & 2 Pok&eacute;mon Figures.",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=LEGO%20Pok%C3%A9mon%20Iconic%20Trainer%20Moments%20Pok%C3%A9%20Ball"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Ben's Bargains",
-          "uri": "https://bensbargains.com/bargain/lego-pok-mon-iconic-trainer-moments-pok-ball-1106676/#rss"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "kids",
-      "hotScore": 54,
-      "seenAtPT": "Dec 18, 2026, 12:16:00 PM PST"
-    },
-    {
-      "id": "sd-laptop-1797624439000-asusrogstrixg1616165hz3m",
-      "title": "ASUS ROG Strix G16 16” 165Hz/3ms 16:10 Laptop, Intel® Core™ i7 Processor 14650HX, NVIDIA® GeForce RTX™ 5070 Laptop GPU, 16GB RAM, 1TB SSD, Eclipse Gray $1499 + Free S&H",
+      "id": "sd-laptop-1797611323000-74999lenovoyoga7i2in1162",
+      "title": "$749.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Core Ultra 7 256V 16GB RAM 512GB SSD- Copilot+ PC - Luna Grey",
       "skuOrAsin": "",
       "category": "laptops-pcs",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 1499,
+      "glitchPrice": 749.99,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": -2,
-      "substanceScore": 83,
-      "retailer": "Walmart",
+      "upvoteScore": 8,
+      "substanceScore": 74,
+      "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20556411-asus-rog-strix-g16-16-165hz-3ms-16-10-laptop-intel-core-i7-processor-14650hx-nvidia-geforce-rtx-5070-laptop-gpu-16gb-ram-1tb-ssd-eclipse-gray-1499-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T20:07:19.000Z",
-      "detectedTimestamp": 1797624439000,
-      "directBuyUrl": "https://slickdeals.net/f/20556411-asus-rog-strix-g16-16-165hz-3ms-16-10-laptop-intel-core-i7-processor-14650hx-nvidia-geforce-rtx-5070-laptop-gpu-16gb-ram-1tb-ssd-eclipse-gray-1499-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "This deal is available again for $100 less: https://slickdeals.net/f/20441388-1600-fs-walmart-asus-rog-strix-g16-16-165hz-3ms-16-10-laptop-intel-core-i7-processor-14650hx-nvidia-geforce-rtx-5070-laptop-gpu-16gb-ram-1tb-s...",
+      "sourceUrl": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T16:28:43.000Z",
+      "detectedTimestamp": 1797611323000,
+      "directBuyUrl": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "This is the same price as the Frontpage deal in September and is $20 more than the Frontpage deal in November. https://www.bestbuy.com/product/l...ku/6671006 This is the same price as the Frontpage deal in September and ...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=ASUS%20ROG%20Strix%20G16%2016%E2%80%9D%20165Hz%2F3ms%2016%3A10%20Laptop%2C%20Intel%C2%AE%20Core%E2%84%A2%20i7%20Processor%2014650HX%2C%20NVIDIA%C2%AE%20"
+          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20Yoga%207i%202-in-1%2016%22%202K%20Touchscreen%20Laptop%20Core%20Ultra%207%20256V%2016GB%20RAM%20512GB%20SSD-%20Copi"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20556411-asus-rog-strix-g16-16-165hz-3ms-16-10-laptop-intel-core-i7-processor-14650hx-nvidia-geforce-rtx-5070-laptop-gpu-16gb-ram-1tb-ssd-eclipse-gray-1499-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20555319-749-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-core-ultra-7-256v-16gb-ram-512gb-ssd-copilot-pc-luna-grey?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 55,
+      "seenAtPT": "Dec 18, 2026, 8:28:43 AM PST"
+    },
+    {
+      "id": "sd-tv-1797636789000-43lgnu700bseries4kuhdled",
+      "title": "43\" LG NU700B Series 4K UHD LED Smart webOS TV (2026) $179.99 + Free Store Pickup at Best Buy",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 179.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 0,
+      "substanceScore": 84,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20557221-43-lg-nu700b-series-4k-uhd-led-smart-webos-tv-2026-179-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T23:33:09.000Z",
+      "detectedTimestamp": 1797636789000,
+      "directBuyUrl": "https://slickdeals.net/f/20557221-43-lg-nu700b-series-4k-uhd-led-smart-webos-tv-2026-179-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Best Buy [ bestbuy.com ] has LG 43\" NU700B Series 4K UHD LED Smart webOS TV (2026) for $179.99 . Shipping is free for My Best Buy members ( free to join [ bestbuy.com ] ). Otherwise, select free store pickup where availa...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=43%22%20LG%20NU700B%20Series%204K%20UHD%20LED%20Smart%20webOS%20TV%202026%20%2B%20Free%20Store%20Pickup"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20557221-43-lg-nu700b-series-4k-uhd-led-smart-webos-tv-2026-179-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 54,
+      "seenAtPT": "Dec 18, 2026, 3:33:09 PM PST"
+    },
+    {
+      "id": "sd-laptop-1797619122000-hpomnibook7flip16fhdipst",
+      "title": "HP OmniBook 7 Flip: 16\" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year HP Care Pack $649",
+      "skuOrAsin": "",
+      "category": "pc-parts",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 649,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 5,
+      "substanceScore": 77,
+      "retailer": "Sam's Club",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T18:38:42.000Z",
+      "detectedTimestamp": 1797619122000,
+      "directBuyUrl": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "HP OmniBook 7 Flip 16\" Copilot+ Next Gen AI Laptop | Intel Ultra 5 | 16GB RAM | 512 SSD | 2-Year HP Care Pack w/Accidental Damage Protection - Samsclub.com https://www.samsclub.co m/ip/HP-Om...pe=REGULAR HP OmniBook 7 Fl...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%207%20Flip%3A%2016%22%20FHD%2B%20IPS%20Touch%2C%20Intel%20Ultra%205%20226V%2C%2016GB%20LPDDR5%2C%20512GB%20SSD%20w%2F%202-Ye"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20556084-hp-omnibook-7-flip-16-fhd-ips-touch-intel-ultra-5-226v-16gb-lpddr5-512gb-ssd-w-2-year-hp-care-pack-649?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 54,
+      "seenAtPT": "Dec 18, 2026, 10:38:42 AM PST"
+    },
+    {
+      "id": "sd-laptop-1797618840000-theomen16slim16fhdips165",
+      "title": "The OMEN 16 Slim: 16\" FHD+ IPS 165Hz, Intel Ultra 5 255H, RTX 5050, 16GB DDR5, 512SSD $999",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 999,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 5,
+      "substanceScore": 77,
+      "retailer": "Sam's Club",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T18:34:00.000Z",
+      "detectedTimestamp": 1797618840000,
+      "directBuyUrl": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "HP OMEN 16\" 2K Gaming Laptop Intel Core Ultra 5, 16GB Memory, 512SSD, RTX 5050 - Samsclub.com https://www.samsclub.co m/ip/HP-OM...pe=REGULAR HP OMEN 16\" 2K Gaming Laptop Intel Core Ultra 5, 16GB Memory, 512SSD, RTX 5050...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=The%20OMEN%2016%20Slim%3A%2016%22%20FHD%2B%20IPS%20165Hz%2C%20Intel%20Ultra%205%20255H%2C%20RTX%205050%2C%2016GB%20DDR5%2C%20512SSD"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20556069-the-omen-16-slim-16-fhd-ips-165hz-intel-ultra-5-255h-rtx-5050-16gb-ddr5-512ssd-999?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 54,
+      "seenAtPT": "Dec 18, 2026, 10:34:00 AM PST"
+    },
+    {
+      "id": "sd-laptop-1797631845000-applemacbookair153laptop",
+      "title": "Apple MacBook Air 15.3\" Laptop w/ M5 Chip, 16GB RAM & 1TB SSD (Blue or Black) $1399.99 + Free Shipping",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1399.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 1,
+      "substanceScore": 82,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20556855-apple-macbook-air-15-3-laptop-w-m5-chip-16gb-ram-1tb-ssd-blue-or-black-1399-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T22:10:45.000Z",
+      "detectedTimestamp": 1797631845000,
+      "directBuyUrl": "https://slickdeals.net/f/20556855-apple-macbook-air-15-3-laptop-w-m5-chip-16gb-ram-1tb-ssd-blue-or-black-1399-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon [ amazon.com ] has Apple MacBook Air 15.3\" Laptop w/ M5 Chip, 16GB RAM & 1TB SSD on sale for $1399.99 . Shipping is free . Available Options:[LIST][*] Sky Blue [ amazon.com ] (‎MDVT4LL/A)[*] Midnight [ amazon.com ...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20MacBook%20Air%2015.3%22%20Laptop%20w%2F%20M5%20Chip%2C%2016GB%20RAM%20%26%201TB%20SSD%20Blue%20or%20Black%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20556855-apple-macbook-air-15-3-laptop-w-m5-chip-16gb-ram-1tb-ssd-blue-or-black-1399-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
       "hotScore": 53,
-      "seenAtPT": "Dec 18, 2026, 12:07:19 PM PST"
+      "seenAtPT": "Dec 18, 2026, 2:10:45 PM PST"
     },
     {
-      "id": "sd-laptop-1797617585000-156msicyborg144hzfhdgami",
-      "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 @Walmart",
+      "id": "sd-laptop-1797614418000-msicrosshairlaptop16qhd2",
+      "title": "MSI Crosshair Laptop: 16\" QHD+ 240Hz, Ryzen 7 8840HX, 5060, 16GB DDR5, 1TB SSD $1099 @Walmart",
       "skuOrAsin": "",
       "category": "laptops-pcs",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 899,
+      "glitchPrice": 1099,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 1,
-      "substanceScore": 80,
+      "upvoteScore": 6,
+      "substanceScore": 75,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T18:13:05.000Z",
-      "detectedTimestamp": 1797617585000,
-      "directBuyUrl": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 https://www.walmart.com/ip/MSI-Cy...0511916040 [LIST][*] Model # : Cyborg A15 AI B2HWEKG-252US[*] Battery Type : Lithium-Polym...",
+      "sourceUrl": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T17:20:18.000Z",
+      "detectedTimestamp": 1797614418000,
+      "directBuyUrl": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Cheaper by $100 than recent FP https://www.walmart.com/ip/MSI-Cr...0881124433 [LIST][*] Model # : Crosshair A16 HX E8WFK-053US[*] Battery Type : Lithium-Polymer[*] Graphic Card : NVIDIA® GeForce RTX™ 5060 8GB Laptop GPU[...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=15.6%22%20MSI%20Cyborg%20144Hz%20FHD%20Gaming%20Laptop%3A%20AMD%20Ryzen%207%20260%2C%20RTX%205050%2C%2016GB%20RAM%2C%20512GB%20SSD%20%40"
+          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20Crosshair%20Laptop%3A%2016%22%20QHD%2B%20240Hz%2C%20Ryzen%207%208840HX%2C%205060%2C%2016GB%20DDR5%2C%201TB%20SSD%20%40Walmart"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20555667-msi-crosshair-laptop-16-qhd-240hz-ryzen-7-8840hx-5060-16gb-ddr5-1tb-ssd-1099-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 52,
-      "seenAtPT": "Dec 18, 2026, 10:13:05 AM PST"
-    },
-    {
-      "id": "dealnews-electronics-1797616146000-viziovqd50m08quantumseri",
-      "title": "Vizio VQD50M-08 Quantum Series 50\" QLED 4K Smart TV for $187 + free shipping",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 187,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 78,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142",
-      "timeDetected": "2026-12-18T17:49:06.000Z",
-      "detectedTimestamp": 1797616146000,
-      "directBuyUrl": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142",
-      "specsSummary": "This Vizio 50\" Quantum 4K QLED TV is $187 at Walmart, $111 off, and tied for the best price we've seen. That matches all-time low at Amazon, too. It has Dolby Vision HDR, Wi-Fi 6, and a voice remote, and it supports AirP...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Vizio%20VQD50M-08%20Quantum%20Series%2050%22%20QLED%204K%20Smart%20TV%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 51,
-      "seenAtPT": "Dec 18, 2026, 9:49:06 AM PST"
-    },
-    {
-      "id": "dealnews-electronics-1797615996000-rokuselectseries434kuhds",
-      "title": "Roku Select Series 43\" 4K UHD Smart TV for $180 + free shipping",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 180,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 78,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142",
-      "timeDetected": "2026-12-18T17:46:36.000Z",
-      "detectedTimestamp": 1797615996000,
-      "directBuyUrl": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142",
-      "specsSummary": "At Amazon, this Roku Select Series 43\" 4K smart TV is $70 off the regular price. The current price is $11 below its 90-day average. The TV supports HDR10 and comes with a voice remote, and it works with Alexa, Google Ass...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Roku%20Select%20Series%2043%22%204K%20UHD%20Smart%20TV%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 51,
-      "seenAtPT": "Dec 18, 2026, 9:46:36 AM PST"
-    },
-    {
-      "id": "dealnews-electronics-1797615671000-jblcharge6portablewaterp",
-      "title": "JBL Charge 6 Portable Waterproof Bluetooth Speaker for $140 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 140,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 52,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142",
-      "timeDetected": "2026-12-18T17:41:11.000Z",
-      "detectedTimestamp": 1797615671000,
-      "directBuyUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142",
-      "specsSummary": "Amazon has the JBL Charge 6 Bluetooth speaker at 30% off the regular price. That price is $13 below its 90-day average on Amazon. The speaker is waterproof and dustproof, plays for up to 28 hours, and has a built-in powe...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=JBL%20Charge%206%20Portable%20Waterproof%20Bluetooth%20Speaker%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 51,
-      "seenAtPT": "Dec 18, 2026, 9:41:11 AM PST"
-    },
-    {
-      "id": "sd-monitor-1797608551000-msimag341cqpqdoledx28342",
-      "title": "MSI MAG 341CQP QD-OLED X28 34.2\" 2K WQHD (3440 x 1440) 280Hz Curved Screen UltaWide Gaming Monitor $579.99",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 579.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 74,
-      "retailer": "Micro Center",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T15:42:31.000Z",
-      "detectedTimestamp": 1797608551000,
-      "directBuyUrl": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.microcenter .com/produ...ng-monitor 3440 x 1440 Resolution 280 Hz Refresh Rate, 0.03 ms Response Time, QD-OLED Panel USB Type-C DP Alt Mode; HDMI 2.1; DisplayPort 1.4a AMD FreeSync Premium Pro, NVIDIA G-Sync ...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20MAG%20341CQP%20QD-OLED%20X28%2034.2%22%202K%20WQHD%203440%20x%201440%20280Hz%20Curved%20Screen%20UltaWide%20Gaming%20M"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 51,
-      "seenAtPT": "Dec 18, 2026, 7:42:31 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797589255000-openboxesgigabytegaminga",
-      "title": "Open Boxes: GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $808.99",
-      "skuOrAsin": "",
-      "category": "pc-parts",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 808.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Open-Box",
-      "upvoteScore": 7,
-      "substanceScore": 66,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T10:20:55.000Z",
-      "detectedTimestamp": 1797589255000,
-      "directBuyUrl": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Open Boxes [ bestbuy.com ] (YMMV) available: Excellent - $870.99 Good - $839.99 Fair - $808.99 GIGABYTE GAMING A16 Gaming Laptop 165Hz 1920x1200 WUXGA RTX 5050 AMD Ryzen 7 170 512GB SSD 16GB DDR5 RAM Black Steel - Open B...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Open%20Boxes%3A%20GIGABYTE%20GAMING%20A16%3A%2016%22%20FHD%2B%20IPS%20165Hz%2C%20RTX%205050%2C%20Ryzen%207%20170%2C%2016GB%20DDR5%2C%20512"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 51,
-      "seenAtPT": "Dec 18, 2026, 2:20:55 AM PST"
+      "hotScore": 53,
+      "seenAtPT": "Dec 18, 2026, 9:20:18 AM PST"
     },
     {
       "id": "sd-tv-1797588346000-55sonybravia6oled4khdrsm",
@@ -1560,8 +1042,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 8,
-      "substanceScore": 66,
+      "upvoteScore": 12,
+      "substanceScore": 62,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20553177-55-sony-bravia-6-oled-4k-hdr-smart-google-tv-k55a60-899-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1584,8 +1066,245 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 51,
+      "hotScore": 52,
       "seenAtPT": "Dec 18, 2026, 2:05:46 AM PST"
+    },
+    {
+      "id": "sd-laptop-1797617585000-156msicyborg144hzfhdgami",
+      "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 @Walmart",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 899,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 3,
+      "substanceScore": 74,
+      "retailer": "Walmart",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T18:13:05.000Z",
+      "detectedTimestamp": 1797617585000,
+      "directBuyUrl": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 https://www.walmart.com/ip/MSI-Cy...0511916040 [LIST][*] Model # : Cyborg A15 AI B2HWEKG-252US[*] Battery Type : Lithium-Polym...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=15.6%22%20MSI%20Cyborg%20144Hz%20FHD%20Gaming%20Laptop%3A%20AMD%20Ryzen%207%20260%2C%20RTX%205050%2C%2016GB%20RAM%2C%20512GB%20SSD%20%40"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20555973-15-6-msi-cyborg-144hz-fhd-gaming-laptop-amd-ryzen-7-260-rtx-5050-16gb-ram-512gb-ssd-899-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 51,
+      "seenAtPT": "Dec 18, 2026, 10:13:05 AM PST"
+    },
+    {
+      "id": "sd-monitor-1797608551000-msimag341cqpqdoledx28342",
+      "title": "MSI MAG 341CQP QD-OLED X28 34.2\" 2K WQHD (3440 x 1440) 280Hz Curved Screen UltaWide Gaming Monitor $579.99",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 579.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 3,
+      "substanceScore": 67,
+      "retailer": "Micro Center",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T15:42:31.000Z",
+      "detectedTimestamp": 1797608551000,
+      "directBuyUrl": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.microcenter .com/produ...ng-monitor 3440 x 1440 Resolution 280 Hz Refresh Rate, 0.03 ms Response Time, QD-OLED Panel USB Type-C DP Alt Mode; HDMI 2.1; DisplayPort 1.4a AMD FreeSync Premium Pro, NVIDIA G-Sync ...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20MAG%20341CQP%20QD-OLED%20X28%2034.2%22%202K%20WQHD%203440%20x%201440%20280Hz%20Curved%20Screen%20UltaWide%20Gaming%20M"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals monitor search",
+          "uri": "https://slickdeals.net/f/20554947-msi-mag-341cqp-qd-oled-x28-34-2-2k-wqhd-3440-x-1440-280hz-curved-screen-ultawide-gaming-monitor-579-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 49,
+      "seenAtPT": "Dec 18, 2026, 7:42:31 AM PST"
+    },
+    {
+      "id": "sd-tv-1797574434000-85tcls4cfseries4kledsmar",
+      "title": "85\" TCL S4CF Series 4K LED Smart TV w/ Fire TV (2026) $549.99 + Free Store Pickup at Best Buy",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 549.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 13,
+      "substanceScore": 54,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T06:13:54.000Z",
+      "detectedTimestamp": 1797574434000,
+      "directBuyUrl": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Best Buy [ bestbuy.com ] has 85\" TCL S4CF Series 4K LED Smart TV w/ Fire TV (2026) on sale for $549.99 . Shipping is free for My Best Buy members ( free to join [ bestbuy.com ] ). Otherwise, select free store pickup wher...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=85%22%20TCL%20S4CF%20Series%204K%20LED%20Smart%20TV%20w%2F%20Fire%20TV%202026%20%2B%20Free%20Store%20Pickup"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 49,
+      "seenAtPT": "Dec 17, 2026, 10:13:54 PM PST"
+    },
+    {
+      "id": "dealnews-electronics-1797616146000-viziovqd50m08quantumseri",
+      "title": "Vizio VQD50M-08 Quantum Series 50\" QLED 4K Smart TV for $187 + free shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 187,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 70,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T17:49:06.000Z",
+      "detectedTimestamp": 1797616146000,
+      "directBuyUrl": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142",
+      "specsSummary": "This Vizio 50\" Quantum 4K QLED TV is $187 at Walmart, $111 off, and tied for the best price we've seen. That matches all-time low at Amazon, too. It has Dolby Vision HDR, Wi-Fi 6, and a voice remote, and it supports AirP...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Vizio%20VQD50M-08%20Quantum%20Series%2050%22%20QLED%204K%20Smart%20TV%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/products/Vizio/Vizio-VQD50-M-08-Quantum-Series-50-QLED-4-K-Smart-TV/494580.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 48,
+      "seenAtPT": "Dec 18, 2026, 9:49:06 AM PST"
+    },
+    {
+      "id": "dealnews-electronics-1797615996000-rokuselectseries434kuhds",
+      "title": "Roku Select Series 43\" 4K UHD Smart TV for $180 + free shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 180,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 70,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T17:46:36.000Z",
+      "detectedTimestamp": 1797615996000,
+      "directBuyUrl": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142",
+      "specsSummary": "At Amazon, this Roku Select Series 43\" 4K smart TV is $70 off the regular price. The current price is $11 below its 90-day average. The TV supports HDR10 and comes with a voice remote, and it works with Alexa, Google Ass...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Roku%20Select%20Series%2043%22%204K%20UHD%20Smart%20TV%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/Roku-Select-Series-43-4-K-UHD-Smart-TV-for-180-free-shipping/22516185.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 48,
+      "seenAtPT": "Dec 18, 2026, 9:46:36 AM PST"
+    },
+    {
+      "id": "dealnews-electronics-1797615671000-jblcharge6portablewaterp",
+      "title": "JBL Charge 6 Portable Waterproof Bluetooth Speaker for $140 + free shipping",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 140,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 44,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T17:41:11.000Z",
+      "detectedTimestamp": 1797615671000,
+      "directBuyUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142",
+      "specsSummary": "Amazon has the JBL Charge 6 Bluetooth speaker at 30% off the regular price. That price is $13 below its 90-day average on Amazon. The speaker is waterproof and dustproof, plays for up to 28 hours, and has a built-in powe...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=JBL%20Charge%206%20Portable%20Waterproof%20Bluetooth%20Speaker%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22516169.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 48,
+      "seenAtPT": "Dec 18, 2026, 9:41:11 AM PST"
     },
     {
       "id": "sd-tv-1797584016000-ac21041683lgoled83g3puag",
@@ -1601,7 +1320,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 9,
-      "substanceScore": 64,
+      "substanceScore": 56,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20553018-ac-2104-16-83-lg-oled83g3pua-g3-4k-smart-oled-evo-tv-2023-model-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1632,7 +1351,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 51,
+      "hotScore": 48,
       "seenAtPT": "Dec 18, 2026, 12:53:36 AM PST"
     },
     {
@@ -1648,7 +1367,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 76,
+      "substanceScore": 68,
       "retailer": "Best Buy",
       "sourceChannel": "9to5Toys",
       "sourceUrl": "https://9to5toys.com/2026/12/18/samsung-27-inch-qhd-180hz-odyssey-g5-gaming-monitor-all-time-low/",
@@ -1671,7 +1390,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 50,
+      "hotScore": 47,
       "seenAtPT": "Dec 18, 2026, 9:08:24 AM PST"
     },
     {
@@ -1687,7 +1406,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Refurbished",
-      "substanceScore": 50,
+      "substanceScore": 42,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/Refurb-Apple-Watch-Ultra-49-mm-GPS-Cellular-Titanium-Smartwatch-for-260-free-shipping-w-Prime/22516093.html?iref=rss-c142",
@@ -1710,48 +1429,48 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "wearables",
-      "hotScore": 50,
+      "hotScore": 47,
       "seenAtPT": "Dec 18, 2026, 8:40:56 AM PST"
     },
     {
-      "id": "sd-tv-1797574434000-85tcls4cfseries4kledsmar",
-      "title": "85\" TCL S4CF Series 4K LED Smart TV w/ Fire TV (2026) $549.99 + Free Store Pickup at Best Buy",
+      "id": "sd-laptop-1797589255000-openboxesgigabytegaminga",
+      "title": "Open Boxes: GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $808.99",
       "skuOrAsin": "",
-      "category": "tvs-monitors",
+      "category": "pc-parts",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 549.99,
+      "glitchPrice": 808.99,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 11,
-      "substanceScore": 60,
+      "condition": "Open-Box",
+      "upvoteScore": 7,
+      "substanceScore": 58,
       "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T06:13:54.000Z",
-      "detectedTimestamp": 1797574434000,
-      "directBuyUrl": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Best Buy [ bestbuy.com ] has 85\" TCL S4CF Series 4K LED Smart TV w/ Fire TV (2026) on sale for $549.99 . Shipping is free for My Best Buy members ( free to join [ bestbuy.com ] ). Otherwise, select free store pickup wher...",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T10:20:55.000Z",
+      "detectedTimestamp": 1797589255000,
+      "directBuyUrl": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Open Boxes [ bestbuy.com ] (YMMV) available: Excellent - $870.99 Good - $839.99 Fair - $808.99 GIGABYTE GAMING A16 Gaming Laptop 165Hz 1920x1200 WUXGA RTX 5050 AMD Ryzen 7 170 512GB SSD 16GB DDR5 RAM Black Steel - Open B...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=85%22%20TCL%20S4CF%20Series%204K%20LED%20Smart%20TV%20w%2F%20Fire%20TV%202026%20%2B%20Free%20Store%20Pickup"
+          "uri": "https://www.google.com/search?tbm=shop&q=Open%20Boxes%3A%20GIGABYTE%20GAMING%20A16%3A%2016%22%20FHD%2B%20IPS%20165Hz%2C%20RTX%205050%2C%20Ryzen%207%20170%2C%2016GB%20DDR5%2C%20512"
         }
       ],
       "groundingSources": [
         {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20552337-85-tcl-s4cf-series-4k-led-smart-tv-w-fire-tv-2026-549-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20553210-open-boxes-gigabyte-gaming-a16-16-fhd-ips-165hz-rtx-5050-ryzen-7-170-16gb-ddr5-512gb-ssd-808-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 50,
-      "seenAtPT": "Dec 17, 2026, 10:13:54 PM PST"
+      "hotCategory": "laptops-pcs",
+      "hotScore": 47,
+      "seenAtPT": "Dec 18, 2026, 2:20:55 AM PST"
     },
     {
       "id": "dealnews-electronics-1797610233000-lgoledevog3series834khdr",
@@ -1766,7 +1485,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 74,
+      "substanceScore": 66,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/LG-OLED-evo-G3-Series-83-4-K-HDR-UHD-Smart-TV-for-2-104-free-shipping/22516054.html?iref=rss-c142",
@@ -1789,86 +1508,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 49,
+      "hotScore": 46,
       "seenAtPT": "Dec 18, 2026, 8:10:33 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1797605015000-applemacbookprom6142lapt",
-      "title": "Apple MacBook Pro M6 14.2\" Laptop for $1,849 + free shipping",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1849,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 70,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39",
-      "timeDetected": "2026-12-18T14:43:35.000Z",
-      "detectedTimestamp": 1797605015000,
-      "directBuyUrl": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39",
-      "specsSummary": "At Amazon, this Apple MacBook Pro 14.2\" laptop with the M6 chip is $1,849. That price is $39 below the 90-day average, and $30 less than you'd pay elsewhere. The laptop has a 14.2\" Liquid Retina XDR display, an HDMI port...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20MacBook%20Pro%20M6%2014.2%22%20Laptop%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 48,
-      "seenAtPT": "Dec 18, 2026, 6:43:35 AM PST"
-    },
-    {
-      "id": "dealnews-electronics-1797604414000-unlockedappleiphone17pro",
-      "title": "Unlocked Apple iPhone 17 Pro Max 256GB for $1,150 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1150,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 45,
-      "retailer": "Best Buy",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142",
-      "timeDetected": "2026-12-18T14:33:34.000Z",
-      "detectedTimestamp": 1797604414000,
-      "directBuyUrl": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142",
-      "specsSummary": "At Best Buy, the unlocked Apple iPhone 17 Pro Max 256GB in Cosmic Orange is $50 off. Plus, customers who activate it on Verizon or AT&T pay $1,050 instead. That's the best price we could find for it new, since it's incre...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Unlocked%20Apple%20iPhone%2017%20Pro%20Max%20256GB%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "phones",
-      "hotScore": 48,
-      "seenAtPT": "Dec 18, 2026, 6:33:34 AM PST"
     },
     {
       "id": "sd-monitor-1797592196000-12999asustufgaming27fhdi",
@@ -1883,8 +1524,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 65,
+      "upvoteScore": 5,
+      "substanceScore": 58,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20553426-129-99-asus-tuf-gaming-27-fhd-ips-200hz-0-3ms-gaming-monitor-with-g-sync-freesync-premium-and-hdr-displayport-hdmi-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1907,47 +1548,86 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 48,
+      "hotScore": 46,
       "seenAtPT": "Dec 18, 2026, 3:09:56 AM PST"
     },
     {
-      "id": "9to5toys-1797600266000-bestbangforyourbuckandro",
-      "title": "Best bang for your buck Android tablet gift: New Amazon Alexa models from just $130 (All-time lows)",
+      "id": "dealnews-computers-1797605015000-applemacbookprom6142lapt",
+      "title": "Apple MacBook Pro M6 14.2\" Laptop for $1,849 + free shipping",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1849,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 62,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39",
+      "timeDetected": "2026-12-18T14:43:35.000Z",
+      "detectedTimestamp": 1797605015000,
+      "directBuyUrl": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39",
+      "specsSummary": "At Amazon, this Apple MacBook Pro 14.2\" laptop with the M6 chip is $1,849. That price is $39 below the 90-day average, and $30 less than you'd pay elsewhere. The laptop has a 14.2\" Liquid Retina XDR display, an HDMI port...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20MacBook%20Pro%20M6%2014.2%22%20Laptop%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/products/Apple/Apple-Mac-Book-Pro-M6-14-2-Laptop/561555.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 45,
+      "seenAtPT": "Dec 18, 2026, 6:43:35 AM PST"
+    },
+    {
+      "id": "dealnews-electronics-1797604414000-unlockedappleiphone17pro",
+      "title": "Unlocked Apple iPhone 17 Pro Max 256GB for $1,150 + free shipping",
       "skuOrAsin": "",
       "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 130,
+      "glitchPrice": 1150,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
-      "condition": "New",
-      "substanceScore": 42,
-      "retailer": "Amazon",
-      "sourceChannel": "9to5Toys",
-      "sourceUrl": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/",
-      "timeDetected": "2026-12-18T13:24:26.000Z",
-      "detectedTimestamp": 1797600266000,
-      "directBuyUrl": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/",
-      "specsSummary": "Amazon’s brand new Alexa Tablets are delivering some of the best value in Android tabs this holiday season, and the entire lineup is sitting at all-time low pricing with holiday delivery right now at up to $160 off . The...",
+      "condition": "Unverified condition",
+      "substanceScore": 37,
+      "retailer": "Best Buy",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T14:33:34.000Z",
+      "detectedTimestamp": 1797604414000,
+      "directBuyUrl": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142",
+      "specsSummary": "At Best Buy, the unlocked Apple iPhone 17 Pro Max 256GB in Cosmic Orange is $50 off. Plus, customers who activate it on Verizon or AT&T pay $1,050 instead. That's the best price we could find for it new, since it's incre...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Best%20bang%20for%20your%20buck%20Android%20tablet%20gift%3A%20New%20Amazon%20Alexa%20models%20from%20just%20All-time%20lo"
+          "uri": "https://www.google.com/search?tbm=shop&q=Unlocked%20Apple%20iPhone%2017%20Pro%20Max%20256GB%20for%20%2B"
         }
       ],
       "groundingSources": [
         {
-          "title": "9to5Toys",
-          "uri": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/"
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/Unlocked-Apple-iPhone-17-Pro-Max-256-GB-for-1-150-free-shipping/22515922.html?iref=rss-c142"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "tablets",
-      "hotScore": 47,
-      "seenAtPT": "Dec 18, 2026, 5:24:26 AM PST"
+      "hotCategory": "phones",
+      "hotScore": 45,
+      "seenAtPT": "Dec 18, 2026, 6:33:34 AM PST"
     },
     {
       "id": "sd-monitor-1797593886000-649asusrogstrix274koled2",
@@ -1962,8 +1642,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 64,
+      "upvoteScore": 3,
+      "substanceScore": 57,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20553573-649-asus-rog-strix-27-4k-oled-240hz-0-03ms-gaming-monitor-with-freesync-premium-pro-and-hdr-displayport-hdmi-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1986,7 +1666,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 47,
+      "hotScore": 45,
       "seenAtPT": "Dec 18, 2026, 3:38:06 AM PST"
     },
     {
@@ -2002,8 +1682,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 59,
+      "upvoteScore": 5,
+      "substanceScore": 52,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20552955-75-lg-mrgb95-micro-rgb-evo-ai-4k-smart-webos-tv-42-lg-c6-oled-evo-ai-4k-smart-webos-tv-1999-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2026,48 +1706,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 46,
+      "hotScore": 44,
       "seenAtPT": "Dec 18, 2026, 12:41:37 AM PST"
-    },
-    {
-      "id": "sd-tv-1797577626000-55lgnu700bserieslednanoa",
-      "title": "55\" LG NU700B Series LED Nano AI 4K UHD Smart webOS TV (2026) $229.99 @Best Buy",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 229.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 6,
-      "substanceScore": 57,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T07:07:06.000Z",
-      "detectedTimestamp": 1797577626000,
-      "directBuyUrl": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.bestbuy.com/product/l...JJ8VPZK5F7 [LIST][*] Display Type : LED[*] Resolution : 4K (2160p)[*] Screen Size Class : 55 inches[*] High Dynamic Range (HDR) : Yes[*] High Dynamic Range Format : HDR 10, Hybrid Log-...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=55%22%20LG%20NU700B%20Series%20LED%20Nano%20AI%204K%20UHD%20Smart%20webOS%20TV%202026%20%40Best%20Buy"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 46,
-      "seenAtPT": "Dec 17, 2026, 11:07:06 PM PST"
     },
     {
       "id": "sd-monitor-1797574404000-15999samsung27odysseyg5g",
@@ -2082,8 +1722,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 7,
-      "substanceScore": 56,
+      "upvoteScore": 8,
+      "substanceScore": 49,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20552334-159-99-samsung-27-odyssey-g5-g50f-qhd-180hz-fast-ips-gaming-monitor-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2106,8 +1746,127 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 46,
+      "hotScore": 44,
       "seenAtPT": "Dec 17, 2026, 10:13:24 PM PST"
+    },
+    {
+      "id": "9to5toys-1797600266000-bestbangforyourbuckandro",
+      "title": "Best bang for your buck Android tablet gift: New Amazon Alexa models from just $130 (All-time lows)",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 130,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "New",
+      "substanceScore": 34,
+      "retailer": "Amazon",
+      "sourceChannel": "9to5Toys",
+      "sourceUrl": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/",
+      "timeDetected": "2026-12-18T13:24:26.000Z",
+      "detectedTimestamp": 1797600266000,
+      "directBuyUrl": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/",
+      "specsSummary": "Amazon’s brand new Alexa Tablets are delivering some of the best value in Android tabs this holiday season, and the entire lineup is sitting at all-time low pricing with holiday delivery right now at up to $160 off . The...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Best%20bang%20for%20your%20buck%20Android%20tablet%20gift%3A%20New%20Amazon%20Alexa%20models%20from%20just%20All-time%20lo"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "9to5Toys",
+          "uri": "https://9to5toys.com/2026/12/18/best-android-tablet-gift-amazon-alexa/"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tablets",
+      "hotScore": 43,
+      "seenAtPT": "Dec 18, 2026, 5:24:26 AM PST"
+    },
+    {
+      "id": "sd-tv-1797577626000-55lgnu700bserieslednanoa",
+      "title": "55\" LG NU700B Series LED Nano AI 4K UHD Smart webOS TV (2026) $229.99 @Best Buy",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 229.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 6,
+      "substanceScore": 49,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T07:07:06.000Z",
+      "detectedTimestamp": 1797577626000,
+      "directBuyUrl": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.bestbuy.com/product/l...JJ8VPZK5F7 [LIST][*] Display Type : LED[*] Resolution : 4K (2160p)[*] Screen Size Class : 55 inches[*] High Dynamic Range (HDR) : Yes[*] High Dynamic Range Format : HDR 10, Hybrid Log-...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=55%22%20LG%20NU700B%20Series%20LED%20Nano%20AI%204K%20UHD%20Smart%20webOS%20TV%202026%20%40Best%20Buy"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20552649-55-lg-nu700b-series-led-nano-ai-4k-uhd-smart-webos-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 43,
+      "seenAtPT": "Dec 17, 2026, 11:07:06 PM PST"
+    },
+    {
+      "id": "sd-tv-1797577442000-50hisensem7miniledseries",
+      "title": "50\" HIsense M7 MiniLED Series Hi-QLED 4K UHD Smart Roku TV (2026) $229.99 & More @Best Buy",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 229.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 6,
+      "substanceScore": 49,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-more-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T07:04:02.000Z",
+      "detectedTimestamp": 1797577442000,
+      "directBuyUrl": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-more-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "[LIST][*] 50\" [ bestbuy.com ] $229.99 [*] 55\" [ bestbuy.com ] $299.99 [*] 65\" [ bestbuy.com ] $399.99 [*] 75\" [ bestbuy.com ] $499.99 [LIST][*]50\" [bestbuy.com] *$229.99*[*]55\" [bestbuy.com] *$299.99*[*]65\" [bestbuy.com]...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=50%22%20HIsense%20M7%20MiniLED%20Series%20Hi-QLED%204K%20UHD%20Smart%20Roku%20TV%202026%20%26%20More%20%40Best%20Buy"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-more-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 43,
+      "seenAtPT": "Dec 17, 2026, 11:04:02 PM PST"
     },
     {
       "id": "dealnews-computers-1797593781000-samsungodysseyg5g50f27hd",
@@ -2122,7 +1881,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 62,
+      "substanceScore": 54,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/products/Samsung/Samsung-Odyssey-G5-G50-F-27-HDR10-IPS-LED-Monitor/550283.html?iref=rss-c39",
@@ -2145,8 +1904,48 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 45,
+      "hotScore": 42,
       "seenAtPT": "Dec 18, 2026, 3:36:21 AM PST"
+    },
+    {
+      "id": "sd-laptop-1797586643000-hpomnibookxflip2in1142kt",
+      "title": "HP - OmniBook X Flip 2-in-1 - 14\" 2K Touchscreen - Intel Core Ultra 5 226V - 16GB, 512GB $650",
+      "skuOrAsin": "",
+      "category": "pc-parts",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 650,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Open-Box",
+      "upvoteScore": 2,
+      "substanceScore": 51,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T09:37:23.000Z",
+      "detectedTimestamp": 1797586643000,
+      "directBuyUrl": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "HP - OmniBook X Flip 2-in-1 - 14\" 2K Touchscreen Laptop - Intel Core Ultra 5 226V (2024) - 16GB Memory - 512GB Storage - Atmospheric Blue 14-fm0013dx $650 https://www.bestbuy.com/product/h...JJGQJRKGTJ Open Box - Excelle...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=HP%20-%20OmniBook%20X%20Flip%202-in-1%20-%2014%22%202K%20Touchscreen%20-%20Intel%20Core%20Ultra%205%20226V%20-%2016GB%2C%20512GB"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 42,
+      "seenAtPT": "Dec 18, 2026, 1:37:23 AM PST"
     },
     {
       "id": "sd-monitor-1797593102000-samsung27odysseyg5g53f14",
@@ -2162,7 +1961,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 0,
-      "substanceScore": 62,
+      "substanceScore": 54,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20553501-samsung-27-odyssey-g5-g53f-1440p-200hz-ips-gaming-monitor-149?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2193,48 +1992,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 45,
+      "hotScore": 41,
       "seenAtPT": "Dec 18, 2026, 3:25:02 AM PST"
-    },
-    {
-      "id": "sd-laptop-1797586643000-hpomnibookxflip2in1142kt",
-      "title": "HP - OmniBook X Flip 2-in-1 - 14\" 2K Touchscreen - Intel Core Ultra 5 226V - 16GB, 512GB $650",
-      "skuOrAsin": "",
-      "category": "pc-parts",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 650,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Open-Box",
-      "upvoteScore": 2,
-      "substanceScore": 59,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T09:37:23.000Z",
-      "detectedTimestamp": 1797586643000,
-      "directBuyUrl": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "HP - OmniBook X Flip 2-in-1 - 14\" 2K Touchscreen Laptop - Intel Core Ultra 5 226V (2024) - 16GB Memory - 512GB Storage - Atmospheric Blue 14-fm0013dx $650 https://www.bestbuy.com/product/h...JJGQJRKGTJ Open Box - Excelle...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=HP%20-%20OmniBook%20X%20Flip%202-in-1%20-%2014%22%202K%20Touchscreen%20-%20Intel%20Core%20Ultra%205%20226V%20-%2016GB%2C%20512GB"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20553096-hp-omnibook-x-flip-2-in-1-14-2k-touchscreen-intel-core-ultra-5-226v-16gb-512gb-650?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 45,
-      "seenAtPT": "Dec 18, 2026, 1:37:23 AM PST"
     },
     {
       "id": "dealnews-computers-1797591021000-hp16bu0116dxomnibook3cor",
@@ -2249,7 +2008,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 60,
+      "substanceScore": 52,
       "retailer": "Best Buy",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/products/HP/HP-16-bu0116-dx-Omni-Book-3-Core-5-320-16-Touch-Laptop/573953.html?iref=rss-c39",
@@ -2272,7 +2031,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 44,
+      "hotScore": 41,
       "seenAtPT": "Dec 18, 2026, 2:50:21 AM PST"
     },
     {
@@ -2288,7 +2047,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 59,
+      "substanceScore": 51,
       "retailer": "Best Buy",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/products/TCL/TCL-M8-LF-Series-50-M8-LF-50-4-K-HDR-144-Hz-Mini-LED-UHD-Smart-TV/566457.html?iref=rss-c142",
@@ -2311,47 +2070,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 44,
+      "hotScore": 41,
       "seenAtPT": "Dec 18, 2026, 2:29:12 AM PST"
-    },
-    {
-      "id": "dealnews-electronics-1797589152000-beatsstudioprowirelessno",
-      "title": "Beats Studio Pro Wireless Noise Cancelling Over-the-Ear Headphones for $140 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 140,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 34,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142",
-      "timeDetected": "2026-12-18T10:19:12.000Z",
-      "detectedTimestamp": 1797589152000,
-      "directBuyUrl": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142",
-      "specsSummary": "Best Buy offers these Beats Studio Pro headphones for $139.99 in a doorbuster deal. That's $10 less than you'd pay at Amazon. Battery life runs up to 40 hours with noise cancelling off, or up to 24 hours with it on. They...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Beats%20Studio%20Pro%20Wireless%20Noise%20Cancelling%20Over-the-Ear%20Headphones%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "audio",
-      "hotScore": 44,
-      "seenAtPT": "Dec 18, 2026, 2:19:12 AM PST"
     },
     {
       "id": "sd-laptop-1797587857000-hpomnibook5142koledtouch",
@@ -2367,7 +2087,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 1,
-      "substanceScore": 59,
+      "substanceScore": 51,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20553159-hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-8gb-512gb-500?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2390,48 +2110,47 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 44,
+      "hotScore": 41,
       "seenAtPT": "Dec 18, 2026, 1:57:37 AM PST"
     },
     {
-      "id": "sd-tv-1797577442000-50hisensem7miniledseries",
-      "title": "50\" HIsense M7 MiniLED Series Hi-QLED 4K UHD Smart Roku TV (2026) $229.99 @Best Buy",
+      "id": "dealnews-electronics-1797589152000-beatsstudioprowirelessno",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Over-the-Ear Headphones for $140 + free shipping",
       "skuOrAsin": "",
-      "category": "tvs-monitors",
+      "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 229.99,
+      "glitchPrice": 140,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 4,
-      "substanceScore": 55,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-18T07:04:02.000Z",
-      "detectedTimestamp": 1797577442000,
-      "directBuyUrl": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.bestbuy.com/product/h...J3Z9Z42FSR [LIST][*] Display Type : LED[*] Resolution : 4K (2160p)[*] Screen Size Class : 50 inches[*] High Dynamic Range (HDR) : Yes[*] High Dynamic Range Format : Dolby Vision, HDR 1...",
+      "substanceScore": 26,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T10:19:12.000Z",
+      "detectedTimestamp": 1797589152000,
+      "directBuyUrl": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142",
+      "specsSummary": "Best Buy offers these Beats Studio Pro headphones for $139.99 in a doorbuster deal. That's $10 less than you'd pay at Amazon. Battery life runs up to 40 hours with noise cancelling off, or up to 24 hours with it on. They...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=50%22%20HIsense%20M7%20MiniLED%20Series%20Hi-QLED%204K%20UHD%20Smart%20Roku%20TV%202026%20%40Best%20Buy"
+          "uri": "https://www.google.com/search?tbm=shop&q=Beats%20Studio%20Pro%20Wireless%20Noise%20Cancelling%20Over-the-Ear%20Headphones%20for%20%2B"
         }
       ],
       "groundingSources": [
         {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20552634-50-hisense-m7-miniled-series-hi-qled-4k-uhd-smart-roku-tv-2026-229-99-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/products/Beats/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-the-Ear-Headphones/570059.html?iref=rss-c142"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 44,
-      "seenAtPT": "Dec 17, 2026, 11:04:02 PM PST"
+      "hotCategory": "audio",
+      "hotScore": 40,
+      "seenAtPT": "Dec 18, 2026, 2:19:12 AM PST"
     },
     {
       "id": "sd-laptop-1797588378000-asusv16162kgaminglaptopi",
@@ -2447,7 +2166,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 0,
-      "substanceScore": 58,
+      "substanceScore": 50,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20553183-asus-v16-16-2k-gaming-laptop-intel-core-7-processor-240h-with-nvidia-geforce-rtx-5050-8gb-512gb-900?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2470,7 +2189,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 43,
+      "hotScore": 40,
       "seenAtPT": "Dec 18, 2026, 2:06:18 AM PST"
     },
     {
@@ -2486,7 +2205,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 58,
+      "substanceScore": 50,
       "retailer": "Best Buy",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/products/Lenovo/Lenovo-Idea-Pad-Slim-3-i-Intel-N150-15-6-Laptop/498298.html?iref=rss-c39",
@@ -2509,7 +2228,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 43,
+      "hotScore": 40,
       "seenAtPT": "Dec 18, 2026, 2:04:57 AM PST"
     },
     {
@@ -2526,7 +2245,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Open-Box",
       "upvoteScore": -3,
-      "substanceScore": 58,
+      "substanceScore": 50,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20553132-open-box-dell-15-6-2k-touchscreen-intel-13th-generation-core-i7-1355u-16gb-512gb-551?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -2549,8 +2268,285 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 43,
+      "hotScore": 40,
       "seenAtPT": "Dec 18, 2026, 1:51:02 AM PST"
+    },
+    {
+      "id": "dealnews-computers-1797586926000-applemacbookneoa18pro13l",
+      "title": "Apple MacBook Neo A18 Pro 13\" Laptop for $719 + free shipping w/ Prime",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 719,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 49,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-for-719-free-shipping-w-Prime/22515550.html?iref=rss-c39",
+      "timeDetected": "2026-12-18T09:42:06.000Z",
+      "detectedTimestamp": 1797586926000,
+      "directBuyUrl": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-for-719-free-shipping-w-Prime/22515550.html?iref=rss-c39",
+      "specsSummary": "At Amazon, this Apple MacBook Neo 13\" laptop is $80 off. That's within $20 of the all-time low on Cyber Monday. It has 8GB of memory and 512GB of storage. Shipping is free. Buy Now at Amazon Features 13\" display that sup...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Apple%20MacBook%20Neo%20A18%20Pro%2013%22%20Laptop%20for%20%2B%20w%2F"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-for-719-free-shipping-w-Prime/22515550.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 40,
+      "seenAtPT": "Dec 18, 2026, 1:42:06 AM PST"
+    },
+    {
+      "id": "sd-tv-1797576593000-55insigniaf50series4kuhd",
+      "title": "55\" Insignia F50 Series 4K UHD LED Smart Fire TV (NS-55F502NA27) $169.99 + Free Store Pickup at Best Buy",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 169.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 3,
+      "substanceScore": 45,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20552574-55-insignia-f50-series-4k-uhd-led-smart-fire-tv-ns-55f502na27-169-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T06:49:53.000Z",
+      "detectedTimestamp": 1797576593000,
+      "directBuyUrl": "https://slickdeals.net/f/20552574-55-insignia-f50-series-4k-uhd-led-smart-fire-tv-ns-55f502na27-169-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Best Buy [ bestbuy.com ] has 55\" Insignia F50 Series 4K UHD LED Smart Fire TV (NS-55F502NA27) on sale for $169.99 . Shipping is free for My Best Buy members ( free to join [ bestbuy.com ] ). Otherwise, select free store ...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=55%22%20Insignia%20F50%20Series%204K%20UHD%20LED%20Smart%20Fire%20TV%20NS-55F502NA27%20%2B%20Free%20Store%20Pickup"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20552574-55-insignia-f50-series-4k-uhd-led-smart-fire-tv-ns-55f502na27-169-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 40,
+      "seenAtPT": "Dec 17, 2026, 10:49:53 PM PST"
+    },
+    {
+      "id": "dealnews-electronics-1797585784000-onn654khdruhdsmarttvfor2",
+      "title": "onn 65\" 4K HDR UHD Smart TV for $232 + free shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 232,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 49,
+      "retailer": "Walmart",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/products/Onn/onn-by-VIZIO-65-4-K-Dolby-Vision-HDR-LED-UHD-Smart-TV/573941.html?iref=rss-c142",
+      "timeDetected": "2026-12-18T09:23:04.000Z",
+      "detectedTimestamp": 1797585784000,
+      "directBuyUrl": "https://www.dealnews.com/products/Onn/onn-by-VIZIO-65-4-K-Dolby-Vision-HDR-LED-UHD-Smart-TV/573941.html?iref=rss-c142",
+      "specsSummary": "This onn 65\" 4K smart TV is $232 at Walmart right now. That's a $46 discount and a good price for a 4K smart TV of this size. It supports Dolby Vision and HDR10+ and has three HDMI ports. Shipping is free on this order, ...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=onn%2065%22%204K%20HDR%20UHD%20Smart%20TV%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/products/Onn/onn-by-VIZIO-65-4-K-Dolby-Vision-HDR-LED-UHD-Smart-TV/573941.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 39,
+      "seenAtPT": "Dec 18, 2026, 1:23:04 AM PST"
+    },
+    {
+      "id": "bensbargains-1797635580000-legoupscaledsantaminifig",
+      "title": "LEGO Up-Scaled Santa Minifigure $30 at Amazon",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 30,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 58,
+      "retailer": "Amazon",
+      "sourceChannel": "Ben's Bargains",
+      "sourceUrl": "https://bensbargains.com/bargain/lego-up-scaled-santa-minifigure-1106706/#rss",
+      "timeDetected": "2026-12-18T23:13:00.000Z",
+      "detectedTimestamp": 1797635580000,
+      "directBuyUrl": "https://bensbargains.com/bargain/lego-up-scaled-santa-minifigure-1106706/#rss",
+      "specsSummary": "Limited stock. Amazon has the 761-Piece LEGO Up-Scaled Santa Minifigure (40820) for $30 with free shipping on $35+ or with Prime.",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=LEGO%20Up-Scaled%20Santa%20Minifigure"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Ben's Bargains",
+          "uri": "https://bensbargains.com/bargain/lego-up-scaled-santa-minifigure-1106706/#rss"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "kids",
+      "hotScore": 35,
+      "seenAtPT": "Dec 18, 2026, 3:13:00 PM PST"
+    },
+    {
+      "id": "sd-monitor-1797556596000-lenovoultrawide343440x14",
+      "title": "Lenovo Ultrawide 34\" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 194.39,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 4,
+      "substanceScore": 32,
+      "retailer": "Lenovo",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20551401-lenovo-ultrawide-34-3440-x-1440-qhd-va-120hz-curved-monitor-l34w-4c-194-39?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T01:16:36.000Z",
+      "detectedTimestamp": 1797556596000,
+      "directBuyUrl": "https://slickdeals.net/f/20551401-lenovo-ultrawide-34-3440-x-1440-qhd-va-120hz-curved-monitor-l34w-4c-194-39?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Use codes MONITOR10 (this one should auto apply in the cart) and KAYJAYLIVE at checkout to take the total down to $196.64. Shipping is free. Specs:[list][*]34-inch VA Display[*]3440 x 1440 (WQHD) Resolution[*]120hz refre...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20Ultrawide%2034%22%203440%20x%201440%20QHD%20VA%20120Hz%20Curved%20Monitor%20L34W-4C%20-"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals monitor search",
+          "uri": "https://slickdeals.net/f/20551401-lenovo-ultrawide-34-3440-x-1440-qhd-va-120hz-curved-monitor-l34w-4c-194-39?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 35,
+      "seenAtPT": "Dec 17, 2026, 5:16:36 PM PST"
+    },
+    {
+      "id": "sd-tv-1797557143000-samsung77s85holed4kuhd12",
+      "title": "Samsung 77\" S85H OLED 4K UHD 120Hz Smart Tizen TV with Vision AI, HDR10+ & Dolby Atmos (2026) From $1175",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1175,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 2,
+      "substanceScore": 31,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20551428-samsung-77-s85h-oled-4k-uhd-120hz-smart-tizen-tv-with-vision-ai-hdr10-dolby-atmos-2026-from-1175?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T01:25:43.000Z",
+      "detectedTimestamp": 1797557143000,
+      "directBuyUrl": "https://slickdeals.net/f/20551428-samsung-77-s85h-oled-4k-uhd-120hz-smart-tizen-tv-with-vision-ai-hdr10-dolby-atmos-2026-from-1175?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Samsung 77\" S85H OLED 4K UHD 120Hz Smart Tizen TV with Vision AI, HDR10+ & Dolby Atmos (2026) From $1175 Fair $1175 - https://www.bestbuy.com/product/samsung-77-class-s85h-oled-4k-uhd-smartvision-ai-smart-tizen-tv-2026/J...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Samsung%2077%22%20S85H%20OLED%204K%20UHD%20120Hz%20Smart%20Tizen%20TV%20with%20Vision%20AI%2C%20HDR10%2B%20%26%20Dolby%20Atmos%20202"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20551428-samsung-77-s85h-oled-4k-uhd-120hz-smart-tizen-tv-with-vision-ai-hdr10-dolby-atmos-2026-from-1175?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 34,
+      "seenAtPT": "Dec 17, 2026, 5:25:43 PM PST"
+    },
+    {
+      "id": "sd-tv-1797613390000-americanpie9moviecollect",
+      "title": "american pie 9 movie collection apple tv $19.99",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 19.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 3,
+      "substanceScore": 71,
+      "retailer": "Lowe's",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20555556-american-pie-9-movie-collection-apple-tv-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-18T17:03:10.000Z",
+      "detectedTimestamp": 1797613390000,
+      "directBuyUrl": "https://slickdeals.net/f/20555556-american-pie-9-movie-collection-apple-tv-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "this is the lowest this bundle seems to get bundle includes the following American pie 4K American pie two 4K American wedding American Reunion American pie presents band camp American pie presents the naked mile America...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=american%20pie%209%20movie%20collection%20apple%20tv"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20555556-american-pie-9-movie-collection-apple-tv-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 32,
+      "seenAtPT": "Dec 18, 2026, 9:03:10 AM PST"
     }
   ],
   "groundingUrls": [
@@ -2625,22 +2621,22 @@
       "label": "Slickdeals Frontpage",
       "url": "https://slickdeals.net/",
       "itemsFetched": 25,
-      "dealsKept": 6,
-      "checkedAt": "2026-12-18T20:44:23.817Z",
+      "dealsKept": 3,
+      "checkedAt": "2026-12-18T23:55:12.416Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-popular",
       "label": "Slickdeals Popular",
       "url": "https://slickdeals.net/deals/",
       "itemsFetched": 25,
-      "dealsKept": 4,
-      "checkedAt": "2026-12-18T20:44:23.850Z",
+      "dealsKept": 0,
+      "checkedAt": "2026-12-18T23:55:12.456Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-price-mistake",
@@ -2648,10 +2644,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=price%20mistake&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.852Z",
+      "checkedAt": "2026-12-18T23:55:12.457Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-price-error",
@@ -2659,10 +2655,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=price%20error&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.853Z",
+      "checkedAt": "2026-12-18T23:55:12.459Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-glitch",
@@ -2670,10 +2666,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=glitch&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.855Z",
+      "checkedAt": "2026-12-18T23:55:12.460Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-tv",
@@ -2681,10 +2677,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=tv&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 14,
-      "checkedAt": "2026-12-18T20:44:23.856Z",
+      "checkedAt": "2026-12-18T23:55:12.461Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-laptop",
@@ -2692,10 +2688,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=laptop&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 15,
-      "checkedAt": "2026-12-18T20:44:23.857Z",
+      "checkedAt": "2026-12-18T23:55:12.462Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-monitor",
@@ -2703,10 +2699,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=monitor&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 16,
-      "checkedAt": "2026-12-18T20:44:23.858Z",
+      "checkedAt": "2026-12-18T23:55:12.463Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sd-gpu",
@@ -2714,10 +2710,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=rtx%20graphics%20card&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.859Z",
+      "checkedAt": "2026-12-18T23:55:12.464Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "reddit-deals",
@@ -2725,11 +2721,11 @@
       "url": "https://www.reddit.com/r/buildapcsales+LaptopDeals+deals+PriceMistakes+glitchdeals/new/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.865Z",
+      "checkedAt": "2026-12-18T23:55:12.470Z",
       "state": "error",
       "httpStatus": 404,
       "message": "HTTP 404",
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "reddit-monitors",
@@ -2737,11 +2733,11 @@
       "url": "https://www.reddit.com/r/Monitors/new/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:27.047Z",
+      "checkedAt": "2026-12-18T23:55:16.112Z",
       "state": "rate-limited",
       "httpStatus": 429,
       "message": "HTTP 429 - rate limited by the site",
-      "checkedAtPT": "Dec 18, 2026, 12:44:27 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:16 PM PST"
     },
     {
       "id": "woot",
@@ -2749,10 +2745,10 @@
       "url": "https://www.woot.com/category/computers",
       "itemsFetched": 6,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.860Z",
+      "checkedAt": "2026-12-18T23:55:12.465Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "sellout",
@@ -2760,10 +2756,10 @@
       "url": "https://sellout.woot.com/",
       "itemsFetched": 4,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.861Z",
+      "checkedAt": "2026-12-18T23:55:12.467Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "meh",
@@ -2771,21 +2767,21 @@
       "url": "https://meh.com/",
       "itemsFetched": 1,
       "dealsKept": 1,
-      "checkedAt": "2026-12-18T20:44:23.862Z",
+      "checkedAt": "2026-12-18T23:55:12.468Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "dealnews-electronics",
       "label": "DealNews Electronics",
       "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
       "itemsFetched": 48,
-      "dealsKept": 14,
-      "checkedAt": "2026-12-18T20:44:23.863Z",
+      "dealsKept": 13,
+      "checkedAt": "2026-12-18T23:55:12.468Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "dealnews-computers",
@@ -2793,10 +2789,10 @@
       "url": "https://www.dealnews.com/c39/Computers/?rss=1",
       "itemsFetched": 25,
       "dealsKept": 11,
-      "checkedAt": "2026-12-18T20:44:23.863Z",
+      "checkedAt": "2026-12-18T23:55:12.469Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "9to5toys",
@@ -2804,10 +2800,10 @@
       "url": "https://9to5toys.com/feed/",
       "itemsFetched": 50,
       "dealsKept": 3,
-      "checkedAt": "2026-12-18T20:44:23.864Z",
+      "checkedAt": "2026-12-18T23:55:12.469Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "techbargains",
@@ -2815,22 +2811,22 @@
       "url": "https://www.techbargains.com/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-18T20:44:23.864Z",
+      "checkedAt": "2026-12-18T23:55:12.470Z",
       "state": "blocked",
       "httpStatus": 403,
       "message": "HTTP 403 - site blocked this server",
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     },
     {
       "id": "bensbargains",
       "label": "Ben's Bargains",
       "url": "https://bensbargains.com/",
       "itemsFetched": 20,
-      "dealsKept": 2,
-      "checkedAt": "2026-12-18T20:44:23.864Z",
+      "dealsKept": 1,
+      "checkedAt": "2026-12-18T23:55:12.470Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 18, 2026, 12:44:23 PM PST"
+      "checkedAtPT": "Dec 18, 2026, 3:55:12 PM PST"
     }
   ],
   "xPosts": [],
@@ -2874,15 +2870,15 @@
       "uri": "https://x.com/dealzbro_"
     }
   ],
-  "rejectedCount": 195,
+  "rejectedCount": 201,
   "rejectionReasonCounts": [
     {
       "reason": "not tech",
-      "count": 103
+      "count": 112
     },
     {
       "reason": "multi-item roundup / sale event",
-      "count": 36
+      "count": 31
     },
     {
       "reason": "does not match any watch rule",
@@ -2898,15 +2894,19 @@
     },
     {
       "reason": "no item price found",
-      "count": 3
+      "count": 4
     },
     {
       "reason": "movie / game / media",
       "count": 2
     },
     {
-      "reason": "subscription / license",
-      "count": 2
+      "reason": "gift card",
+      "count": 1
+    },
+    {
+      "reason": "question / discussion post",
+      "count": 1
     },
     {
       "reason": "multiple prices without a clear was/now marker ($300, $680, $750)",
@@ -2927,11 +2927,15 @@
     {
       "reason": "price under $5",
       "count": 1
+    },
+    {
+      "reason": "subscription / license",
+      "count": 1
     }
   ],
-  "scanSummary": "3 watch-rule matches and 60 hot deals kept from 379 fetched posts across 16/19 working sources; 195 filtered out. 0 flagged as possible price errors.",
-  "scannedAt": "2026-12-18T20:44:23.816Z",
-  "scannedAtPT": "Dec 18, 2026, 12:44:23 PM PST",
+  "scanSummary": "3 watch-rule matches and 60 hot deals kept from 379 fetched posts across 16/19 working sources; 201 filtered out. 0 flagged as possible price errors.",
+  "scannedAt": "2026-12-18T23:55:12.415Z",
+  "scannedAtPT": "Dec 18, 2026, 3:55:12 PM PST",
   "trigger": "schedule",
   "scheduleNote": "GitHub Actions is asked every 5 minutes. GitHub often delays or drops those runs, so this time is when a run actually finished.",
   "queryExecuted": "Free RSS/JSON deal feeds (zero AI, no paid APIs)",
