@@ -1,5 +1,89 @@
 [
   {
+    "id": "sd-popular-1797577928000-dragonquestviireimagined",
+    "fingerprint": "bestbuy|34.99|dragonquestviireimaginedps5xboxnintendoswitch23499freeshipping",
+    "title": "Dragon Quest VII Reimagined (PS5, Xbox, Nintendo Switch 2) $34.99 + Free Shipping",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 34.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $34.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20552670-dragon-quest-vii-reimagined-ps5-xbox-nintendo-switch-2-34-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20552670-dragon-quest-vii-reimagined-ps5-xbox-nintendo-switch-2-34-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T16:29:29.077Z",
+    "triggeredAtPT": "Dec 18, 2026, 8:29:29 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "bensbargains-1797607200000-raidouremasteredthemyste",
+    "fingerprint": "amazon|20.00|raidouremasteredthemysteryofthesoullessarmylauncheditionnintendoswitch20atamazon",
+    "title": "Raidou: Remastered The Mystery of the Soulless Army Launch Edition (Nintendo Switch) $20 at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Ben's Bargains",
+    "price": 20,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $20.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://bensbargains.com/bargain/raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-1106598/#rss",
+    "sourceUrl": "https://bensbargains.com/bargain/raidou-remastered-the-mystery-of-the-soulless-army-launch-edition-nintendo-switch-1106598/#rss",
+    "triggeredAt": "2026-12-18T16:29:29.077Z",
+    "triggeredAtPT": "Dec 18, 2026, 8:29:29 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-popular-1797609180000-callofdutymodernwarfare4",
+    "fingerprint": "amazon|39.99|callofdutymodernwarfare4xboxseriesxorswitch23999freeshipping",
+    "title": "Call of Duty: Modern Warfare 4 (Xbox Series X or Switch 2) $39.99 + Free Shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 39.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $39.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20555043-call-of-duty-modern-warfare-4-xbox-series-x-or-switch-2-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20555043-call-of-duty-modern-warfare-4-xbox-series-x-or-switch-2-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-18T16:29:29.077Z",
+    "triggeredAtPT": "Dec 18, 2026, 8:29:29 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1797583975000-callofdutymodernwarfare4",
     "fingerprint": "bestbuy|40.00|callofdutymodernwarfare4ps5xboxseriesxornintendoswitch240freesh",
     "title": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series X or Nintendo Switch 2) $40 + Free S&H",
@@ -1313,90 +1397,6 @@
     "sourceUrl": "https://9to5toys.com/2026/12/09/rare-deal-nintendo-switch-2-pro-controller/",
     "triggeredAt": "2026-12-09T18:24:42.718Z",
     "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1796825254000-ecoflow48hourholidayflas",
-    "fingerprint": "amazon|209.00|ecoflow48hourholidayflashsaledrops800walternatorchargertonew209lowpowerstationbu",
-    "title": "EcoFlow 48-hour holiday flash sale drops 800W alternator charger to new $209 low, power station bundles from $958",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 209,
-    "was": 958,
-    "discountPercent": 78,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "78% off a marked usual price of $958.00 (≥ 70% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/12/09/ecoflow-48-hour-holiday-flash-sale-800w-alternator-charger/",
-    "sourceUrl": "https://9to5toys.com/2026/12/09/ecoflow-48-hour-holiday-flash-sale-800w-alternator-charger/",
-    "triggeredAt": "2026-12-09T18:24:42.718Z",
-    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796788633000-poweraadvantagewiredcont",
-    "fingerprint": "woot|13.00|poweraadvantagewiredcontrollerfornintendoswitch2mariotime13freeshwprime",
-    "title": "PowerA Advantage Wired Controller for Nintendo Switch 2 (Mario Time) $13 + Free S&H w/ Prime",
-    "retailer": "Woot",
-    "store": "Woot",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 13,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $13.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20495142-powera-advantage-wired-controller-for-nintendo-switch-2-mario-time-12-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20495142-powera-advantage-wired-controller-for-nintendo-switch-2-mario-time-12-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-09T04:38:32.402Z",
-    "triggeredAtPT": "Dec 8, 2026, 8:38:32 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796716937000-ncislosangelesthecomplet",
-    "fingerprint": "apple|14.99|ncislosangelesthecompleteseries2009digitalhdtvshow1499viaappletv",
-    "title": "NCIS: Los Angeles: The Complete Series (2009) (Digital HD TV Show) $14.99 via AppleTV",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 14.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $14.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20496435-ncis-los-angeles-the-complete-series-2009-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20496435-ncis-los-angeles-the-complete-series-2009-digital-hd-tv-show-14-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-08T19:59:24.645Z",
-    "triggeredAtPT": "Dec 8, 2026, 11:59:24 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
