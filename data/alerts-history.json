@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1797714318000-primejustdancedecadesofh",
+    "fingerprint": "amazon|14.00|primejustdancedecadesofhitslimitedednintendoswitchcodeinbox14freesh",
+    "title": "Prime: Just Dance: Decades of Hits Limited Ed. (Nintendo Switch, Code in Box) $14 + Free S&H",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 14,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $14.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20560629-prime-13-99-just-dance-decades-of-hits-limited-edition-nintendo-switch-code-in-box-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20560629-prime-13-99-just-dance-decades-of-hits-limited-edition-nintendo-switch-code-in-box-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T22:02:07.069Z",
+    "triggeredAtPT": "Dec 19, 2026, 2:02:07 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1797697138000-assistrustsoundbarforsma",
     "fingerprint": "woot|44.99|assistrustsoundbarforsmarttvsoundbarwithbluetootharcoptauxconnect4499",
     "title": "Assistrust Sound Bar for Smart TV, Soundbar with Bluetooth/ARC/Opt/AUX Connect $44.99",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20506533-lenovo-15-6-laptop-casual-toploader-t210-green-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20506533-lenovo-15-6-laptop-casual-toploader-t210-green-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-10T07:47:22.429Z",
-    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1796882516000-mariorabbidskingdombattl",
-    "fingerprint": "bestbuy|9.49|mariorabbidskingdombattleandsparksofhopebundlenintendoswitch949atbestbuy",
-    "title": "Mario + Rabbids Kingdom Battle and Sparks of Hope Bundle - Nintendo Switch $9.49 at BestBuy",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 9.49,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $9.49 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-10T07:47:22.429Z",
     "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
     "discordStatus": "no-webhook"
