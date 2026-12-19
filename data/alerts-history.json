@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1797697138000-assistrustsoundbarforsma",
+    "fingerprint": "woot|44.99|assistrustsoundbarforsmarttvsoundbarwithbluetootharcoptauxconnect4499",
+    "title": "Assistrust Sound Bar for Smart TV, Soundbar with Bluetooth/ARC/Opt/AUX Connect $44.99",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 44.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $44.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20560113-assistrust-sound-bar-for-smart-tv-soundbar-with-bluetooth-arc-opt-aux-connect-44-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20560113-assistrust-sound-bar-for-smart-tv-soundbar-with-bluetooth-arc-opt-aux-connect-44-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T19:05:59.065Z",
+    "triggeredAtPT": "Dec 19, 2026, 11:05:59 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797650749000-1797walmartdreamworksdra",
     "fingerprint": "walmart|17.97|1797walmartdreamworksdragonslegendsoftheninerealmsnintendoswitch",
     "title": "$17.97 WALMART DreamWorks Dragons: Legends of the Nine Realms - Nintendo Switch",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20508375-mario-rabbids-kingdom-battle-and-sparks-of-hope-bundle-nintendo-switch-9-49-at-bestbuy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-10T07:47:22.429Z",
-    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1796867497000-139asuschromebookcm15lap",
-    "fingerprint": "walmart|139.00|139asuschromebookcm15laptop156fhddisplaymediatekkompanio540processor64gbstorage4",
-    "title": "$139 ASUS Chromebook CM15 Laptop, 15.6\" FHD Display, MediaTek Kompanio 540 Processor, 64GB Storage, 4GB RAM, ChromeOS, Pure Grey, CM1505CM4A-WS44G",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 139,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $139.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-10T07:47:22.429Z",
     "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
     "discordStatus": "no-webhook"
