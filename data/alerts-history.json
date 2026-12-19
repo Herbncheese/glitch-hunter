@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-tv-1797657043000-1702numskullamazonexclus",
+    "fingerprint": "amazon|17.02|1702numskullamazonexclusivefallouttvgulperhandpuppetatamazon",
+    "title": "$17.02 | Numskull Amazon Exclusive Fallout TV Gulper Hand Puppet at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 17.02,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $17.02 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20558514-17-02-numskull-amazon-exclusive-fallout-tv-gulper-hand-puppet-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20558514-17-02-numskull-amazon-exclusive-fallout-tv-gulper-hand-puppet-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T09:36:16.942Z",
+    "triggeredAtPT": "Dec 19, 2026, 1:36:16 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1797660871000-happrunrokutvsmartminipr",
+    "fingerprint": "bestbuy|99.99|happrunrokutvsmartminiprojectorwithwifibluetoothdolbyaudio270rotatingstandautoke",
+    "title": "Happrun - Roku TV Smart Mini Projector with WiFi Bluetooth Dolby Audio 270° Rotating Stand Auto Keystone $99.99",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 99.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $99.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20558784-happrun-roku-tv-smart-mini-projector-with-wifi-bluetooth-dolby-audio-270-rotating-stand-auto-keystone-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20558784-happrun-roku-tv-smart-mini-projector-with-wifi-bluetooth-dolby-audio-270-rotating-stand-auto-keystone-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T09:36:16.942Z",
+    "triggeredAtPT": "Dec 19, 2026, 1:36:16 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1797644061000-callofdutymodernwarfare4",
     "fingerprint": "walmart|40.00|callofdutymodernwarfare4ps540freesh",
     "title": "Call of Duty: Modern Warfare 4 (PS5) $40 + Free S&H",
@@ -1341,62 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-10T07:47:22.429Z",
     "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1796843018000-birdfysmartbirdfeederwit",
-    "fingerprint": "walmart|45.00|birdfysmartbirdfeederwithcameraandlifetimefreebirdidfor45freeshipping",
-    "title": "Birdfy Smart Bird Feeder with Camera and Lifetime Free Bird ID for $45 + free shipping",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "DealNews Electronics",
-    "price": 45,
-    "was": 169.99,
-    "discountPercent": 74,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "74% off a marked usual price of $169.99 (≥ 70% off, usual ≥ $100)"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/Birdfy-Smart-Bird-Feeder-with-Camera-and-Lifetime-Free-Bird-ID-for-45-free-shipping/22481980.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/Birdfy-Smart-Bird-Feeder-with-Camera-and-Lifetime-Free-Bird-ID-for-45-free-shipping/22481980.html?iref=rss-c142",
-    "triggeredAt": "2026-12-10T07:47:22.429Z",
-    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1796793599000-wavlinkusbctriplemonitor",
-    "fingerprint": "newegg|119.99|wavlinkusbctriplemonitordockingstationwith100wlaptopcharging11999",
-    "title": "Wavlink USB C Triple Monitor Docking station With 100W Laptop Charging $119.99",
-    "retailer": "Newegg",
-    "store": "Newegg",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 119.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $119.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-09T18:24:42.718Z",
-    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
