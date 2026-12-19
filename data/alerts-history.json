@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-popular-1797650749000-1797walmartdreamworksdra",
+    "fingerprint": "walmart|17.97|1797walmartdreamworksdragonslegendsoftheninerealmsnintendoswitch",
+    "title": "$17.97 WALMART DreamWorks Dragons: Legends of the Nine Realms - Nintendo Switch",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 17.97,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $17.97 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20558241-17-97-walmart-dreamworks-dragons-legends-of-the-nine-realms-nintendo-switch?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20558241-17-97-walmart-dreamworks-dragons-legends-of-the-nine-realms-nintendo-switch?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T15:09:28.010Z",
+    "triggeredAtPT": "Dec 19, 2026, 7:09:28 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1797657043000-1702numskullamazonexclus",
     "fingerprint": "amazon|17.02|1702numskullamazonexclusivefallouttvgulperhandpuppetatamazon",
     "title": "$17.02 | Numskull Amazon Exclusive Fallout TV Gulper Hand Puppet at Amazon",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20507514-139-asus-chromebook-cm15-laptop-15-6-fhd-display-mediatek-kompanio-540-processor-64gb-storage-4gb-ram-chromeos-pure-grey-cm1505cm4a-ws44g?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-10T07:47:22.429Z",
-    "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796881776000-turtlebeachrematchwirele",
-    "fingerprint": "bestbuy|30.00|turtlebeachrematchwirelesscontrollerforswitchswitch2supermariostar30",
-    "title": "Turtle Beach Rematch Wireless Controller for Switch / Switch 2 (Super Mario Star) $30",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $30.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20507862-nintendo-switch-2-super-mario-star-wireless-controller-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-10T07:47:22.429Z",
     "triggeredAtPT": "Dec 9, 2026, 11:47:22 PM PST",
     "discordStatus": "no-webhook"
