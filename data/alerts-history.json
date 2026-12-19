@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1797644061000-callofdutymodernwarfare4",
+    "fingerprint": "walmart|40.00|callofdutymodernwarfare4ps540freesh",
+    "title": "Call of Duty: Modern Warfare 4 (PS5) $40 + Free S&H",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 40,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $40.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20555844-call-of-duty-modern-warfare-4-ps5-switch-2-39-99-or-less-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20555844-call-of-duty-modern-warfare-4-ps5-switch-2-39-99-or-less-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-19T03:33:33.561Z",
+    "triggeredAtPT": "Dec 18, 2026, 7:33:33 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797577928000-dragonquestviireimagined",
     "fingerprint": "bestbuy|34.99|dragonquestviireimaginedps5xboxnintendoswitch23499freeshipping",
     "title": "Dragon Quest VII Reimagined (PS5, Xbox, Nintendo Switch 2) $34.99 + Free Shipping",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20502312-wavlink-usb-c-triple-monitor-docking-station-with-100w-laptop-charging-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-09T18:24:42.718Z",
-    "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1796826914000-raredealhitsnintendoswit",
-    "fingerprint": "walmart|71.00|raredealhitsnintendoswitch2procontrollerat71ifyourequick",
-    "title": "Rare deal hits Nintendo Switch 2 Pro Controller at $71 if you’re quick",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "9to5Toys",
-    "price": 71,
-    "was": 90,
-    "discountPercent": 21,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $71.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/12/09/rare-deal-nintendo-switch-2-pro-controller/",
-    "sourceUrl": "https://9to5toys.com/2026/12/09/rare-deal-nintendo-switch-2-pro-controller/",
     "triggeredAt": "2026-12-09T18:24:42.718Z",
     "triggeredAtPT": "Dec 9, 2026, 10:24:42 AM PST",
     "discordStatus": "no-webhook"
