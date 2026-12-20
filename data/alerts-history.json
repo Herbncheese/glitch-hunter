@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1797800861000-pokemonlegendszanintendo",
+    "fingerprint": "amazon|30.00|pokemonlegendszanintendoswitch30",
+    "title": "Pokemon: Legends: Z-A (Nintendo Switch) $30",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $30.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20563557-pokemon-legends-z-a-nintendo-switch-30?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20563557-pokemon-legends-z-a-nintendo-switch-30?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-20T23:15:07.260Z",
+    "triggeredAtPT": "Dec 20, 2026, 3:15:07 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797793590000-straynintendoswitchswitc",
     "fingerprint": "nintendo|14.99|straynintendoswitchswitch2digital1499",
     "title": "Stray (Nintendo Switch / Switch 2 Digital) - $14.99",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-13T10:14:25.906Z",
-    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797149728000-nintendoswitch2nintendos",
-    "fingerprint": "gamestop|469.99|nintendoswitch2nintendoswitchsportsresortbundle46999freestorepickupgamestop",
-    "title": "Nintendo Switch 2 & Nintendo Switch Sports Resort Bundle $469.99 + Free store pickup @Game Stop",
-    "retailer": "GameStop",
-    "store": "GameStop",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 469.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $469.99 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-13T10:14:25.906Z",
     "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
     "discordStatus": "no-webhook"
