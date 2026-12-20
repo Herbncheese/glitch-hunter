@@ -1,5 +1,145 @@
 [
   {
+    "id": "sd-popular-1797793590000-straynintendoswitchswitc",
+    "fingerprint": "nintendo|14.99|straynintendoswitchswitch2digital1499",
+    "title": "Stray (Nintendo Switch / Switch 2 Digital) - $14.99",
+    "retailer": "Nintendo",
+    "store": "Nintendo",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 14.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $14.99 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20564268-stray-nintendo-switch-switch-2-digital-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20564268-stray-nintendo-switch-switch-2-digital-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-20T19:59:51.253Z",
+    "triggeredAtPT": "Dec 20, 2026, 11:59:51 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "bensbargains-1797790680000-numskullamazonexclusivef",
+    "fingerprint": "amazon|17.00|numskullamazonexclusivefallouttvgulperhandpuppet17atamazon",
+    "title": "Numskull Amazon Exclusive Fallout TV Gulper Hand Puppet $17 at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Ben's Bargains",
+    "price": 17,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $17.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://bensbargains.com/bargain/numskull-amazon-exclusive-fallout-tv-gulper-hand-puppet-1107097/#rss",
+    "sourceUrl": "https://bensbargains.com/bargain/numskull-amazon-exclusive-fallout-tv-gulper-hand-puppet-1107097/#rss",
+    "triggeredAt": "2026-12-20T19:59:51.253Z",
+    "triggeredAtPT": "Dec 20, 2026, 11:59:51 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797788581000-thelegendofzeldaocarinao",
+    "fingerprint": "amazon|60.00|thelegendofzeldaocarinaoftimeswitch260freesh",
+    "title": "The Legend of Zelda: Ocarina of Time (Switch 2) $60 + Free S&H",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 60,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $60.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20558604-prime-members-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-59-97-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20558604-prime-members-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-59-97-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-20T19:59:51.253Z",
+    "triggeredAtPT": "Dec 20, 2026, 11:59:51 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797789288000-metroidprime4beyondninte",
+    "fingerprint": "target|30.00|metroidprime4beyondnintendoswitch30freepickup",
+    "title": "Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Pickup",
+    "retailer": "Target",
+    "store": "Target",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 30,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $30.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20563539-metroid-prime-4-beyond-switch-29-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20563539-metroid-prime-4-beyond-switch-29-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-20T19:59:51.253Z",
+    "triggeredAtPT": "Dec 20, 2026, 11:59:51 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797790654000-selectamazonaccountsmetr",
+    "fingerprint": "amazon|35.00|selectamazonaccountsmetroidprime4beyondswitch235selectlocationsonly",
+    "title": "Select Amazon Accounts: Metroid Prime 4 Beyond (Switch 2) $35 [Select Locations Only]",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 35,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $35.00 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20563530-select-amazon-accounts-metroid-prime-4-beyond-switch-2-35-select-locations-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20563530-select-amazon-accounts-metroid-prime-4-beyond-switch-2-35-select-locations-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-20T19:59:51.253Z",
+    "triggeredAtPT": "Dec 20, 2026, 11:59:51 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797767600000-yakuza0directorscutninte",
     "fingerprint": "amazon|24.21|yakuza0directorscutnintendoswitch2gamekeycard2421freeshippingwprimeoronordersove",
     "title": "Yakuza 0: Director’s Cut (Nintendo Switch 2 Game-Key Card) $24.21 + Free Shipping w/ Prime or on orders over $35",
@@ -1257,146 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-13T10:14:25.906Z",
     "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797153545000-suitsthecompleteseriesdi",
-    "fingerprint": "amazon|20.00|suitsthecompleteseriesdigitalhdtvshow20",
-    "title": "Suits: The Complete Series (Digital HD TV Show) $20",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 20,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $20.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20519880-appletv-suits-complete-series?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20519880-appletv-suits-complete-series?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-13T10:14:25.906Z",
-    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1797047063000-therockfordfilesthecompl",
-    "fingerprint": "apple|19.99|therockfordfilesthecompleteseriesdigitalhdtvshow1999",
-    "title": "The Rockford Files: The Complete Series (Digital HD TV Show) $19.99",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 19.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $19.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20519709-the-rockford-files-the-complete-series-digital-hd-tv-show-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-12T07:54:36.630Z",
-    "triggeredAtPT": "Dec 11, 2026, 11:54:36 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1796976061000-ballersthecompleteseries",
-    "fingerprint": "apple|9.99|ballersthecompleteseries2015digitalhdtvshow999viaappletv",
-    "title": "Ballers: The Complete Series (2015) (Digital HD TV Show) $9.99 via AppleTV",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 9.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $9.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20514222-ballers-the-complete-series-2015-digital-hd-tv-show-9-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20514222-ballers-the-complete-series-2015-digital-hd-tv-show-9-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-11T15:52:30.328Z",
-    "triggeredAtPT": "Dec 11, 2026, 7:52:30 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1796914647000-12999logitechprox2supers",
-    "fingerprint": "bestbuy|129.99|12999logitechprox2superstrikelightspeedlightweightwirelessgamingmousewithcustomi",
-    "title": "$129.99 Logitech PRO X2 SUPERSTRIKE LIGHTSPEED Lightweight Wireless Gaming Mouse with Customizable Click Haptics for PC/Mac/Laptop - Wireless - White",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 129.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $129.99 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20509953-129-99-logitech-pro-x2-superstrike-lightspeed-lightweight-wireless-gaming-mouse-with-customizable-click-haptics-for-pc-mac-laptop-wireless-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20509953-129-99-logitech-pro-x2-superstrike-lightspeed-lightweight-wireless-gaming-mouse-with-customizable-click-haptics-for-pc-mac-laptop-wireless-white?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-11T00:45:08.907Z",
-    "triggeredAtPT": "Dec 10, 2026, 4:45:08 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1796940109000-thelegomovie2videogameni",
-    "fingerprint": "walmart|13.00|thelegomovie2videogamenintendoswitch13",
-    "title": "The LEGO Movie 2 Videogame (Nintendo Switch) $13",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 13,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $13.00 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20508684-the-lego-movie-2-videogame-nintendo-switch-13-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-11T00:45:08.907Z",
-    "triggeredAtPT": "Dec 10, 2026, 4:45:08 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
