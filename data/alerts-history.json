@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-popular-1797799243000-persona3reloadlaunchedit",
+    "fingerprint": "amazon|24.49|persona3reloadlauncheditionnintendoswitch22449",
+    "title": "Persona 3 Reload: Launch Edition - Nintendo Switch 2 $24.49",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 24.49,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Switch 2 at $24.49 < $499"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20564628-persona-3-reload-launch-edition-nintendo-switch-2-24-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20564628-persona-3-reload-launch-edition-nintendo-switch-2-24-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-21T02:12:52.584Z",
+    "triggeredAtPT": "Dec 20, 2026, 6:12:52 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1797813070000-1988rokustreamerhdstream",
+    "fingerprint": "walmart|19.88|1988rokustreamerhdstreamingdevicefortvwithvoiceremote500freelivetv",
+    "title": "$19.88 Roku Streamer HD Streaming Device for TV with Voice Remote, 500+ Free Live TV",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 19.88,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $19.88 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20565243-19-88-roku-streamer-hd-streaming-device-for-tv-with-voice-remote-500-free-live-tv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20565243-19-88-roku-streamer-hd-streaming-device-for-tv-with-voice-remote-500-free-live-tv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-21T02:12:52.584Z",
+    "triggeredAtPT": "Dec 20, 2026, 6:12:52 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1797800861000-pokemonlegendszanintendo",
     "fingerprint": "amazon|30.00|pokemonlegendszanintendoswitch30",
     "title": "Pokemon: Legends: Z-A (Nintendo Switch) $30",
@@ -1339,62 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-13T10:14:25.906Z",
-    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "bensbargains-1797151800000-supermariobroswondernint",
-    "fingerprint": "walmart|40.00|supermariobroswondernintendoswitch40atwalmart",
-    "title": "Super Mario Bros. Wonder (Nintendo Switch) $40 at Walmart",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Ben's Bargains",
-    "price": 40,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $40.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://bensbargains.com/bargain/super-mario-bros-wonder-nintendo-switch-1105381/#rss",
-    "sourceUrl": "https://bensbargains.com/bargain/super-mario-bros-wonder-nintendo-switch-1105381/#rss",
-    "triggeredAt": "2026-12-13T10:14:25.906Z",
-    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797139208000-kirbyandtheforgottenland",
-    "fingerprint": "walmart|39.88|kirbyandtheforgottenlandnintendoswitch3988",
-    "title": "Kirby and The Forgotten Land (Nintendo Switch) - $39.88",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 39.88,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $39.88 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20523666-kirby-and-the-forgotten-land-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-13T10:14:25.906Z",
     "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
     "discordStatus": "no-webhook"
