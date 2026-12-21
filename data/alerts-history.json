@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-popular-1797833207000-6999philipshueplaygradie",
+    "fingerprint": "woot|69.99|6999philipshueplaygradient55smarttvlightstripwmulticolorledmusicgamingsyncatwoot",
+    "title": "$69.99: Philips Hue Play Gradient 55\" Smart TV Light Strip w/ Multicolor LED & Music/Gaming Sync at Woot!",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 69.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "55\" TV at $69.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-21T08:55:34.434Z",
+    "triggeredAtPT": "Dec 21, 2026, 12:55:34 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797799243000-persona3reloadlaunchedit",
     "fingerprint": "amazon|24.49|persona3reloadlauncheditionnintendoswitch22449",
     "title": "Persona 3 Reload: Launch Edition - Nintendo Switch 2 $24.49",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-14T16:57:22.502Z",
     "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797139110000-supermarioodysseynintend",
-    "fingerprint": "walmart|39.88|supermarioodysseynintendoswitch3988",
-    "title": "Super Mario: Odyssey (Nintendo Switch) - $39.88",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 39.88,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $39.88 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20523657-super-mario-odyssey-nintendo-switch-39-88?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-13T10:14:25.906Z",
-    "triggeredAtPT": "Dec 13, 2026, 2:14:25 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
