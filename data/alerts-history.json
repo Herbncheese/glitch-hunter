@@ -1,5 +1,61 @@
 [
   {
+    "id": "dealnews-electronics-1797848855000-philipshueplaygradient55",
+    "fingerprint": "woot|70.00|philipshueplaygradient55smarttvlightstripfor70freeshippingwprime",
+    "title": "Philips Hue Play Gradient 55\" Smart TV Light Strip for $70 + free shipping w/ Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "DealNews Electronics",
+    "price": 70,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "55\" TV at $70.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Philips-Hue-Play-Gradient-55-Smart-TV-Light-Strip-for-70-free-shipping-w-Prime/22526048.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/Philips-Hue-Play-Gradient-55-Smart-TV-Light-Strip-for-70-free-shipping-w-Prime/22526048.html?iref=rss-c142",
+    "triggeredAt": "2026-12-21T18:33:41.068Z",
+    "triggeredAtPT": "Dec 21, 2026, 10:33:41 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1797875197000-55philipshueplaygradient",
+    "fingerprint": "woot|70.00|55philipshueplaygradientsmarttvlightstripstriponly70freeshwprime",
+    "title": "55\" Philips Hue Play Gradient Smart TV Light Strip (Strip Only) $70 + Free S&H w/ Prime",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 70,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "55\" TV at $70.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-21T18:33:41.068Z",
+    "triggeredAtPT": "Dec 21, 2026, 10:33:41 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797833207000-6999philipshueplaygradie",
     "fingerprint": "woot|69.99|6999philipshueplaygradient55smarttvlightstripwmulticolorledmusicgamingsyncatwoot",
     "title": "$69.99: Philips Hue Play Gradient 55\" Smart TV Light Strip w/ Multicolor LED & Music/Gaming Sync at Woot!",
@@ -1340,62 +1396,6 @@
     "directBuyUrl": "https://slickdeals.net/f/20528082-329-99-steelseries-arctis-nova-pro-omni-2-4-ghz-wireless-over-the-ear-gaming-headset-for-ps5-ps4-xbox-one-xbox-x-s-switch-switch-2-pc-white-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20528082-329-99-steelseries-arctis-nova-pro-omni-2-4-ghz-wireless-over-the-ear-gaming-headset-for-ps5-ps4-xbox-one-xbox-x-s-switch-switch-2-pc-white-bestbuy-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-14T16:57:22.503Z",
-    "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "9to5toys-1797266932000-samsungs512gbp9switch2ex",
-    "fingerprint": "amazon|90.00|samsungs512gbp9switch2expressmicrosdcardhitslowestsincepricehikesat90",
-    "title": "Samsung’s 512GB P9 Switch 2 Express microSD card hits lowest since price hikes at $90",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "9to5Toys",
-    "price": 90,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $90.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://9to5toys.com/2026/12/14/samsung-512gb-p9-switch-2-express-microsd-card-lowest-since-hikes/",
-    "sourceUrl": "https://9to5toys.com/2026/12/14/samsung-512gb-p9-switch-2-express-microsd-card-lowest-since-hikes/",
-    "triggeredAt": "2026-12-14T16:57:22.503Z",
-    "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797262070000-megamanstarforcelegacyco",
-    "fingerprint": "amazon|25.00|megamanstarforcelegacycollectionnintendoswitch25",
-    "title": "Mega Man Star Force Legacy Collection (Nintendo Switch) $25",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 25,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $25.00 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20524314-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-14T16:57:22.502Z",
     "triggeredAtPT": "Dec 14, 2026, 8:57:22 AM PST",
     "discordStatus": "no-webhook"
   }
