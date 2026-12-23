@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1798053122000-8bitdoultimatebluetoothc",
+    "fingerprint": "bestbuy|42.00|8bitdoultimatebluetoothcontrollerwhallsensorjoysticksfornintendoswitch42freesh",
+    "title": "8BitDo Ultimate Bluetooth Controller w/ Hall Sensor Joysticks for Nintendo Switch $42 + Free S&H",
+    "retailer": "Best Buy",
+    "store": "Best Buy",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 42,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "christmas-2026",
+        "label": "Christmas 2026 Watch",
+        "reason": "Nintendo Switch at $42.00 < $275"
+      }
+    ],
+    "ruleLabels": [
+      "Christmas 2026 Watch"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20577048-8bitdo-ultimate-bluetooth-controller-w-hall-sensor-joysticks-for-nintendo-switch-42-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20577048-8bitdo-ultimate-bluetooth-controller-w-hall-sensor-joysticks-for-nintendo-switch-42-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-23T20:00:34.416Z",
+    "triggeredAtPT": "Dec 23, 2026, 12:00:34 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1797959802000-zalmanfitbasicatxmidtowe",
     "fingerprint": "newegg|39.99|zalmanfitbasicatxmidtowerpccaseblack3999freeshipping",
     "title": "Zalman FIT Basic ATX Mid-Tower PC Case (Black) $39.99 + Free Shipping",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20533701-43-01-the-north-face-jester-laptop-pack-woodland-grn-blk-honeyed-sand-osfa-28l-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20533701-43-01-the-north-face-jester-laptop-pack-woodland-grn-blk-honeyed-sand-osfa-28l-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-15T13:11:12.020Z",
-    "triggeredAtPT": "Dec 15, 2026, 5:11:12 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797311540000-28lthenorthfacelichenday",
-    "fingerprint": "amazon|45.79|28lthenorthfacelichendaypackw16laptopsleevespaceanthracitegrey4579freeshipping",
-    "title": "28L The North Face Lichen Daypack w/ 16\" Laptop Sleeve (Space/Anthracite Grey) $45.79 + Free Shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 45.79,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $45.79 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20534415-28l-the-north-face-lichen-daypack-w-16-laptop-sleeve-space-anthracite-grey-45-79-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20534415-28l-the-north-face-lichen-daypack-w-16-laptop-sleeve-space-anthracite-grey-45-79-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-15T13:11:12.020Z",
     "triggeredAtPT": "Dec 15, 2026, 5:11:12 AM PST",
     "discordStatus": "no-webhook"
