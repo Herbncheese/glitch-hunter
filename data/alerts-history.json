@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-popular-1797959802000-zalmanfitbasicatxmidtowe",
+    "fingerprint": "newegg|39.99|zalmanfitbasicatxmidtowerpccaseblack3999freeshipping",
+    "title": "Zalman FIT Basic ATX Mid-Tower PC Case (Black) $39.99 + Free Shipping",
+    "retailer": "Newegg",
+    "store": "Newegg",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 39.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $39.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20574351-zalman-fit-basic-atx-mid-tower-pc-case-black-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20574351-zalman-fit-basic-atx-mid-tower-pc-case-black-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-23T00:49:03.437Z",
+    "triggeredAtPT": "Dec 22, 2026, 4:49:03 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1797813070000-1988rokustreamerhdstream",
     "fingerprint": "walmart|19.88|1988rokustreamerhdstreamingdevicefortvwithvoiceremote500freelivetvwalmart",
     "title": "$19.88 Roku Streamer HD Streaming Device for TV with Voice Remote, 500+ Free Live TV @Walmart",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20534415-28l-the-north-face-lichen-daypack-w-16-laptop-sleeve-space-anthracite-grey-45-79-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20534415-28l-the-north-face-lichen-daypack-w-16-laptop-sleeve-space-anthracite-grey-45-79-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-15T13:11:12.020Z",
-    "triggeredAtPT": "Dec 15, 2026, 5:11:12 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1797335405000-modernfamilycompletetvse",
-    "fingerprint": "apple|49.99|modernfamilycompletetvseries4999atappleitunes",
-    "title": "Modern Family Complete TV series $49.99 at Apple Itunes",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 49.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $49.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20535324-modern-family-complete-tv-series-49-99-at-apple-itunes?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20535324-modern-family-complete-tv-series-49-99-at-apple-itunes?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-15T13:11:12.020Z",
     "triggeredAtPT": "Dec 15, 2026, 5:11:12 AM PST",
     "discordStatus": "no-webhook"
