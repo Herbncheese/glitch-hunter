@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1798133610000-ultimea51surroundsoundba",
+    "fingerprint": "walmart|89.99|ultimea51surroundsoundbarvirtualsurroundsoundsystem350wsoundbarfortvwithwireless",
+    "title": "ULTIMEA 5.1 Surround Sound Bar, Virtual Surround Sound System, 350W Sound bar for TV with Wireless Subwoofer and Rear Speakers, 3D Surround and Bass Adjustable M3T $89.99",
+    "retailer": "Walmart",
+    "store": "Walmart",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 89.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $89.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20584278-ultimea-5-1-surround-sound-bar-virtual-surround-sound-system-350w-sound-bar-for-tv-with-wireless-subwoofer-and-rear-speakers-3d-surround-and-bass-adjustable-m3t-89-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20584278-ultimea-5-1-surround-sound-bar-virtual-surround-sound-system-350w-sound-bar-for-tv-with-wireless-subwoofer-and-rear-speakers-3d-surround-and-bass-adjustable-m3t-89-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-24T19:35:35.864Z",
+    "triggeredAtPT": "Dec 24, 2026, 11:35:35 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1798089697000-hellisusnintendoswitch23",
     "fingerprint": "amazon|30.00|hellisusnintendoswitch230amazon",
     "title": "Hell is Us (Nintendo Switch 2) - $30 @ Amazon",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20539596-just-dance-2027-decades-of-hits-limited-edition-switch-code-in-box-14-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-16T06:33:11.584Z",
     "triggeredAtPT": "Dec 15, 2026, 10:33:11 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-computers-1797296085000-lenovolegionm410wireless",
-    "fingerprint": "lenovo|30.00|lenovolegionm410wirelessrgbgamingmousefor30freeshipping",
-    "title": "Lenovo Legion M410 Wireless RGB Gaming Mouse for $30 + free shipping",
-    "retailer": "Lenovo",
-    "store": "Lenovo",
-    "sourceChannel": "DealNews Computers",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $30.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/Lenovo-Legion-M410-Wireless-RGB-Gaming-Mouse-for-30-free-shipping/22501459.html?iref=rss-c39",
-    "sourceUrl": "https://www.dealnews.com/Lenovo-Legion-M410-Wireless-RGB-Gaming-Mouse-for-30-free-shipping/22501459.html?iref=rss-c39",
-    "triggeredAt": "2026-12-15T13:11:12.020Z",
-    "triggeredAtPT": "Dec 15, 2026, 5:11:12 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
