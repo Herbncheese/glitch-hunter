@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-popular-1798180219000-6999corsairicuelink3500x",
+    "fingerprint": "woot|69.99|6999corsairicuelink3500xrgbatxmidtowerpccasewithpanoramictemperedglass3xrx120rgb",
+    "title": "$69.99: CORSAIR iCUE Link 3500X RGB ATX Mid-Tower PC Case with Panoramic Tempered Glass 3x RX120 RGB Fans (White) at Woot!",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals Popular",
+    "price": 69.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $69.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20586420-69-99-corsair-icue-link-3500x-rgb-atx-mid-tower-pc-case-with-panoramic-tempered-glass-3x-rx120-rgb-fans-white-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20586420-69-99-corsair-icue-link-3500x-rgb-atx-mid-tower-pc-case-with-panoramic-tempered-glass-3x-rx120-rgb-fans-white-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "triggeredAt": "2026-12-25T10:55:42.637Z",
+    "triggeredAtPT": "Dec 25, 2026, 2:55:42 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1798194558000-samuraijackthecompletese",
+    "fingerprint": "apple|19.99|samuraijackthecompleteseries2001digitalhdtvshow1999viavudufandangoathomeappletv",
+    "title": "Samurai Jack: The Complete Series (2001) (Digital HD TV Show) $19.99 via VUDU/Fandango at Home/AppleTV",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 19.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $19.99 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-25T10:55:42.637Z",
+    "triggeredAtPT": "Dec 25, 2026, 2:55:42 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1798144043000-235pengearfoldinglapdesk",
     "fingerprint": "walmart|9.00|235pengearfoldinglapdeskwcupholdertabletslotstoragedrawerbrown9freeshippingwwalm",
     "title": "23.5\" Pen+Gear Folding Lap Desk w/ Cup Holder, Tablet Slot & Storage Drawer (Brown) $9 + Free Shipping w/ Walmart+ or on $35+",
@@ -1341,62 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-16T23:31:36.414Z",
     "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-laptop-1797459007000-13insignialaptopbriefcas",
-    "fingerprint": "bestbuy|13.00|13insignialaptopbriefcasefor156laptopblack",
-    "title": "$13 Insignia Laptop Briefcase for 15.6\" Laptop - Black",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals laptop search",
-    "price": 13,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Laptop (not an accessory) at $13.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20545077-13-insignia-laptop-briefcase-for-15-6-laptop-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20545077-13-insignia-laptop-briefcase-for-15-6-laptop-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-16T23:31:36.413Z",
-    "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1797421980000-40insigniaf40series1080p",
-    "fingerprint": "amazon|89.99|40insigniaf40series1080pfullhdsmartfiretv8999freeshipping",
-    "title": "40\" Insignia F40 Series 1080p Full HD Smart Fire TV $89.99 + Free Shipping",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 89.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $89.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20541807-40-insignia-f40-series-1080p-full-hd-smart-fire-tv-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20541807-40-insignia-f40-series-1080p-full-hd-smart-fire-tv-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-16T17:31:33.357Z",
-    "triggeredAtPT": "Dec 16, 2026, 9:31:33 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
