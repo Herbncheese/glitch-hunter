@@ -1,5 +1,61 @@
 [
   {
+    "id": "sd-frontpage-1798275172000-samuraijackthecompletese",
+    "fingerprint": "apple|20.00|samuraijackthecompleteseriesdigitalhdtvshow20",
+    "title": "Samurai Jack: The Complete Series (Digital HD TV Show) $20",
+    "retailer": "Apple",
+    "store": "Apple",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 20,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $20.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-26T15:18:33.907Z",
+    "triggeredAtPT": "Dec 26, 2026, 7:18:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-computers-1798293790000-corsairicuelink3500xrgbm",
+    "fingerprint": "amazon|70.00|corsairicuelink3500xrgbmidtoweratxpccasew3fansfor70freeshippingwprime",
+    "title": "Corsair iCUE Link 3500X RGB Mid-Tower ATX PC Case w/ 3 Fans for $70 + free shipping w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Computers",
+    "price": 70,
+    "was": 118,
+    "discountPercent": 41,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $70.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Corsair-iCUE-Link-3500-X-RGB-Mid-Tower-ATX-PC-Case-w-3-Fans-for-70-free-shipping-w-Prime/22539978.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/Corsair-iCUE-Link-3500-X-RGB-Mid-Tower-ATX-PC-Case-w-3-Fans-for-70-free-shipping-w-Prime/22539978.html?iref=rss-c39",
+    "triggeredAt": "2026-12-26T15:18:33.907Z",
+    "triggeredAtPT": "Dec 26, 2026, 7:18:33 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1798271617000-corsairicuelink3500xrgbm",
     "fingerprint": "amazon|70.00|corsairicuelink3500xrgbmidtoweratxpccasewhite70freeshwprime",
     "title": "CORSAIR iCUE Link 3500X RGB Mid-Tower ATX PC Case (White) $70 + Free S&H w/ Prime",
@@ -1341,62 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-17T10:21:52.079Z",
     "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797238415000-dreamworksgabbysdollhous",
-    "fingerprint": "amazon|17.97|dreamworksgabbysdollhousereadytopartynintendoswitch1797freeshippingwprimeoronord",
-    "title": "DreamWorks Gabby's Dollhouse: Ready to Party (Nintendo Switch) $17.97 + Free Shipping w/ Prime or on orders over $35",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 17.97,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $17.97 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20528700-dreamworks-gabby-s-dollhouse-ready-to-party-nintendo-switch-17-97-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20528700-dreamworks-gabby-s-dollhouse-ready-to-party-nintendo-switch-17-97-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-16T23:31:36.414Z",
-    "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797443050000-hellokittypartylandday1e",
-    "fingerprint": "amazon|29.99|hellokittypartylandday1editionnintendoswitch22999",
-    "title": "Hello Kitty Party Land Day 1 Edition - Nintendo Switch 2 - $29.99",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 29.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $29.99 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20543724-hello-kitty-party-land-day-1-edition-nintendo-switch-2-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20543724-hello-kitty-party-land-day-1-edition-nintendo-switch-2-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-16T23:31:36.414Z",
-    "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
