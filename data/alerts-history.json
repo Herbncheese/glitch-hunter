@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1798271617000-corsairicuelink3500xrgbm",
+    "fingerprint": "amazon|70.00|corsairicuelink3500xrgbmidtoweratxpccasewhite70freeshwprime",
+    "title": "CORSAIR iCUE Link 3500X RGB Mid-Tower ATX PC Case (White) $70 + Free S&H w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 70,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $70.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20586420-corsair-icue-link-3500x-rgb-mid-tower-atx-pc-case-white-70-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20586420-corsair-icue-link-3500x-rgb-mid-tower-atx-pc-case-white-70-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2026-12-26T08:43:19.981Z",
+    "triggeredAtPT": "Dec 26, 2026, 12:43:19 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-popular-1798180219000-6999corsairicuelink3500x",
     "fingerprint": "woot|69.99|6999corsairicuelink3500xrgbatxmidtowerpccasewithpanoramictemperedglass3xrx120rgb",
     "title": "$69.99: CORSAIR iCUE Link 3500X RGB ATX Mid-Tower PC Case with Panoramic Tempered Glass 3x RX120 RGB Fans (White) at Woot!",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20543724-hello-kitty-party-land-day-1-edition-nintendo-switch-2-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20543724-hello-kitty-party-land-day-1-edition-nintendo-switch-2-29-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-16T23:31:36.414Z",
-    "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797456320000-sonicfrontiersdefinitive",
-    "fingerprint": "bestbuy|20.00|sonicfrontiersdefinitiveeditionnintendoswitch2gamekeycard20freesh",
-    "title": "Sonic Frontiers Definitive Edition (Nintendo Switch 2, Game-Key Card) $20 + Free S&H",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 20,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $20.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20540697-sonic-frontiers-definitive-edition-nintendo-switch-2-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-16T23:31:36.414Z",
     "triggeredAtPT": "Dec 16, 2026, 3:31:36 PM PST",
     "discordStatus": "no-webhook"
