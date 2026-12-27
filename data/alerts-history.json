@@ -1,5 +1,33 @@
 [
   {
+    "id": "dealnews-electronics-1798382618000-insigniaf40series401080p",
+    "fingerprint": "amazon|100.00|insigniaf40series401080pledhdsmartfiretvfor100freeshippingwprime",
+    "title": "Insignia F40 Series 40\" 1080p LED HD Smart Fire TV for $100 + free shipping w/ Prime",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Electronics",
+    "price": 100,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $100.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/products/Insignia/Insignia-F40-Series-40-1080-p-LED-HD-Smart-Fire-TV/576930.html?iref=rss-c142",
+    "sourceUrl": "https://www.dealnews.com/products/Insignia/Insignia-F40-Series-40-1080-p-LED-HD-Smart-Fire-TV/576930.html?iref=rss-c142",
+    "triggeredAt": "2026-12-27T15:57:15.825Z",
+    "triggeredAtPT": "Dec 27, 2026, 7:57:15 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-frontpage-1798275172000-samuraijackthecompletese",
     "fingerprint": "apple|20.00|samuraijackthecompleteseriesdigitalhdtvshow20",
     "title": "Samurai Jack: The Complete Series (Digital HD TV Show) $20",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-17T10:21:52.079Z",
-    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797500504000-30rockseasons17collectio",
-    "fingerprint": "apple|25.00|30rockseasons17collection2006digitalhdtvshow25",
-    "title": "30 Rock: Seasons 1-7 Collection (2006) (Digital HD TV Show) $25",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 25,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $25.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-17T10:21:52.079Z",
     "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
     "discordStatus": "no-webhook"
