@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-laptop-1798402685000-8in1ankerusbclaptopdocki",
+    "fingerprint": "amazon|25.99|8in1ankerusbclaptopdockingstation8in12hdmiethernet2599wcoupon",
+    "title": "8-in-1 Anker USB-C Laptop Docking Station (8 in 1【2 HDMI + Ethernet】) $25.99 w/ Coupon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 25.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $25.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-27T20:23:44.112Z",
+    "triggeredAtPT": "Dec 27, 2026, 12:23:44 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "dealnews-electronics-1798382618000-insigniaf40series401080p",
     "fingerprint": "amazon|100.00|insigniaf40series401080pledhdsmartfiretvfor100freeshippingwprime",
     "title": "Insignia F40 Series 40\" 1080p LED HD Smart Fire TV for $100 + free shipping w/ Prime",
@@ -1367,34 +1395,6 @@
     "isPossiblePriceError": false,
     "directBuyUrl": "https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "sourceUrl": "https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-17T10:21:52.079Z",
-    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797487296000-thelegendofzeldaocarinao",
-    "fingerprint": "walmart|60.00|thelegendofzeldaocarinaoftimenintendoswitch260orlessfreesh",
-    "title": "The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) $60 or less + Free S&H",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 60,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $60.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-17T10:21:52.079Z",
     "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
     "discordStatus": "no-webhook"
