@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-laptop-1798521007000-141inchdopesplaytriplela",
+    "fingerprint": "woot|85.99|141inchdopesplaytriplelaptopscreenextender8599",
+    "title": "14.1-Inch Dopesplay Triple Laptop Screen Extender $85.99",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Slickdeals laptop search",
+    "price": 85.99,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Laptop (not an accessory) at $85.99 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20602257-14-1-inch-dopesplay-triple-laptop-screen-extender-85-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20602257-14-1-inch-dopesplay-triple-laptop-screen-extender-85-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2026-12-29T07:41:22.500Z",
+    "triggeredAtPT": "Dec 28, 2026, 11:41:22 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "dealnews-electronics-1798408212000-k08aitranslationearbudsw",
     "fingerprint": "amazon|50.00|k08aitranslationearbudsw165languages80hourbatterylifefor50freeshipping",
     "title": "K08 AI Translation Earbuds w/ 165 Languages & 80-Hour Battery Life for $50 + free shipping",
@@ -1369,34 +1397,6 @@
     "sourceUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
     "triggeredAt": "2026-12-17T16:44:47.743Z",
     "triggeredAtPT": "Dec 17, 2026, 8:44:47 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797455659000-spyroreignitedtrilogyact",
-    "fingerprint": "walmart|17.97|spyroreignitedtrilogyactivisionnintendoswitchphysical1797",
-    "title": "Spyro Reignited Trilogy, Activision, Nintendo Switch [Physical] - $17.97",
-    "retailer": "Walmart",
-    "store": "Walmart",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 17.97,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $17.97 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20544840-spyro-reignited-trilogy-activision-nintendo-switch-physical-17-97?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-17T10:21:52.079Z",
-    "triggeredAtPT": "Dec 17, 2026, 2:21:52 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
