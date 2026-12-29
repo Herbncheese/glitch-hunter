@@ -1,6 +1,53 @@
 {
   "deals": [
     {
+      "id": "woot-1798554617806-uminyipadpro11clearkeybo",
+      "title": "Uminy iPad Pro 11 Clear Keyboard Case",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Big Markdown",
+      "isPossiblePriceError": false,
+      "originalPrice": 399.99,
+      "glitchPrice": 114.99,
+      "discountPercent": 71,
+      "priceBasis": "retailer-list-price",
+      "isVerifiedSinglePrice": false,
+      "condition": "Unverified condition",
+      "substanceScore": 270,
+      "retailer": "Woot",
+      "sourceChannel": "Woot",
+      "sourceUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+      "timeDetected": "2026-12-29T14:30:17.806Z",
+      "detectedTimestamp": 1798554617806,
+      "directBuyUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+      "specsSummary": "Uminy Clear Keyboard Case for iPad Pro 11 Inch with 360° Rotation, Black | 7-Color Backlit, Multi-Touch Trackpad, Pencil holder, Scratch-resistant cover, Laptop typing for iPad Pro 11 M5/M4 2025/2024 Uminy iPad Pro 11 Cl...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Uminy%20iPad%20Pro%2011%20Clear%20Keyboard%20Case"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Woot",
+          "uri": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [
+        {
+          "ruleId": "kids",
+          "label": "Kids Watch",
+          "reason": "Kids/baby/girls item, 71% off a marked usual price of $399.99"
+        },
+        {
+          "ruleId": "tech-clearance",
+          "label": "Tech & Clearance",
+          "reason": "71% off a marked usual price of $399.99 (≥ 70% off, usual ≥ $100)"
+        }
+      ]
+    },
+    {
       "id": "sd-laptop-1798521007000-141inchdopesplaytriplela",
       "title": "14.1-Inch Dopesplay Triple Laptop Screen Extender $85.99",
       "skuOrAsin": "",
@@ -13,8 +60,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 0,
-      "substanceScore": 79,
+      "upvoteScore": -1,
+      "substanceScore": 58,
       "retailer": "Woot",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20602257-14-1-inch-dopesplay-triple-laptop-screen-extender-85-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -42,210 +89,216 @@
           "reason": "Laptop (not an accessory) at $85.99 ≤ $150"
         }
       ]
-    },
+    }
+  ],
+  "hotDeals": [
     {
-      "id": "sd-laptop-1798402685000-8in1ankerusbclaptopdocki",
-      "title": "8-in-1 Anker USB-C Laptop Docking Station (8 in 1【2 HDMI + Ethernet】) $25.99 w/ Coupon",
+      "id": "woot-1798554617806-uminyipadpro11clearkeybo",
+      "title": "Uminy iPad Pro 11 Clear Keyboard Case",
       "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
+      "category": "other-tech",
+      "glitchType": "Big Markdown",
       "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 25.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
+      "originalPrice": 399.99,
+      "glitchPrice": 114.99,
+      "discountPercent": 71,
+      "priceBasis": "retailer-list-price",
+      "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 27,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T20:18:05.000Z",
-      "detectedTimestamp": 1798402685000,
-      "directBuyUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon [ amazon.com ] has 8-in-1 Anker USB-C Laptop Docking Station (8 in 1【2 HDMI + Ethernet】) on sale for $39.99 - $14.00 off when you 'clip' the coupon [ amazon.com ] on the product page = $25.99 . Shipping is free w/...",
+      "substanceScore": 270,
+      "retailer": "Woot",
+      "sourceChannel": "Woot",
+      "sourceUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+      "timeDetected": "2026-12-29T14:30:17.806Z",
+      "detectedTimestamp": 1798554617806,
+      "directBuyUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+      "specsSummary": "Uminy Clear Keyboard Case for iPad Pro 11 Inch with 360° Rotation, Black | 7-Color Backlit, Multi-Touch Trackpad, Pencil holder, Scratch-resistant cover, Laptop typing for iPad Pro 11 M5/M4 2025/2024 Uminy iPad Pro 11 Cl...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=8-in-1%20Anker%20USB-C%20Laptop%20Docking%20Station%208%20in%201%E3%80%902%20HDMI%20%2B%20Ethernet%E3%80%91%20w%2F%20Coupon"
+          "uri": "https://www.google.com/search?tbm=shop&q=Uminy%20iPad%20Pro%2011%20Clear%20Keyboard%20Case"
         }
       ],
       "groundingSources": [
         {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "title": "Woot",
+          "uri": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [
         {
+          "ruleId": "kids",
+          "label": "Kids Watch",
+          "reason": "Kids/baby/girls item, 71% off a marked usual price of $399.99"
+        },
+        {
           "ruleId": "tech-clearance",
           "label": "Tech & Clearance",
-          "reason": "Laptop (not an accessory) at $25.99 ≤ $150"
-        }
-      ]
-    }
-  ],
-  "hotDeals": [
-    {
-      "id": "woot-1798524072772-gloriousgmmk3pro75wirele",
-      "title": "GLORIOUS GMMK 3 PRO 75% Wireless Keyboard (Silver)",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Big Markdown",
-      "isPossiblePriceError": false,
-      "originalPrice": 349.99,
-      "glitchPrice": 149.99,
-      "discountPercent": 57,
-      "priceBasis": "retailer-list-price",
-      "isVerifiedSinglePrice": false,
-      "condition": "Unverified condition",
-      "substanceScore": 220,
-      "retailer": "Woot",
-      "sourceChannel": "Woot",
-      "sourceUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-75-wireless-keyboard-silver",
-      "timeDetected": "2026-12-29T06:01:12.772Z",
-      "detectedTimestamp": 1798524072772,
-      "directBuyUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-75-wireless-keyboard-silver",
-      "specsSummary": "GLORIOUS GMMK 3 PRO 75% Wireless Keyboard (Silver) GLORIOUS GMMK 3 PRO 75% Wireless Keyboard (Silver)",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=GLORIOUS%20GMMK%203%20PRO%2075%25%20Wireless%20Keyboard%20Silver"
+          "reason": "71% off a marked usual price of $399.99 (≥ 70% off, usual ≥ $100)"
         }
       ],
-      "groundingSources": [
-        {
-          "title": "Woot",
-          "uri": "https://computers.woot.com/offers/glorious-gmmk-3-pro-75-wireless-keyboard-silver"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
       "hotCategory": "kids",
-      "hotScore": 138,
-      "seenAtPT": "Dec 28, 2026, 10:01:12 PM PST"
+      "hotScore": 159,
+      "seenAtPT": "Dec 29, 2026, 6:30:17 AM PST"
     },
     {
-      "id": "woot-1798524068730-gloriousgmmk3pro65custom",
-      "title": "GLORIOUS GMMK 3 PRO 65% Custom Keyboard (Black)",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Big Markdown",
-      "isPossiblePriceError": false,
-      "originalPrice": 199.99,
-      "glitchPrice": 99.99,
-      "discountPercent": 50,
-      "priceBasis": "retailer-list-price",
-      "isVerifiedSinglePrice": false,
-      "condition": "Unverified condition",
-      "substanceScore": 181,
-      "retailer": "Woot",
-      "sourceChannel": "Woot",
-      "sourceUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-65-custom-keyboard-black",
-      "timeDetected": "2026-12-29T06:01:08.730Z",
-      "detectedTimestamp": 1798524068730,
-      "directBuyUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-65-custom-keyboard-black",
-      "specsSummary": "GLORIOUS GMMK 3 PRO 65% Custom Keyboard (Black) GLORIOUS GMMK 3 PRO 65% Custom Keyboard (Black)",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=GLORIOUS%20GMMK%203%20PRO%2065%25%20Custom%20Keyboard%20Black"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Woot",
-          "uri": "https://computers.woot.com/offers/glorious-gmmk-3-pro-65-custom-keyboard-black"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "kids",
-      "hotScore": 117,
-      "seenAtPT": "Dec 28, 2026, 10:01:08 PM PST"
-    },
-    {
-      "id": "sd-frontpage-1798519202000-100sonyplaystationegiftc",
-      "title": "$100 Sony PlayStation eGift Card (Email Delivery) $86.85",
+      "id": "sd-frontpage-1798549646000-201pclegospeedchampionsf",
+      "title": "201-Pc. LEGO Speed Champions F1 ACADEMY LEGO Race Car Building Toy $18.50",
       "skuOrAsin": "",
       "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 86.85,
+      "glitchPrice": 18.5,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 54,
-      "substanceScore": 106,
-      "retailer": "Newegg",
+      "upvoteScore": 87,
+      "substanceScore": 140,
+      "retailer": "Amazon",
       "sourceChannel": "Slickdeals Frontpage",
-      "sourceUrl": "https://slickdeals.net/f/20598258-86-86-sony-playstation-store-100-gift-card-email-delivery-at-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "timeDetected": "2026-12-29T04:40:02.000Z",
-      "detectedTimestamp": 1798519202000,
-      "directBuyUrl": "https://slickdeals.net/f/20598258-86-86-sony-playstation-store-100-gift-card-email-delivery-at-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "couponCode": "ACSF334",
-      "stackInstructions": "Source mentions code ACSF334. Confirm it applies at checkout.",
-      "specsSummary": "Newegg has Sony PlayStation Store $100 Gift Card (Email Delivery) for $86.86 w/ promo code ACSF334 https://www.newegg.com/playstatio...68 32886063 Newegg has Sony PlayStation Store $100 Gift Card (Email Delivery) for $86...",
+      "sourceUrl": "https://slickdeals.net/f/20578152-201-pc-lego-speed-champions-f1-academy-race-car-building-set-77258-18-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T13:07:26.000Z",
+      "detectedTimestamp": 1798549646000,
+      "directBuyUrl": "https://slickdeals.net/f/20578152-201-pc-lego-speed-champions-f1-academy-race-car-building-set-77258-18-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "specsSummary": "Amazon has 201-Piece LEGO Speed Champions F1 ACADEMY LEGO Race Car Building Toy (77258, 2026) on sale for $18.49 . Shipping is free with Prime or on $35+ orders. Target also has 201-Piece LEGO Speed Champions F1 ACADEMY ...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Sony%20PlayStation%20eGift%20Card%20Email%20Delivery"
+          "uri": "https://www.google.com/search?tbm=shop&q=201-Pc.%20LEGO%20Speed%20Champions%20F1%20ACADEMY%20LEGO%20Race%20Car%20Building%20Toy"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals Frontpage",
-          "uri": "https://slickdeals.net/f/20598258-86-86-sony-playstation-store-100-gift-card-email-delivery-at-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "consoles",
-      "hotScore": 116,
-      "seenAtPT": "Dec 28, 2026, 8:40:02 PM PST"
-    },
-    {
-      "id": "woot-1798524072579-gloriousgmmk3prohe75keyb",
-      "title": "GLORIOUS GMMK 3 PRO HE 75% Keyboard (Black)",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Markdown",
-      "isPossiblePriceError": false,
-      "originalPrice": 199.99,
-      "glitchPrice": 129.99,
-      "discountPercent": 35,
-      "priceBasis": "retailer-list-price",
-      "isVerifiedSinglePrice": false,
-      "condition": "Unverified condition",
-      "substanceScore": 143,
-      "retailer": "Woot",
-      "sourceChannel": "Woot",
-      "sourceUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-he-75-keyboard-black",
-      "timeDetected": "2026-12-29T06:01:12.579Z",
-      "detectedTimestamp": 1798524072579,
-      "directBuyUrl": "https://computers.woot.com/offers/glorious-gmmk-3-pro-he-75-keyboard-black",
-      "specsSummary": "GLORIOUS GMMK 3 PRO HE 75% Keyboard (Black) GLORIOUS GMMK 3 PRO HE 75% Keyboard (Black)",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=GLORIOUS%20GMMK%203%20PRO%20HE%2075%25%20Keyboard%20Black"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Woot",
-          "uri": "https://computers.woot.com/offers/glorious-gmmk-3-pro-he-75-keyboard-black"
+          "uri": "https://slickdeals.net/f/20578152-201-pc-lego-speed-champions-f1-academy-race-car-building-set-77258-18-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "kids",
-      "hotScore": 105,
-      "seenAtPT": "Dec 28, 2026, 10:01:12 PM PST"
+      "hotScore": 108,
+      "seenAtPT": "Dec 29, 2026, 5:07:26 AM PST"
+    },
+    {
+      "id": "woot-1798558159618-tozopa1largebluetoothspe",
+      "title": "TOZO PA1 Large Bluetooth Speaker",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Big Markdown",
+      "isPossiblePriceError": false,
+      "originalPrice": 59.99,
+      "glitchPrice": 34.99,
+      "discountPercent": 42,
+      "priceBasis": "retailer-list-price",
+      "isVerifiedSinglePrice": false,
+      "condition": "Unverified condition",
+      "substanceScore": 149,
+      "retailer": "Woot",
+      "sourceChannel": "Woot",
+      "sourceUrl": "https://electronics.woot.com/offers/tozo-pa1-large-bluetooth-speaker",
+      "timeDetected": "2026-12-29T15:29:19.618Z",
+      "detectedTimestamp": 1798558159618,
+      "directBuyUrl": "https://electronics.woot.com/offers/tozo-pa1-large-bluetooth-speaker",
+      "specsSummary": "TOZO PA1 Portable Bluetooth Speaker, Powerful Stereo Sound with Deep Bass TOZO PA1 Large Bluetooth Speaker",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=TOZO%20PA1%20Large%20Bluetooth%20Speaker"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Woot",
+          "uri": "https://electronics.woot.com/offers/tozo-pa1-large-bluetooth-speaker"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "audio",
+      "hotScore": 99,
+      "seenAtPT": "Dec 29, 2026, 7:29:19 AM PST"
+    },
+    {
+      "id": "sd-popular-1798557381000-20amazonsonicfrontiersni",
+      "title": "$20 AMAZON Sonic Frontiers - Nintendo Switch",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 20,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 8,
+      "substanceScore": 66,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals Popular",
+      "sourceUrl": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T15:16:21.000Z",
+      "detectedTimestamp": 1798557381000,
+      "directBuyUrl": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+      "specsSummary": "https://www.amazon.com/Sonic-Fron...V163/?_enc https://www.amazon.com/Sonic-Fron...V163/?_enc",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=AMAZON%20Sonic%20Frontiers%20-%20Nintendo%20Switch"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals Popular",
+          "uri": "https://slickdeals.net/f/20603841-20-amazon-sonic-frontiers-nintendo-switch?utm_source=rss&utm_content=ht&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "consoles",
+      "hotScore": 78,
+      "seenAtPT": "Dec 29, 2026, 7:16:21 AM PST"
+    },
+    {
+      "id": "woot-1798554617998-hotyeah24in100hzportable",
+      "title": "HotYeah 24in 100Hz Portable Monitor",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Markdown",
+      "isPossiblePriceError": false,
+      "originalPrice": 199.97,
+      "glitchPrice": 166.99,
+      "discountPercent": 16,
+      "priceBasis": "retailer-list-price",
+      "isVerifiedSinglePrice": false,
+      "condition": "Unverified condition",
+      "substanceScore": 122,
+      "retailer": "Woot",
+      "sourceChannel": "Woot",
+      "sourceUrl": "https://computers.woot.com/offers/hotyeah-24in-100hz-portable-monitor",
+      "timeDetected": "2026-12-29T14:30:17.998Z",
+      "detectedTimestamp": 1798554617998,
+      "directBuyUrl": "https://computers.woot.com/offers/hotyeah-24in-100hz-portable-monitor",
+      "specsSummary": "HotYeah 24in 100Hz Large Portable Monitor, 1080P FHD 125% sRGB IPS | USB-C HDMI External Laptop Monitor, Home Gaming 2nd Screen with Kickstand for MacBook, Laptop, PC, Phone, Tablet, Switch, PS5 HotYeah 24in 100Hz Portab...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=HotYeah%2024in%20100Hz%20Portable%20Monitor"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Woot",
+          "uri": "https://computers.woot.com/offers/hotyeah-24in-100hz-portable-monitor"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 77,
+      "seenAtPT": "Dec 29, 2026, 6:30:17 AM PST"
     },
     {
       "id": "sellout-1798394416262-auralightupwallmountedsp",
@@ -287,6 +340,45 @@
       "seenAtPT": "Dec 27, 2026, 10:00:16 AM PST"
     },
     {
+      "id": "woot-1798554617949-blueenssaulaf87prowirele",
+      "title": "BlueEnss Aula F87 Pro Wireless Keyboard",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Markdown",
+      "isPossiblePriceError": false,
+      "originalPrice": 65.99,
+      "glitchPrice": 48.99,
+      "discountPercent": 26,
+      "priceBasis": "retailer-list-price",
+      "isVerifiedSinglePrice": false,
+      "condition": "Unverified condition",
+      "substanceScore": 113,
+      "retailer": "Woot",
+      "sourceChannel": "Woot",
+      "sourceUrl": "https://computers.woot.com/offers/blueenss-aula-f87-pro-wireless-keyboard",
+      "timeDetected": "2026-12-29T14:30:17.949Z",
+      "detectedTimestamp": 1798554617949,
+      "directBuyUrl": "https://computers.woot.com/offers/blueenss-aula-f87-pro-wireless-keyboard",
+      "specsSummary": "Aula F87 Pro Wireless Mechanical Keyboard, Tri-Mode Bluetooth/2.4GHz/USB-C | Hot Swappable Gasket Mounted Gaming Keyboard with PBT Keycaps, RGB Backlit, F87 Custom Keyboard for Windows & Mac, 75% TKL BlueEnss Aula F87 Pr...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=BlueEnss%20Aula%20F87%20Pro%20Wireless%20Keyboard"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Woot",
+          "uri": "https://computers.woot.com/offers/blueenss-aula-f87-pro-wireless-keyboard"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "kids",
+      "hotScore": 74,
+      "seenAtPT": "Dec 29, 2026, 6:30:17 AM PST"
+    },
+    {
       "id": "dealnews-computers-1798472050000-kamruiak1plusinteln50301",
       "title": "KAMRUI AK1PLUS Intel N5030 12GB/256GB Mini PC for $260 w/ Prime + free shipping",
       "skuOrAsin": "",
@@ -299,7 +391,7 @@
       "priceBasis": "from-to",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 107,
+      "substanceScore": 87,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/KAMRUI-AK1-PLUS-Intel-N5030-12-GB-256-GB-Mini-PC-for-260-w-Prime-free-shipping/22545477.html?iref=rss-c39",
@@ -322,7 +414,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 71,
+      "hotScore": 63,
       "seenAtPT": "Dec 28, 2026, 7:34:10 AM PST"
     },
     {
@@ -338,7 +430,7 @@
       "priceBasis": "from-to",
       "isVerifiedSinglePrice": false,
       "condition": "Unverified condition",
-      "substanceScore": 152,
+      "substanceScore": 131,
       "retailer": "Walmart",
       "sourceChannel": "DealNews Computers",
       "sourceUrl": "https://www.dealnews.com/Acer-Nitro-60-Core-Ultra-5-16-GB-1-TB-RTX-5060-Gaming-Desktop-for-1-199-free-shipping/22545851.html?iref=rss-c39",
@@ -361,87 +453,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 68,
+      "hotScore": 59,
       "seenAtPT": "Dec 28, 2026, 11:51:11 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1798384159000-samsunggalaxytaba11128gb",
-      "title": "Samsung Galaxy Tab A11+ 128GB Android Tablet for $200 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Markdown",
-      "isPossiblePriceError": false,
-      "originalPrice": 300,
-      "glitchPrice": 200,
-      "discountPercent": 33,
-      "priceBasis": "from-to",
-      "isVerifiedSinglePrice": false,
-      "condition": "Unverified condition",
-      "substanceScore": 91,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/Samsung-Galaxy-Tab-A11-128-GB-Android-Tablet-for-200-free-shipping/22542438.html?iref=rss-c39",
-      "timeDetected": "2026-12-27T15:09:19.000Z",
-      "detectedTimestamp": 1798384159000,
-      "directBuyUrl": "https://www.dealnews.com/Samsung-Galaxy-Tab-A11-128-GB-Android-Tablet-for-200-free-shipping/22542438.html?iref=rss-c39",
-      "specsSummary": "Amazon has this Samsung Galaxy Tab A11+ tablet at $200, down from $300. That is $51 below its 90-day average price on Amazon. The tablet has 128GB of storage that can be expanded, plus quad speakers. Shipping is free. Bu...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Samsung%20Galaxy%20Tab%20A11%2B%20128GB%20Android%20Tablet%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/Samsung-Galaxy-Tab-A11-128-GB-Android-Tablet-for-200-free-shipping/22542438.html?iref=rss-c39"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tablets",
-      "hotScore": 68,
-      "seenAtPT": "Dec 27, 2026, 7:09:19 AM PST"
-    },
-    {
-      "id": "sd-tv-1798447005000-75hisenseu7miniledsmartf",
-      "title": "75\" Hisense U7 Mini-LED Smart Fire Tv (2026) $747",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 747,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 35,
-      "substanceScore": 62,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20598072-75-hisense-u7-mini-led-smart-fire-tv-2026-747?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T08:36:45.000Z",
-      "detectedTimestamp": 1798447005000,
-      "directBuyUrl": "https://slickdeals.net/f/20598072-75-hisense-u7-mini-led-smart-fire-tv-2026-747?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Great deal on Hisense U7 75\". Add coupon to save $495. https://www.amazon.com/gp/product...X0DER &th=1 Great deal on Hisense U7 75\". Add coupon to save $495. https://www.amazon.com/gp/product...X0DER&th=1",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=75%22%20Hisense%20U7%20Mini-LED%20Smart%20Fire%20Tv%202026"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20598072-75-hisense-u7-mini-led-smart-fire-tv-2026-747?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 66,
-      "seenAtPT": "Dec 28, 2026, 12:36:45 AM PST"
     },
     {
       "id": "sd-tv-1798427114000-65lgoledevoai4kc6seriess",
@@ -456,8 +469,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 70,
-      "substanceScore": 95,
+      "upvoteScore": 76,
+      "substanceScore": 101,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20597193-65-lg-oled-evo-ai-4k-c6-series-smart-tv-2026-1198-25-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -480,7 +493,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 65,
+      "hotScore": 58,
       "seenAtPT": "Dec 27, 2026, 7:05:14 PM PST"
     },
     {
@@ -496,8 +509,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 44,
-      "substanceScore": 69,
+      "upvoteScore": 48,
+      "substanceScore": 73,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20595852-65-lg-oled-evo-ai-4k-c6-series-smart-tv-2026-1230-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -536,8 +549,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 105,
-      "substanceScore": 130,
+      "upvoteScore": 113,
+      "substanceScore": 138,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20594637-629-99-fs-best-buy-tcl-85-class-q6-series-4k-uhd-hdr-qled-smart-google-tv-2024?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -576,8 +589,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 69,
-      "substanceScore": 94,
+      "upvoteScore": 75,
+      "substanceScore": 100,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20593119-lg-75-class-75b-series-qned-ai-mini-led-4k-smart-webos-tv-2026-362-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -691,44 +704,338 @@
       "seenAtPT": "Dec 27, 2026, 3:26:34 AM PST"
     },
     {
-      "id": "sd-monitor-1798523662000-lg32ultrafine4kuhdips60h",
-      "title": "LG 32\" UltraFine 4K UHD IPS 60Hz Computer Monitor $279.99 free Shipping Costco.com",
+      "id": "sd-laptop-1798558003000-hpomnibook3173inchlaptop",
+      "title": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home $558.99",
       "skuOrAsin": "",
-      "category": "tvs-monitors",
+      "category": "laptops-pcs",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 279.99,
+      "glitchPrice": 558.99,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 3,
+      "upvoteScore": 0,
       "substanceScore": 84,
-      "retailer": "Costco",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-29T05:54:22.000Z",
-      "detectedTimestamp": 1798523662000,
-      "directBuyUrl": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.costco.com/p/-/lg-32-...4000287902 $20 OFF $20 manufacturer's savings is valid 12/28/26 through 01/17/27. While supplies last. Limit 5 per member. 3840 x 2160 Resolution 60 Hz Refresh Rate 5ms Response Time 1...",
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20603877-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T15:26:43.000Z",
+      "detectedTimestamp": 1798558003000,
+      "directBuyUrl": "https://slickdeals.net/f/20603877-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home [ amazon.com ] $558.99 HP OmniBook 3 17.3 inch Laptop PC, Glaci...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=LG%2032%22%20UltraFine%204K%20UHD%20IPS%2060Hz%20Computer%20Monitor%20Costco.com"
+          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%203%2017.3%20inch%20Laptop%20PC%2C%20Glacier%20Silver%2C%2017-dg0099nr%20FHD%20Display%2C%20Intel%20Core%20Ult"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20603877-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 53,
+      "seenAtPT": "Dec 29, 2026, 7:26:43 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798557552000-300amazonhpneweverydaysl",
+      "title": "$300 AMAZON HP New Everyday Slim Laptop • 2027 Edition • Microsoft Office 365 • Intel N150 CPU • 128GB SSD + 1TB Cloud Storage • Copilot AI • Windows 11",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 300,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": -2,
+      "substanceScore": 83,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20603856-300-amazon-hp-new-everyday-slim-laptop-2027-edition-microsoft-office-365-intel-n150-cpu-128gb-ssd-1tb-cloud-storage-copilot-ai-windows-11?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T15:19:12.000Z",
+      "detectedTimestamp": 1798557552000,
+      "directBuyUrl": "https://slickdeals.net/f/20603856-300-amazon-hp-new-everyday-slim-laptop-2027-edition-microsoft-office-365-intel-n150-cpu-128gb-ssd-1tb-cloud-storage-copilot-ai-windows-11?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.amazon.com/HP-Everyda...2HS5T P?pd_ in Sky Blue or Rose colors at link https://www.amazon.com/HP-Everyda...2HS5TP?pd_ in Sky Blue or Rose colors at link",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=AMAZON%20HP%20New%20Everyday%20Slim%20Laptop%20%E2%80%A2%202027%20Edition%20%E2%80%A2%20Microsoft%20Office%20365%20%E2%80%A2%20Intel%20N150%20CPU%20"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20603856-300-amazon-hp-new-everyday-slim-laptop-2027-edition-microsoft-office-365-intel-n150-cpu-128gb-ssd-1tb-cloud-storage-copilot-ai-windows-11?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 53,
+      "seenAtPT": "Dec 29, 2026, 7:19:12 AM PST"
+    },
+    {
+      "id": "dealnews-computers-1798553951000-hpeverydaysliminteln1501",
+      "title": "HP Everyday Slim Intel N150 14\" Laptop PC for $300 + free shipping",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 300,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 81,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/HP-Everyday-Slim-Intel-N150-14-Laptop-PC-for-300-free-shipping/22548492.html?iref=rss-c39",
+      "timeDetected": "2026-12-29T14:19:11.000Z",
+      "detectedTimestamp": 1798553951000,
+      "directBuyUrl": "https://www.dealnews.com/HP-Everyday-Slim-Intel-N150-14-Laptop-PC-for-300-free-shipping/22548492.html?iref=rss-c39",
+      "specsSummary": "This HP Everyday Slim laptop is $400 off the regular price at Amazon. The $300 price also matches its all-time low, according to Keepa price history. It comes with Microsoft 365 and 1TB of OneDrive cloud storage, plus Wi...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=HP%20Everyday%20Slim%20Intel%20N150%2014%22%20Laptop%20PC%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/HP-Everyday-Slim-Intel-N150-14-Laptop-PC-for-300-free-shipping/22548492.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 52,
+      "seenAtPT": "Dec 29, 2026, 6:19:11 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798544784000-1549thinkpadx914auraedit",
+      "title": "$1549 ThinkPad X9 14 Aura Edition 2.8K OLED Touch 14ʺ Laptop Intel Core Ultra 7 258V 32GB RaM 1TB SSD Backlit Keyboard- Thunder Grey",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1549,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 2,
+      "substanceScore": 77,
+      "retailer": "Lenovo",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20603127-1549-thinkpad-x9-14-aura-edition-2-8k-oled-touch-14-laptop-intel-core-ultra-7-258v-32gb-ram-1tb-ssd-backlit-keyboard-thunder-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T11:46:24.000Z",
+      "detectedTimestamp": 1798544784000,
+      "directBuyUrl": "https://slickdeals.net/f/20603127-1549-thinkpad-x9-14-aura-edition-2-8k-oled-touch-14-laptop-intel-core-ultra-7-258v-32gb-ram-1tb-ssd-backlit-keyboard-thunder-grey?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.lenovo.com/us/vipmemb...21qa0 035us https://www.lenovo.com/us/vipmemb...21qa0035us",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=ThinkPad%20X9%2014%20Aura%20Edition%202.8K%20OLED%20Touch%2014%CA%BA%20Laptop%20Intel%20Core%20Ultra%207%20258V%2032GB%20RaM%201T"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20603127-1549-thinkpad-x9-14-aura-edition-2-8k-oled-touch-14-laptop-intel-core-ultra-7-258v-32gb-ram-1tb-ssd-backlit-keyboard-thunder-grey?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 52,
+      "seenAtPT": "Dec 29, 2026, 3:46:24 AM PST"
+    },
+    {
+      "id": "sd-monitor-1798547891000-11999garminindexsleepmon",
+      "title": "$119.99 | Garmin Index Sleep Monitor at Amazon",
+      "skuOrAsin": "ASIN B0FCMWRMHV",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 119.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 0,
+      "substanceScore": 77,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20603193-119-99-garmin-index-sleep-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T12:38:11.000Z",
+      "detectedTimestamp": 1798547891000,
+      "directBuyUrl": "https://slickdeals.net/f/20603193-119-99-garmin-index-sleep-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon [ amazon.com ] has Garmin Index Sleep Monitor for $119.99 . Shipping is free . amazon.com/dp/B0FCMWRMHV [ amazon.com ] Please report the deal if expired (click report -> expired) My other deals Amazon [amazon.com]...",
+      "checkPriceLinks": [
+        {
+          "label": "camelcamelcamel price history",
+          "uri": "https://camelcamelcamel.com/product/B0FCMWRMHV"
+        },
+        {
+          "label": "Keepa price history",
+          "uri": "https://keepa.com/#!product/1-B0FCMWRMHV"
+        },
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Garmin%20Index%20Sleep%20Monitor"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20603193-119-99-garmin-index-sleep-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 55,
-      "seenAtPT": "Dec 28, 2026, 9:54:22 PM PST"
+      "hotScore": 51,
+      "seenAtPT": "Dec 29, 2026, 4:38:11 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798542970000-169999lenovoyoga9i2in1au",
+      "title": "$1699.99 Lenovo Yoga 9i 2-in-1 Aura Edition 14\" 3K OLED Touchscreen Laptop Core Ultra 7 355 32GB RAM 1TB SSD - Cosmic Blue",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1699.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": -2,
+      "substanceScore": 73,
+      "retailer": "Best Buy",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20603067-1699-99-lenovo-yoga-9i-2-in-1-aura-edition-14-3k-oled-touchscreen-laptop-core-ultra-7-355-32gb-ram-1tb-ssd-cosmic-blue?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T11:16:10.000Z",
+      "detectedTimestamp": 1798542970000,
+      "directBuyUrl": "https://slickdeals.net/f/20603067-1699-99-lenovo-yoga-9i-2-in-1-aura-edition-14-3k-oled-touchscreen-laptop-core-ultra-7-355-32gb-ram-1tb-ssd-cosmic-blue?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.bestbuy.com/product/l...JJGH36L85K https://www.bestbuy.com/product/l...JJGH36L85K",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20Yoga%209i%202-in-1%20Aura%20Edition%2014%22%203K%20OLED%20Touchscreen%20Laptop%20Core%20Ultra%207%20355%2032GB%20RA"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20603067-1699-99-lenovo-yoga-9i-2-in-1-aura-edition-14-3k-oled-touchscreen-laptop-core-ultra-7-355-32gb-ram-1tb-ssd-cosmic-blue?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 49,
+      "seenAtPT": "Dec 29, 2026, 3:16:10 AM PST"
+    },
+    {
+      "id": "sd-monitor-1798532904000-44999samsung27odysseyg8g",
+      "title": "$449.99: Samsung 27\" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27HG802EFXZA at Amazon",
+      "skuOrAsin": "ASIN B0GWFXV9KD",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 449.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 0,
+      "substanceScore": 66,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20602755-449-99-samsung-27-odyssey-g8-g80hf-5k-fast-ips-gaming-monitor-180hz-qhd-360hz-dual-mode-ls27hg802efxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T08:28:24.000Z",
+      "detectedTimestamp": 1798532904000,
+      "directBuyUrl": "https://slickdeals.net/f/20602755-449-99-samsung-27-odyssey-g8-g80hf-5k-fast-ips-gaming-monitor-180hz-qhd-360hz-dual-mode-ls27hg802efxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon.com has Samsung 27\" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS | 180Hz, Dual Mode QHD 360Hz, 218 PPI, DP 2.1, HDR10+ Gaming, 1ms, GSync Compatible, HAS/Tilt/Swivel/Pivot Stand LS27HG802EFXZA for $...",
+      "checkPriceLinks": [
+        {
+          "label": "camelcamelcamel price history",
+          "uri": "https://camelcamelcamel.com/product/B0GWFXV9KD"
+        },
+        {
+          "label": "Keepa price history",
+          "uri": "https://keepa.com/#!product/1-B0GWFXV9KD"
+        },
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=%3A%20Samsung%2027%22%20Odyssey%20G8%20G80HF%205K%20Fast%20IPS%20Gaming%20Monitor%2C%20180Hz%2C%20QHD%20360Hz%20Dual%20Mode%2C%20LS2"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals monitor search",
+          "uri": "https://slickdeals.net/f/20602755-449-99-samsung-27-odyssey-g8-g80hf-5k-fast-ips-gaming-monitor-180hz-qhd-360hz-dual-mode-ls27hg802efxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 47,
+      "seenAtPT": "Dec 29, 2026, 12:28:24 AM PST"
+    },
+    {
+      "id": "dealnews-electronics-1798531855000-tclf7dseries85f7d854khdr",
+      "title": "TCL F7D Series 85F7D 85\" 4K HDR QLED UHD Smart TV for $750 + free shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 750,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 66,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/TCL-F7-D-Series-85-F7-D-85-4-K-HDR-QLED-UHD-Smart-TV-for-750-free-shipping/22548091.html?iref=rss-c142",
+      "timeDetected": "2026-12-29T08:10:55.000Z",
+      "detectedTimestamp": 1798531855000,
+      "directBuyUrl": "https://www.dealnews.com/TCL-F7-D-Series-85-F7-D-85-4-K-HDR-QLED-UHD-Smart-TV-for-750-free-shipping/22548091.html?iref=rss-c142",
+      "specsSummary": "Amazon has this TCL 85\" F7D Series QLED 4K TV at $100 off. The $750 price matches its all-time low. It supports Dolby Vision and HDR10+ and has Fire TV built in. Shipping is free. Buy Now at Amazon Features 85\" QLED scre...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=TCL%20F7D%20Series%2085F7D%2085%22%204K%20HDR%20QLED%20UHD%20Smart%20TV%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/TCL-F7-D-Series-85-F7-D-85-4-K-HDR-QLED-UHD-Smart-TV-for-750-free-shipping/22548091.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 46,
+      "seenAtPT": "Dec 29, 2026, 12:10:55 AM PST"
     },
     {
       "id": "sd-tv-1798524337000-aurzensmartprojectorbuil",
@@ -744,7 +1051,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 2,
-      "substanceScore": 83,
+      "substanceScore": 62,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20602416-aurzen-smart-projector-built-in-google-tv-4k-supported-20w-visible-speakers-doiby-audio-tof-auto-focus-500-ansi-lumens-black-247-49?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -767,56 +1074,48 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 54,
+      "hotScore": 46,
       "seenAtPT": "Dec 28, 2026, 10:05:37 PM PST"
     },
     {
-      "id": "sd-monitor-1798377003000-17999samsung32viewfinity",
-      "title": "$179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon",
-      "skuOrAsin": "ASIN B0GZ5TK994",
+      "id": "sd-monitor-1798523662000-lg32ultrafine4kuhdips60h",
+      "title": "LG 32\" UltraFine 4K UHD IPS 60Hz Computer Monitor $279.99 free Shipping Costco.com",
+      "skuOrAsin": "",
       "category": "tvs-monitors",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 179.99,
+      "glitchPrice": 279.99,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 35,
-      "substanceScore": 60,
-      "retailer": "Amazon",
+      "upvoteScore": 2,
+      "substanceScore": 62,
+      "retailer": "Costco",
       "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20594841-179-99-samsung-32-viewfinity-s7-4k-60hz-uhd-hdr10-monitor-s70h-ls32h704eanxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T13:10:03.000Z",
-      "detectedTimestamp": 1798377003000,
-      "directBuyUrl": "https://slickdeals.net/f/20594841-179-99-samsung-32-viewfinity-s7-4k-60hz-uhd-hdr10-monitor-s70h-ls32h704eanxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon.com has Samsung 32\" ViewFinity S7 (S70H) High-Resolution Monitor | 4K UHD (3840x2160), HDR10, Eye Saver Mode, HDMI and DP Ports, Samsung Display Manager, LS32H704EANXZA for $179.99. Shipping is free. https://www.a...",
+      "sourceUrl": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T05:54:22.000Z",
+      "detectedTimestamp": 1798523662000,
+      "directBuyUrl": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.costco.com/p/-/lg-32-...4000287902 $20 OFF $20 manufacturer's savings is valid 12/28/26 through 01/17/27. While supplies last. Limit 5 per member. 3840 x 2160 Resolution 60 Hz Refresh Rate 5ms Response Time 1...",
       "checkPriceLinks": [
         {
-          "label": "camelcamelcamel price history",
-          "uri": "https://camelcamelcamel.com/product/B0GZ5TK994"
-        },
-        {
-          "label": "Keepa price history",
-          "uri": "https://keepa.com/#!product/1-B0GZ5TK994"
-        },
-        {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=%3A%20Samsung%2032%22%20ViewFinity%20S7%204K%2060Hz%20UHD%20HDR10%20Monitor%20S70H%2C%20LS32H704EANXZA"
+          "uri": "https://www.google.com/search?tbm=shop&q=LG%2032%22%20UltraFine%204K%20UHD%20IPS%2060Hz%20Computer%20Monitor%20Costco.com"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20594841-179-99-samsung-32-viewfinity-s7-4k-60hz-uhd-hdr10-monitor-s70h-ls32h704eanxza-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20602341-lg-32-ultrafine-4k-uhd-ips-60hz-computer-monitor-279-99-free-shipping-costco-com?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 53,
-      "seenAtPT": "Dec 27, 2026, 5:10:03 AM PST"
+      "hotScore": 46,
+      "seenAtPT": "Dec 28, 2026, 9:54:22 PM PST"
     },
     {
       "id": "sd-laptop-1798524029000-hp14laptopinteln150proce",
@@ -831,8 +1130,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 0,
-      "substanceScore": 81,
+      "upvoteScore": -2,
+      "substanceScore": 60,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20602365-hp-14-laptop-intel-n150-processor-2025-4gb-memory-128gb-storage-honey-lavender-199-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -855,205 +1154,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 52,
+      "hotScore": 44,
       "seenAtPT": "Dec 28, 2026, 10:00:29 PM PST"
-    },
-    {
-      "id": "bensbargains-1798522200000-tcl75qm8l75sqdminiledqle",
-      "title": "TCL 75QM8L 75\" SQD-Mini LED QLED 4K 144Hz TV $1398 at Amazon",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1398,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 80,
-      "retailer": "Amazon",
-      "sourceChannel": "Ben's Bargains",
-      "sourceUrl": "https://bensbargains.com/bargain/tcl-75qm8l-75-sqd-mini-led-qled-4k-144hz-tv-1108923/#rss",
-      "timeDetected": "2026-12-29T05:30:00.000Z",
-      "detectedTimestamp": 1798522200000,
-      "directBuyUrl": "https://bensbargains.com/bargain/tcl-75qm8l-75-sqd-mini-led-qled-4k-144hz-tv-1108923/#rss",
-      "specsSummary": "Amazon has the TCL 75QM8L 75\" SQD-Mini LED QLED 4K 144Hz TV ( 75QM8L) on sale for $1398 with free shipping.144Hz Refresh Rate, 4 x HDMI 2.1, Local Dimming, up to 6000 nits. Super Quantum Dot Mini-LED uses a blue Mini-LED...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=TCL%2075QM8L%2075%22%20SQD-Mini%20LED%20QLED%204K%20144Hz%20TV"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Ben's Bargains",
-          "uri": "https://bensbargains.com/bargain/tcl-75qm8l-75-sqd-mini-led-qled-4k-144hz-tv-1108923/#rss"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 52,
-      "seenAtPT": "Dec 28, 2026, 9:30:00 PM PST"
-    },
-    {
-      "id": "sd-monitor-1798503542000-34msipromp341cqwe123440x",
-      "title": "34\" MSI PRO MP341CQW E12 3440x1440 UWQHD 120Hz VA Ultrawide Monitor (White) $184.99",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 184.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 69,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-29T00:19:02.000Z",
-      "detectedTimestamp": 1798503542000,
-      "directBuyUrl": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon [ amazon.com ] has MSI PRO MP341CQW E12 34\" 3440x1440 120Hz VA Ultrawide Monitor (White) for $184.99 . Shipping is free w/ Prime or on $35+ orders. That's about the same price as the recent Popular deal on this it...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=34%22%20MSI%20PRO%20MP341CQW%20E12%203440x1440%20UWQHD%20120Hz%20VA%20Ultrawide%20Monitor%20White"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 49,
-      "seenAtPT": "Dec 28, 2026, 4:19:02 PM PST"
-    },
-    {
-      "id": "dealnews-computers-1798498719000-hpomnibookxflipryzenai74",
-      "title": "HP OmniBook X Flip Ryzen AI 7 445 2-in-1 14\" Laptop for $1,100 + free shipping",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1100,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 63,
-      "retailer": "Best Buy",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39",
-      "timeDetected": "2026-12-28T22:58:39.000Z",
-      "detectedTimestamp": 1798498719000,
-      "directBuyUrl": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39",
-      "specsSummary": "Best Buy offers the HP OmniBook X Flip Ryzen AI 7 445 2-in-1 14\" Laptop for $1,099.99. That's a $600 savings. Shipping is free. Buy Now at Best Buy Features 14\" 1920 x 1200 OLED touchscreen AMD Ryzen AI 7 445 processor 2...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%20X%20Flip%20Ryzen%20AI%207%20445%202-in-1%2014%22%20Laptop%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 45,
-      "seenAtPT": "Dec 28, 2026, 2:58:39 PM PST"
-    },
-    {
-      "id": "dealnews-electronics-1798497743000-q6585q651g854khdrqleduhd",
-      "title": "Q65 85Q651G 85\" 4K HDR QLED UHD Smart TV for $630 + free shipping",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 630,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 63,
-      "retailer": "Best Buy",
-      "sourceChannel": "DealNews Electronics",
-      "sourceUrl": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142",
-      "timeDetected": "2026-12-28T22:42:23.000Z",
-      "detectedTimestamp": 1798497743000,
-      "directBuyUrl": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142",
-      "specsSummary": "Best Buy offers the Q65 85Q651G 85\" 4K HDR QLED UHD Smart TV for $629.99. That's a $168 low. Shipping is free. Buy Now at Best Buy Features 4K resolution HDR PRO+ with Dolby Vision, HDR10+, HDR10, & HLG Google TV works w...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Q65%2085Q651G%2085%22%204K%20HDR%20QLED%20UHD%20Smart%20TV%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Electronics",
-          "uri": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 45,
-      "seenAtPT": "Dec 28, 2026, 2:42:23 PM PST"
-    },
-    {
-      "id": "sd-monitor-1798491239000-32samsungviewfinitys7s71",
-      "title": "32\" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor $199.99 + Free Shipping",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 199.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 60,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T20:53:59.000Z",
-      "detectedTimestamp": 1798491239000,
-      "directBuyUrl": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon [ amazon.com ] has 32\" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor on sale for $199.99 . Shipping is free . Available Retailers:[list][*] Amazon [ amazon.com ] [*] Best Buy [ bestbuy.com ] Amazon [amazon.co...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=32%22%20Samsung%20ViewFinity%20S7%20S71H%204K%20UHD%20IPS%2060Hz%20Monitor%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 45,
-      "seenAtPT": "Dec 28, 2026, 12:53:59 PM PST"
     },
     {
       "id": "sd-laptop-1798465166000-msicrosshair16maxhx16qhd",
@@ -1068,8 +1170,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 9,
-      "substanceScore": 49,
+      "upvoteScore": 13,
+      "substanceScore": 38,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20599707-msi-crosshair-16-max-hx-16-qhd-240hz-gaming-laptop-intel-core-ultra-7-255hx-nvidia-geforce-rtx-5060-8gb-16gb-ddr5-1tb-nvme-ssd-2026-1149-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1092,8 +1194,166 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 45,
+      "hotScore": 41,
       "seenAtPT": "Dec 28, 2026, 5:39:26 AM PST"
+    },
+    {
+      "id": "sd-monitor-1798503542000-34msipromp341cqwe123440x",
+      "title": "34\" MSI PRO MP341CQW E12 3440x1440 UWQHD 120Hz VA Ultrawide Monitor (White) $184.99",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 184.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 1,
+      "substanceScore": 47,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-29T00:19:02.000Z",
+      "detectedTimestamp": 1798503542000,
+      "directBuyUrl": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon [ amazon.com ] has MSI PRO MP341CQW E12 34\" 3440x1440 120Hz VA Ultrawide Monitor (White) for $184.99 . Shipping is free w/ Prime or on $35+ orders. That's about the same price as the recent Popular deal on this it...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=34%22%20MSI%20PRO%20MP341CQW%20E12%203440x1440%20UWQHD%20120Hz%20VA%20Ultrawide%20Monitor%20White"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals monitor search",
+          "uri": "https://slickdeals.net/f/20601342-34-msi-pro-mp341cqw-e12-3440x1440-uwqhd-120hz-va-ultrawide-monitor-white-184-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 39,
+      "seenAtPT": "Dec 28, 2026, 4:19:02 PM PST"
+    },
+    {
+      "id": "dealnews-computers-1798498719000-hpomnibookxflipryzenai74",
+      "title": "HP OmniBook X Flip Ryzen AI 7 445 2-in-1 14\" Laptop for $1,100 + free shipping",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1100,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 43,
+      "retailer": "Best Buy",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39",
+      "timeDetected": "2026-12-28T22:58:39.000Z",
+      "detectedTimestamp": 1798498719000,
+      "directBuyUrl": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39",
+      "specsSummary": "Best Buy offers the HP OmniBook X Flip Ryzen AI 7 445 2-in-1 14\" Laptop for $1,099.99. That's a $600 savings. Shipping is free. Buy Now at Best Buy Features 14\" 1920 x 1200 OLED touchscreen AMD Ryzen AI 7 445 processor 2...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%20X%20Flip%20Ryzen%20AI%207%20445%202-in-1%2014%22%20Laptop%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/products/HP/HP-Omni-Book-X-Flip-Ryzen-AI-7-445-2-in-1-14-Laptop/577453.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 37,
+      "seenAtPT": "Dec 28, 2026, 2:58:39 PM PST"
+    },
+    {
+      "id": "dealnews-electronics-1798497743000-q6585q651g854khdrqleduhd",
+      "title": "Q65 85Q651G 85\" 4K HDR QLED UHD Smart TV for $630 + free shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 630,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 42,
+      "retailer": "Best Buy",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142",
+      "timeDetected": "2026-12-28T22:42:23.000Z",
+      "detectedTimestamp": 1798497743000,
+      "directBuyUrl": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142",
+      "specsSummary": "Best Buy offers the Q65 85Q651G 85\" 4K HDR QLED UHD Smart TV for $629.99. That's a $168 low. Shipping is free. Buy Now at Best Buy Features 4K resolution HDR PRO+ with Dolby Vision, HDR10+, HDR10, & HLG Google TV works w...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Q65%2085Q651G%2085%22%204K%20HDR%20QLED%20UHD%20Smart%20TV%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/products/TCL/Q65-85-Q651-G-85-4-K-HDR-QLED-UHD-Smart-TV/477569.html?iref=rss-c142"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 37,
+      "seenAtPT": "Dec 28, 2026, 2:42:23 PM PST"
+    },
+    {
+      "id": "sd-monitor-1798491239000-32samsungviewfinitys7s71",
+      "title": "32\" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor $199.99 + Free Shipping",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 199.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 2,
+      "substanceScore": 39,
+      "retailer": "Amazon",
+      "sourceChannel": "Slickdeals monitor search",
+      "sourceUrl": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T20:53:59.000Z",
+      "detectedTimestamp": 1798491239000,
+      "directBuyUrl": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon [ amazon.com ] has 32\" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor on sale for $199.99 . Shipping is free . Available Retailers:[list][*] Amazon [ amazon.com ] [*] Best Buy [ bestbuy.com ] Amazon [amazon.co...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=32%22%20Samsung%20ViewFinity%20S7%20S71H%204K%20UHD%20IPS%2060Hz%20Monitor%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals monitor search",
+          "uri": "https://slickdeals.net/f/20600748-32-samsung-viewfinity-s7-s71h-4k-uhd-ips-60hz-monitor-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 37,
+      "seenAtPT": "Dec 28, 2026, 12:53:59 PM PST"
     },
     {
       "id": "sd-laptop-1798494882000-microsoftsurfacelaptopgo",
@@ -1109,7 +1369,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": -4,
-      "substanceScore": 61,
+      "substanceScore": 40,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20600976-microsoft-surface-laptop-go-12-4-touchscreen-intel-core-i5-8gb-memory-128gb-ssd-platinum-391-89?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1132,7 +1392,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 44,
+      "hotScore": 36,
       "seenAtPT": "Dec 28, 2026, 1:54:42 PM PST"
     },
     {
@@ -1148,8 +1408,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 52,
+      "upvoteScore": 3,
+      "substanceScore": 32,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20599977-msi-pro-mp273u-ips-3840-x-2160-uhd-computer-monitor-4k-60-hz-adaptive-synch-hdmi-displayport-4ms-gtg-black-169-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1172,7 +1432,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 42,
+      "hotScore": 35,
       "seenAtPT": "Dec 28, 2026, 9:33:38 AM PST"
     },
     {
@@ -1189,7 +1449,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 2,
-      "substanceScore": 52,
+      "substanceScore": 31,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20599971-27-aoc-1440p-qhd-300hz-mini-led-va-gaming-monitor-q27g4smn-249-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1212,7 +1472,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 42,
+      "hotScore": 34,
       "seenAtPT": "Dec 28, 2026, 9:32:52 AM PST"
     },
     {
@@ -1229,7 +1489,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 2,
-      "substanceScore": 52,
+      "substanceScore": 31,
       "retailer": "Newegg",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20599953-27-hkc-1440p-qhd-320hz-fast-ips-gaming-monitor-g27h4p-184-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1252,48 +1512,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 42,
+      "hotScore": 34,
       "seenAtPT": "Dec 28, 2026, 9:31:22 AM PST"
-    },
-    {
-      "id": "sd-tv-1798279854000-75inchhisenseu7miniledul",
-      "title": "75-Inch Hisense U7 Mini-LED ULED 4K UHD Smart Fire TV (2026 Fire TV) $993.01 w/ Coupon",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 993.01,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 24,
-      "substanceScore": 49,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20590854-75-inch-hisense-u7-mini-led-uled-4k-uhd-smart-fire-tv-2026-fire-tv-993-01-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-26T10:10:54.000Z",
-      "detectedTimestamp": 1798279854000,
-      "directBuyUrl": "https://slickdeals.net/f/20590854-75-inch-hisense-u7-mini-led-uled-4k-uhd-smart-fire-tv-2026-fire-tv-993-01-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon [ amazon.com ] has 75-Inch Hisense U7 Mini-LED ULED 4K UHD Smart Fire TV (2026 Fire TV) on sale for $1,239.76 - $246.75 off when you 'clip' the coupon [ amazon.com ] on the product page = $993.01 . Shipping is fre...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=75-Inch%20Hisense%20U7%20Mini-LED%20ULED%204K%20UHD%20Smart%20Fire%20TV%202026%20Fire%20TV%20w%2F%20Coupon"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20590854-75-inch-hisense-u7-mini-led-uled-4k-uhd-smart-fire-tv-2026-fire-tv-993-01-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 42,
-      "seenAtPT": "Dec 26, 2026, 2:10:54 AM PST"
     },
     {
       "id": "sd-laptop-1798521007000-141inchdopesplaytriplela",
@@ -1308,8 +1528,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 0,
-      "substanceScore": 79,
+      "upvoteScore": -1,
+      "substanceScore": 58,
       "retailer": "Woot",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20602257-14-1-inch-dopesplay-triple-laptop-screen-extender-85-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1338,167 +1558,47 @@
         }
       ],
       "hotCategory": "laptops-pcs",
-      "hotScore": 41,
+      "hotScore": 33,
       "seenAtPT": "Dec 28, 2026, 9:10:07 PM PST"
     },
     {
-      "id": "sd-tv-1798467653000-380fsprimewootnewsamsung",
-      "title": "$380 FS PRIME WOOT (NEW) Samsung 32\" Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa",
+      "id": "dealnews-electronics-1798539229000-sanusheightadjustablesat",
+      "title": "Sanus Height Adjustable Satellite & Bookshelf Speaker Stands 2-Pack for $34 + free shipping",
       "skuOrAsin": "",
-      "category": "tvs-monitors",
+      "category": "other-tech",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 380,
+      "glitchPrice": 34,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 1,
-      "substanceScore": 43,
-      "retailer": "Woot",
-      "sourceChannel": "Slickdeals TV search",
-      "sourceUrl": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T14:20:53.000Z",
-      "detectedTimestamp": 1798467653000,
-      "directBuyUrl": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://electronics.woo t.com/offe..._elec_14 _8 https://electronics.woot.com/offe..._elec_14_8",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=FS%20WOOT%20NEW%20Samsung%2032%22%20Class%20QLED%20The%20Frame%20LS03C%20Series%2C%20Quantum%20HDR%2C%20Art%20Mode%2C%20Anti-Ref"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals TV search",
-          "uri": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 38,
-      "seenAtPT": "Dec 28, 2026, 6:20:53 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1798469021000-kamruipinovap2core3minip",
-      "title": "KAMRUI Pinova P2 Core 3 Mini PC w/ 12GB RAM & 256GB SSD for $340 w/ Prime + free shipping",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 340,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 43,
+      "substanceScore": 46,
       "retailer": "Amazon",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39",
-      "timeDetected": "2026-12-28T14:43:41.000Z",
-      "detectedTimestamp": 1798469021000,
-      "directBuyUrl": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39",
-      "specsSummary": "This KAMRUI Pinova P2 mini PC is $340 for Prime members. That's $103 below its 90-day average price on Amazon and $2 less than when we last covered it in October. It has an Intel Core 3 processor, 12GB of RAM, a 256GB SS...",
+      "sourceChannel": "DealNews Electronics",
+      "sourceUrl": "https://www.dealnews.com/Sanus-Height-Adjustable-Satellite-Bookshelf-Speaker-Stands-2-Pack-for-34-free-shipping/22548222.html?iref=rss-c142",
+      "timeDetected": "2026-12-29T10:13:49.000Z",
+      "detectedTimestamp": 1798539229000,
+      "directBuyUrl": "https://www.dealnews.com/Sanus-Height-Adjustable-Satellite-Bookshelf-Speaker-Stands-2-Pack-for-34-free-shipping/22548222.html?iref=rss-c142",
+      "specsSummary": "At Amazon, this Sanus speaker stand 2-pack drops to $34, a new all-time low. The stands adjust from 28\" to 38\" tall. Buy Now at Amazon Features Pair of stands that adjust in height from 28\" to 38\" without tools Holds sat...",
       "checkPriceLinks": [
         {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=KAMRUI%20Pinova%20P2%20Core%203%20Mini%20PC%20w%2F%2012GB%20RAM%20%26%20256GB%20SSD%20for%20w%2F%20%2B"
+          "uri": "https://www.google.com/search?tbm=shop&q=Sanus%20Height%20Adjustable%20Satellite%20%26%20Bookshelf%20Speaker%20Stands%202-Pack%20for%20%2B"
         }
       ],
       "groundingSources": [
         {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39"
+          "title": "DealNews Electronics",
+          "uri": "https://www.dealnews.com/Sanus-Height-Adjustable-Satellite-Bookshelf-Speaker-Stands-2-Pack-for-34-free-shipping/22548222.html?iref=rss-c142"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 37,
-      "seenAtPT": "Dec 28, 2026, 6:43:41 AM PST"
-    },
-    {
-      "id": "sd-laptop-1798465431000-msicyborgmax156144hzgami",
-      "title": "MSI Cyborg Max 15.6\" 144Hz Gaming Laptop, Intel Core 7 240H, NVIDIA GeForce RTX 5070, 16GB RAM, 512GB SSD (2026) $1249.00",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 1249,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 1,
-      "substanceScore": 41,
-      "retailer": "Walmart",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T13:43:51.000Z",
-      "detectedTimestamp": 1798465431000,
-      "directBuyUrl": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Walmart has MSI Cyborg Max 15.6\" 144Hz Gaming Laptop, Intel Core 7 240H, NVIDIA GeForce RTX 5070, 16GB RAM, 512GB SSD (2026) for $1249.00 + Free Shipping Model #: Cyborg 15 Max C2WG-444US Battery Type: Lithium-Polymer Gr...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20Cyborg%20Max%2015.6%22%20144Hz%20Gaming%20Laptop%2C%20Intel%20Core%207%20240H%2C%20NVIDIA%20GeForce%20RTX%205070%2C%2016GB"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 37,
-      "seenAtPT": "Dec 28, 2026, 5:43:51 AM PST"
-    },
-    {
-      "id": "sd-laptop-1798460116000-94999dellpro1616touchscr",
-      "title": "$949.99 Dell Pro 16 16\" Touchscreen Laptop Intel Core 7 Processor 16GB RAM 512GB SSD Backlit Keyboard BJs Wholesale Club",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 949.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 38,
-      "retailer": "BJ's",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T12:15:16.000Z",
-      "detectedTimestamp": 1798460116000,
-      "directBuyUrl": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.bjs.com/product/dell-...7-EALw_wcB https://www.bjs.com/product/dell-...7-EALw_wcB",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Dell%20Pro%2016%2016%22%20Touchscreen%20Laptop%20Intel%20Core%207%20Processor%2016GB%20RAM%20512GB%20SSD%20Backlit%20Keybo"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 37,
-      "seenAtPT": "Dec 28, 2026, 4:15:16 AM PST"
+      "hotCategory": "audio",
+      "hotScore": 30,
+      "seenAtPT": "Dec 29, 2026, 2:13:49 AM PST"
     },
     {
       "id": "sd-laptop-1798458817000-84999samsunggalaxybook61",
@@ -1513,8 +1613,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 39,
+      "upvoteScore": 4,
+      "substanceScore": 29,
       "retailer": "Best Buy",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20598612-849-99-samsung-galaxy-book6-16-ips-led-touch-screen-laptop-intel-core-ultra-7-355-16gb-ram-512gb-ssd-backlit-keyboard-gray?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1537,8 +1637,127 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 37,
+      "hotScore": 30,
       "seenAtPT": "Dec 28, 2026, 3:53:37 AM PST"
+    },
+    {
+      "id": "dealnews-computers-1798469021000-kamruipinovap2core3minip",
+      "title": "KAMRUI Pinova P2 Core 3 Mini PC w/ 12GB RAM & 256GB SSD for $340 w/ Prime + free shipping",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 340,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 25,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39",
+      "timeDetected": "2026-12-28T14:43:41.000Z",
+      "detectedTimestamp": 1798469021000,
+      "directBuyUrl": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39",
+      "specsSummary": "This KAMRUI Pinova P2 mini PC is $340 for Prime members. That's $103 below its 90-day average price on Amazon and $2 less than when we last covered it in October. It has an Intel Core 3 processor, 12GB of RAM, a 256GB SS...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=KAMRUI%20Pinova%20P2%20Core%203%20Mini%20PC%20w%2F%2012GB%20RAM%20%26%20256GB%20SSD%20for%20w%2F%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/KAMRUI-Pinova-P2-Core-3-Mini-PC-w-12-GB-RAM-256-GB-SSD-for-340-w-Prime-free-shipping/22545404.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 29,
+      "seenAtPT": "Dec 28, 2026, 6:43:41 AM PST"
+    },
+    {
+      "id": "sd-tv-1798467653000-380fsprimewootnewsamsung",
+      "title": "$380 FS PRIME WOOT (NEW) Samsung 32\" Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa",
+      "skuOrAsin": "",
+      "category": "tvs-monitors",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 380,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 1,
+      "substanceScore": 26,
+      "retailer": "Woot",
+      "sourceChannel": "Slickdeals TV search",
+      "sourceUrl": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T14:20:53.000Z",
+      "detectedTimestamp": 1798467653000,
+      "directBuyUrl": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://electronics.woo t.com/offe..._elec_14 _8 https://electronics.woot.com/offe..._elec_14_8",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=FS%20WOOT%20NEW%20Samsung%2032%22%20Class%20QLED%20The%20Frame%20LS03C%20Series%2C%20Quantum%20HDR%2C%20Art%20Mode%2C%20Anti-Ref"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals TV search",
+          "uri": "https://slickdeals.net/f/20599044-380-fs-prime-woot-new-samsung-32-class-qled-the-frame-ls03c-series-quantum-hdr-art-mode-anti-reflection-matte-display-slim-fit-wall-mount-included-smart-tv-w-alexa?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "tvs-monitors",
+      "hotScore": 29,
+      "seenAtPT": "Dec 28, 2026, 6:20:53 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798465431000-msicyborgmax156144hzgami",
+      "title": "MSI Cyborg Max 15.6\" 144Hz Gaming Laptop, Intel Core 7 240H, NVIDIA GeForce RTX 5070, 16GB RAM, 512GB SSD (2026) $1249.00",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 1249,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 1,
+      "substanceScore": 26,
+      "retailer": "Walmart",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T13:43:51.000Z",
+      "detectedTimestamp": 1798465431000,
+      "directBuyUrl": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Walmart has MSI Cyborg Max 15.6\" 144Hz Gaming Laptop, Intel Core 7 240H, NVIDIA GeForce RTX 5070, 16GB RAM, 512GB SSD (2026) for $1249.00 + Free Shipping Model #: Cyborg 15 Max C2WG-444US Battery Type: Lithium-Polymer Gr...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=MSI%20Cyborg%20Max%2015.6%22%20144Hz%20Gaming%20Laptop%2C%20Intel%20Core%207%20240H%2C%20NVIDIA%20GeForce%20RTX%205070%2C%2016GB"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20598912-msi-cyborg-max-15-6-144hz-gaming-laptop-intel-core-7-240h-nvidia-geforce-rtx-5070-16gb-ram-512gb-ssd-2026-1249-00?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 29,
+      "seenAtPT": "Dec 28, 2026, 5:43:51 AM PST"
     },
     {
       "id": "sd-laptop-1798465775000-lenovolegion5a153wqxga16",
@@ -1553,8 +1772,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": -8,
-      "substanceScore": 40,
+      "upvoteScore": -7,
+      "substanceScore": 25,
       "retailer": "Walmart",
       "sourceChannel": "Slickdeals laptop search",
       "sourceUrl": "https://slickdeals.net/f/20598927-lenovo-legion-5a-15-3-wqxga-165hz-oled-ryzen-7-253-rtx-5050-16gb-ddr5-512gb-ssd-1099-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1577,8 +1796,88 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "laptops-pcs",
-      "hotScore": 36,
+      "hotScore": 28,
       "seenAtPT": "Dec 28, 2026, 5:49:35 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798460116000-94999dellpro1616touchscr",
+      "title": "$949.99 Dell Pro 16 16\" Touchscreen Laptop Intel Core 7 Processor 16GB RAM 512GB SSD Backlit Keyboard BJs Wholesale Club",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 949.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 1,
+      "substanceScore": 26,
+      "retailer": "BJ's",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T12:15:16.000Z",
+      "detectedTimestamp": 1798460116000,
+      "directBuyUrl": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "https://www.bjs.com/product/dell-...7-EALw_wcB https://www.bjs.com/product/dell-...7-EALw_wcB",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Dell%20Pro%2016%2016%22%20Touchscreen%20Laptop%20Intel%20Core%207%20Processor%2016GB%20RAM%20512GB%20SSD%20Backlit%20Keybo"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20598648-949-99-dell-pro-16-16-touchscreen-laptop-intel-core-7-processor-16gb-ram-512gb-ssd-backlit-keyboard-bjs-wholesale-club?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 27,
+      "seenAtPT": "Dec 28, 2026, 4:15:16 AM PST"
+    },
+    {
+      "id": "sd-laptop-1798437639000-lenovoideapadslim315fhdi",
+      "title": "Lenovo IdeaPad Slim 3: 15\" FHD+ IPS Touch, Ryzen 7 8840HS, 16GB DDR5, 512GB SSD $599.99",
+      "skuOrAsin": "",
+      "category": "laptops-pcs",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 599.99,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "upvoteScore": 7,
+      "substanceScore": 32,
+      "retailer": "Lenovo",
+      "sourceChannel": "Slickdeals laptop search",
+      "sourceUrl": "https://slickdeals.net/f/20597667-lenovo-ideapad-slim-3-15-fhd-ips-touch-ryzen-7-8840hs-16gb-ddr5-512gb-ssd-599-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T06:00:39.000Z",
+      "detectedTimestamp": 1798437639000,
+      "directBuyUrl": "https://slickdeals.net/f/20597667-lenovo-ideapad-slim-3-15-fhd-ips-touch-ryzen-7-8840hs-16gb-ddr5-512gb-ssd-599-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "SPECS: [list][*]15.3\" FHD+ (1920x1200, WUXGA +) 16:10, 60Hz, 300-nits, 45% NTSC, Anti-glare, IPS Touch Display[*]AMD Ryzen 7 8840HS (8C / 16T, 3.3 / 5.1GHz, 8MB L2 / 16MB L3)[*]AMD Ryzen AI, up to 16 TOPS[*]Integrated AM...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20IdeaPad%20Slim%203%3A%2015%22%20FHD%2B%20IPS%20Touch%2C%20Ryzen%207%208840HS%2C%2016GB%20DDR5%2C%20512GB%20SSD"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "Slickdeals laptop search",
+          "uri": "https://slickdeals.net/f/20597667-lenovo-ideapad-slim-3-15-fhd-ips-touch-ryzen-7-8840hs-16gb-ddr5-512gb-ssd-599-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 27,
+      "seenAtPT": "Dec 27, 2026, 10:00:39 PM PST"
     },
     {
       "id": "dealnews-electronics-1798495499000-amazonechodotmaxsmartspe",
@@ -1593,7 +1892,7 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "substanceScore": 36,
+      "substanceScore": 15,
       "retailer": "Amazon",
       "sourceChannel": "DealNews Electronics",
       "sourceUrl": "https://www.dealnews.com/Amazon-Echo-Dot-Max-Smart-Speaker-Bundle-w-USB-C-Charging-Stand-for-84-free-shipping/22546014.html?iref=rss-c142",
@@ -1616,7 +1915,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 34,
+      "hotScore": 26,
       "seenAtPT": "Dec 28, 2026, 2:04:59 PM PST"
     },
     {
@@ -1632,8 +1931,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 30,
+      "upvoteScore": 4,
+      "substanceScore": 29,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20598003-854-99-49-samsung-odyssey-g93sc-dqhd-qd-oled-240hz-ultrawide-curved-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1664,7 +1963,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 34,
+      "hotScore": 26,
       "seenAtPT": "Dec 28, 2026, 12:26:37 AM PST"
     },
     {
@@ -1681,7 +1980,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 3,
-      "substanceScore": 29,
+      "substanceScore": 28,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals TV search",
       "sourceUrl": "https://slickdeals.net/f/20597916-panasonic-w85-series-2026-model-75-inch-qd-mini-led-4k-uhd-glare-free-ultra-google-tv-local-dimming-supreme-hdr10-699-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1704,7 +2003,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 34,
+      "hotScore": 25,
       "seenAtPT": "Dec 28, 2026, 12:16:00 AM PST"
     },
     {
@@ -1720,8 +2019,8 @@
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 1,
-      "substanceScore": 28,
+      "upvoteScore": 2,
+      "substanceScore": 27,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20598000-new-189-99-samsung-32-odyssey-g5-g55h-qhd-180hz-curved-gaming-monitor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1752,7 +2051,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 32,
+      "hotScore": 24,
       "seenAtPT": "Dec 28, 2026, 12:26:14 AM PST"
     },
     {
@@ -1769,7 +2068,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 0,
-      "substanceScore": 27,
+      "substanceScore": 25,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20598048-lg-32g650b-b-32-inch-ultragear-qhd-ips-300hz-1ms-usb-type-c-gaming-monitor-2560-x-1440-displayhdr-400-299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1792,48 +2091,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 31,
+      "hotScore": 23,
       "seenAtPT": "Dec 28, 2026, 12:33:32 AM PST"
-    },
-    {
-      "id": "sd-laptop-1798437612000-lenovoideapadslim3laptop",
-      "title": "Lenovo IdeaPad Slim 3 Laptop: Ryzen 7 8840HS, 15.3\" WUXGA Touch, 16GB DDR5, 512GB $599.99 + Free S&H",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 599.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 28,
-      "retailer": "Best Buy",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20597595-lenovo-ideapad-slim-3-laptop-ryzen-7-8840hs-15-3-wuxga-touch-16gb-ddr5-512gb-599-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T06:00:12.000Z",
-      "detectedTimestamp": 1798437612000,
-      "directBuyUrl": "https://slickdeals.net/f/20597595-lenovo-ideapad-slim-3-laptop-ryzen-7-8840hs-15-3-wuxga-touch-16gb-ddr5-512gb-599-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Best Buy [ bestbuy.com ] has Lenovo IdeaPad Slim 3 15.3\" 2k Touchscreen Laptop: Ryzen 7 8840HS 2023, 16GB Memory, 512GB Storage (Luna Grey, 83KA00BBUS) on sale for $599.99 . Shipping is free or select free store pickup w...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Lenovo%20IdeaPad%20Slim%203%20Laptop%3A%20Ryzen%207%208840HS%2C%2015.3%22%20WUXGA%20Touch%2C%2016GB%20DDR5%2C%20512GB%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20597595-lenovo-ideapad-slim-3-laptop-ryzen-7-8840hs-15-3-wuxga-touch-16gb-ddr5-512gb-599-99-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 31,
-      "seenAtPT": "Dec 27, 2026, 10:00:12 PM PST"
     },
     {
       "id": "sd-monitor-1798445148000-acerpredator27inqhd2560x",
@@ -1849,7 +2108,7 @@
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
       "upvoteScore": 0,
-      "substanceScore": 26,
+      "substanceScore": 25,
       "retailer": "Amazon",
       "sourceChannel": "Slickdeals monitor search",
       "sourceUrl": "https://slickdeals.net/f/20597877-acer-predator-27in-qhd-2560x1440-ips-360hz-gaming-monitor-xb273u-f5bmiiprx-0-5ms-nvidia-g-sync-2xhdmi-2-1-displayport-usb-hub-ergo-stand-speaker-for-324?utm_source=rss&utm_content=def&utm_medium=RSS2",
@@ -1880,56 +2139,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 30,
+      "hotScore": 22,
       "seenAtPT": "Dec 28, 2026, 12:05:48 AM PST"
-    },
-    {
-      "id": "sd-monitor-1798452393000-8690gigabyteg25f2a245fhd",
-      "title": "$86.90: GIGABYTE G25F2A 24.5\" FHD IPS Gaming Monitor, 240Hz, 1ms GTG, FreeSync Premium, Height & Tilt Adjustable at Amazon",
-      "skuOrAsin": "ASIN B0GTZTV7TP",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 86.9,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 5,
-      "substanceScore": 36,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-28T10:06:33.000Z",
-      "detectedTimestamp": 1798452393000,
-      "directBuyUrl": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon.com has GIGABYTE G25F2A 24.5\" SuperSpeed IPS FHD Gaming Monitor | Black, FHD 1920x1080, 240Hz, 1ms GTG, HDMI, DP, AMD Freesync Premium, Height and Tilt Adjustable for $86.90. Shipping is free. https://www.amazon.c...",
-      "checkPriceLinks": [
-        {
-          "label": "camelcamelcamel price history",
-          "uri": "https://camelcamelcamel.com/product/B0GTZTV7TP"
-        },
-        {
-          "label": "Keepa price history",
-          "uri": "https://keepa.com/#!product/1-B0GTZTV7TP"
-        },
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=%3A%20GIGABYTE%20G25F2A%2024.5%22%20FHD%20IPS%20Gaming%20Monitor%2C%20240Hz%2C%201ms%20GTG%2C%20FreeSync%20Premium%2C%20Height%20%26"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 27,
-      "seenAtPT": "Dec 28, 2026, 2:06:33 AM PST"
     },
     {
       "id": "sd-monitor-1798419579000-lg27inchultrafineu74kuhd",
@@ -1968,87 +2179,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 27,
+      "hotScore": 22,
       "seenAtPT": "Dec 27, 2026, 4:59:39 PM PST"
-    },
-    {
-      "id": "sd-monitor-1798376044000-200fsstaplesdell34wqhdle",
-      "title": "$200 FS Staples Dell 34\" WQHD LED 165Hz AMD FreeSync Curved Monitor, Adjustable,",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 200,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 9,
-      "substanceScore": 34,
-      "retailer": "Staples",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20594808-200-fs-staples-dell-34-wqhd-led-165hz-amd-freesync-curved-monitor-adjustable?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T12:54:04.000Z",
-      "detectedTimestamp": 1798376044000,
-      "directBuyUrl": "https://slickdeals.net/f/20594808-200-fs-staples-dell-34-wqhd-led-165hz-amd-freesync-curved-monitor-adjustable?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.staples.com/dell-27-f...t_24768193 https://www.staples.com/dell-27-f...t_24768193",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=FS%20Staples%20Dell%2034%22%20WQHD%20LED%20165Hz%20AMD%20FreeSync%20Curved%20Monitor%2C%20Adjustable%2C"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20594808-200-fs-staples-dell-34-wqhd-led-165hz-amd-freesync-curved-monitor-adjustable?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 27,
-      "seenAtPT": "Dec 27, 2026, 4:54:04 AM PST"
-    },
-    {
-      "id": "dealnews-computers-1798488514000-redragonk745hewiredhalle",
-      "title": "Redragon K745 HE Wired Hall-Effect Magnetic Rapid Trigger Gaming Keyboard for $47 + free shipping",
-      "skuOrAsin": "",
-      "category": "other-tech",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 47,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "substanceScore": 31,
-      "retailer": "Amazon",
-      "sourceChannel": "DealNews Computers",
-      "sourceUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39",
-      "timeDetected": "2026-12-28T20:08:34.000Z",
-      "detectedTimestamp": 1798488514000,
-      "directBuyUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39",
-      "specsSummary": "At Amazon, this Redragon K745 HE gaming keyboard is $23 off the regular price. The current price is also $20 below its 90-day average. Its magnetic Hall-effect switches have adjustable actuation settings and an 8,000Hz w...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming%20Keyboard%20for%20%2B"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "DealNews Computers",
-          "uri": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 24,
-      "seenAtPT": "Dec 28, 2026, 12:08:34 PM PST"
     },
     {
       "id": "sd-monitor-1798403116000-27aocgu27b364kuhdipsdual",
@@ -2087,128 +2219,56 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 21,
+      "hotScore": 20,
       "seenAtPT": "Dec 27, 2026, 12:25:16 PM PST"
     },
     {
-      "id": "sd-monitor-1798375955000-140fsstapleslg32curved10",
-      "title": "$140 FS STAPLES LG 32\" Curved 100Hz FHD LCD Monitor,",
-      "skuOrAsin": "",
+      "id": "sd-monitor-1798452393000-8690gigabyteg25f2a245fhd",
+      "title": "$86.90: GIGABYTE G25F2A 24.5\" FHD IPS Gaming Monitor, 240Hz, 1ms GTG, FreeSync Premium, Height & Tilt Adjustable at Amazon",
+      "skuOrAsin": "ASIN B0GTZTV7TP",
       "category": "tvs-monitors",
       "glitchType": "Deal (single price)",
       "isPossiblePriceError": false,
       "originalPrice": 0,
-      "glitchPrice": 140,
+      "glitchPrice": 86.9,
       "discountPercent": 0,
       "priceBasis": "none",
       "isVerifiedSinglePrice": true,
       "condition": "Unverified condition",
-      "upvoteScore": 3,
-      "substanceScore": 28,
-      "retailer": "Staples",
-      "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20594805-140-fs-staples-lg-32-curved-100hz-fhd-lcd-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T12:52:35.000Z",
-      "detectedTimestamp": 1798375955000,
-      "directBuyUrl": "https://slickdeals.net/f/20594805-140-fs-staples-lg-32-curved-100hz-fhd-lcd-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.staples.com/lg-32-cur...t_2461443 6 https://www.staples.com/lg-32-cur...t_24614436",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=FS%20STAPLES%20LG%2032%22%20Curved%20100Hz%20FHD%20LCD%20Monitor%2C"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20594805-140-fs-staples-lg-32-curved-100hz-fhd-lcd-monitor?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "tvs-monitors",
-      "hotScore": 21,
-      "seenAtPT": "Dec 27, 2026, 4:52:35 AM PST"
-    },
-    {
-      "id": "sd-laptop-1798407297000-hpomnibook3173inchlaptop",
-      "title": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home $558.99",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 558.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 0,
-      "substanceScore": 25,
+      "upvoteScore": 5,
+      "substanceScore": 30,
       "retailer": "Amazon",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20596350-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T21:34:57.000Z",
-      "detectedTimestamp": 1798407297000,
-      "directBuyUrl": "https://slickdeals.net/f/20596350-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225U, 8 GB RAM, 512 GB SSD, Intel Graphics, Windows 11 Home [ amazon.com ] $558.99 HP OmniBook 3 17.3 inch Laptop PC, Glaci...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=HP%20OmniBook%203%2017.3%20inch%20Laptop%20PC%2C%20Glacier%20Silver%2C%2017-dg0099nr%20FHD%20Display%2C%20Intel%20Core%20Ult"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20596350-hp-omnibook-3-17-3-inch-laptop-pc-glacier-silver-17-dg0099nr-fhd-display-intel-core-ultra-5-225u-8-gb-ram-512-gb-ssd-intel-graphics-windows-11-home-558-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 20,
-      "seenAtPT": "Dec 27, 2026, 1:34:57 PM PST"
-    },
-    {
-      "id": "sd-monitor-1798375763000-100fsstapleslg27ips100hz",
-      "title": "$100 FS STAPLES LG 27\" IPS 100Hz FHD LCD Monitor with AMD FreeSync Technology, Matte Black (",
-      "skuOrAsin": "",
-      "category": "tvs-monitors",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 100,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 27,
-      "retailer": "Staples",
       "sourceChannel": "Slickdeals monitor search",
-      "sourceUrl": "https://slickdeals.net/f/20594796-100-fs-staples-lg-27-ips-100hz-fhd-lcd-monitor-with-amd-freesync-technology-matte-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T12:49:23.000Z",
-      "detectedTimestamp": 1798375763000,
-      "directBuyUrl": "https://slickdeals.net/f/20594796-100-fs-staples-lg-27-ips-100hz-fhd-lcd-monitor-with-amd-freesync-technology-matte-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "https://www.staples.com/lg-27br40...?utili ty=Y https://www.staples.com/lg-27br40...?utility=Y",
+      "sourceUrl": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "timeDetected": "2026-12-28T10:06:33.000Z",
+      "detectedTimestamp": 1798452393000,
+      "directBuyUrl": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "specsSummary": "Amazon.com has GIGABYTE G25F2A 24.5\" SuperSpeed IPS FHD Gaming Monitor | Black, FHD 1920x1080, 240Hz, 1ms GTG, HDMI, DP, AMD Freesync Premium, Height and Tilt Adjustable for $86.90. Shipping is free. https://www.amazon.c...",
       "checkPriceLinks": [
         {
+          "label": "camelcamelcamel price history",
+          "uri": "https://camelcamelcamel.com/product/B0GTZTV7TP"
+        },
+        {
+          "label": "Keepa price history",
+          "uri": "https://keepa.com/#!product/1-B0GTZTV7TP"
+        },
+        {
           "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=FS%20STAPLES%20LG%2027%22%20IPS%20100Hz%20FHD%20LCD%20Monitor%20with%20AMD%20FreeSync%20Technology%2C%20Matte%20Black"
+          "uri": "https://www.google.com/search?tbm=shop&q=%3A%20GIGABYTE%20G25F2A%2024.5%22%20FHD%20IPS%20Gaming%20Monitor%2C%20240Hz%2C%201ms%20GTG%2C%20FreeSync%20Premium%2C%20Height%20%26"
         }
       ],
       "groundingSources": [
         {
           "title": "Slickdeals monitor search",
-          "uri": "https://slickdeals.net/f/20594796-100-fs-staples-lg-27-ips-100hz-fhd-lcd-monitor-with-amd-freesync-technology-matte-black?utm_source=rss&utm_content=def&utm_medium=RSS2"
+          "uri": "https://slickdeals.net/f/20598423-86-90-gigabyte-g25f2a-24-5-fhd-ips-gaming-monitor-240hz-1ms-gtg-freesync-premium-height-tilt-adjustable-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ],
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 20,
-      "seenAtPT": "Dec 27, 2026, 4:49:23 AM PST"
+      "hotScore": 19,
+      "seenAtPT": "Dec 28, 2026, 2:06:33 AM PST"
     },
     {
       "id": "sd-tv-1798403715000-newsamsungqledtheframels",
@@ -2247,7 +2307,7 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "tvs-monitors",
-      "hotScore": 19,
+      "hotScore": 18,
       "seenAtPT": "Dec 27, 2026, 12:35:15 PM PST"
     },
     {
@@ -2407,6 +2467,45 @@
       "seenAtPT": "Dec 26, 2026, 11:22:00 PM PST"
     },
     {
+      "id": "dealnews-computers-1798488514000-redragonk745hewiredhalle",
+      "title": "Redragon K745 HE Wired Hall-Effect Magnetic Rapid Trigger Gaming Keyboard for $47 + free shipping",
+      "skuOrAsin": "",
+      "category": "other-tech",
+      "glitchType": "Deal (single price)",
+      "isPossiblePriceError": false,
+      "originalPrice": 0,
+      "glitchPrice": 47,
+      "discountPercent": 0,
+      "priceBasis": "none",
+      "isVerifiedSinglePrice": true,
+      "condition": "Unverified condition",
+      "substanceScore": 10,
+      "retailer": "Amazon",
+      "sourceChannel": "DealNews Computers",
+      "sourceUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39",
+      "timeDetected": "2026-12-28T20:08:34.000Z",
+      "detectedTimestamp": 1798488514000,
+      "directBuyUrl": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39",
+      "specsSummary": "At Amazon, this Redragon K745 HE gaming keyboard is $23 off the regular price. The current price is also $20 below its 90-day average. Its magnetic Hall-effect switches have adjustable actuation settings and an 8,000Hz w...",
+      "checkPriceLinks": [
+        {
+          "label": "Google Shopping prices",
+          "uri": "https://www.google.com/search?tbm=shop&q=Redragon%20K745%20HE%20Wired%20Hall-Effect%20Magnetic%20Rapid%20Trigger%20Gaming%20Keyboard%20for%20%2B"
+        }
+      ],
+      "groundingSources": [
+        {
+          "title": "DealNews Computers",
+          "uri": "https://www.dealnews.com/Redragon-K745-HE-Wired-Hall-Effect-Magnetic-Rapid-Trigger-Gaming-Keyboard-for-47-free-shipping/22545875.html?iref=rss-c39"
+        }
+      ],
+      "isLiveGrounded": true,
+      "matchedRules": [],
+      "hotCategory": "laptops-pcs",
+      "hotScore": 16,
+      "seenAtPT": "Dec 28, 2026, 12:08:34 PM PST"
+    },
+    {
       "id": "sd-tv-1798430306000-legocreator3in1retrocame",
       "title": "LEGO Creator 3 in 1 Retro Camera Toy, Transforms to Retro Video Camera or to TV Set, 31147 $16",
       "skuOrAsin": "",
@@ -2443,54 +2542,8 @@
       "isLiveGrounded": true,
       "matchedRules": [],
       "hotCategory": "kids",
-      "hotScore": 13,
+      "hotScore": 5,
       "seenAtPT": "Dec 27, 2026, 7:58:26 PM PST"
-    },
-    {
-      "id": "sd-laptop-1798402685000-8in1ankerusbclaptopdocki",
-      "title": "8-in-1 Anker USB-C Laptop Docking Station (8 in 1【2 HDMI + Ethernet】) $25.99 w/ Coupon",
-      "skuOrAsin": "",
-      "category": "laptops-pcs",
-      "glitchType": "Deal (single price)",
-      "isPossiblePriceError": false,
-      "originalPrice": 0,
-      "glitchPrice": 25.99,
-      "discountPercent": 0,
-      "priceBasis": "none",
-      "isVerifiedSinglePrice": true,
-      "condition": "Unverified condition",
-      "upvoteScore": 2,
-      "substanceScore": 27,
-      "retailer": "Amazon",
-      "sourceChannel": "Slickdeals laptop search",
-      "sourceUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "timeDetected": "2026-12-27T20:18:05.000Z",
-      "detectedTimestamp": 1798402685000,
-      "directBuyUrl": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "specsSummary": "Amazon [ amazon.com ] has 8-in-1 Anker USB-C Laptop Docking Station (8 in 1【2 HDMI + Ethernet】) on sale for $39.99 - $14.00 off when you 'clip' the coupon [ amazon.com ] on the product page = $25.99 . Shipping is free w/...",
-      "checkPriceLinks": [
-        {
-          "label": "Google Shopping prices",
-          "uri": "https://www.google.com/search?tbm=shop&q=8-in-1%20Anker%20USB-C%20Laptop%20Docking%20Station%208%20in%201%E3%80%902%20HDMI%20%2B%20Ethernet%E3%80%91%20w%2F%20Coupon"
-        }
-      ],
-      "groundingSources": [
-        {
-          "title": "Slickdeals laptop search",
-          "uri": "https://slickdeals.net/f/20596053-8-in-1-anker-usb-c-laptop-docking-station-8-in-1-2-hdmi-ethernet-25-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ],
-      "isLiveGrounded": true,
-      "matchedRules": [
-        {
-          "ruleId": "tech-clearance",
-          "label": "Tech & Clearance",
-          "reason": "Laptop (not an accessory) at $25.99 ≤ $150"
-        }
-      ],
-      "hotCategory": "laptops-pcs",
-      "hotScore": 3,
-      "seenAtPT": "Dec 27, 2026, 12:18:05 PM PST"
     }
   ],
   "groundingUrls": [
@@ -2566,21 +2619,21 @@
       "url": "https://slickdeals.net/",
       "itemsFetched": 25,
       "dealsKept": 1,
-      "checkedAt": "2026-12-29T07:41:15.069Z",
+      "checkedAt": "2026-12-29T15:58:01.170Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-popular",
       "label": "Slickdeals Popular",
       "url": "https://slickdeals.net/deals/",
       "itemsFetched": 25,
-      "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.100Z",
+      "dealsKept": 1,
+      "checkedAt": "2026-12-29T15:58:01.199Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-price-mistake",
@@ -2588,10 +2641,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=price%20mistake&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.102Z",
+      "checkedAt": "2026-12-29T15:58:01.200Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-price-error",
@@ -2599,10 +2652,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=price%20error&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.103Z",
+      "checkedAt": "2026-12-29T15:58:01.201Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-glitch",
@@ -2610,43 +2663,43 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=glitch&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.104Z",
+      "checkedAt": "2026-12-29T15:58:01.201Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-tv",
       "label": "Slickdeals TV search",
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=tv&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
-      "dealsKept": 12,
-      "checkedAt": "2026-12-29T07:41:15.105Z",
+      "dealsKept": 10,
+      "checkedAt": "2026-12-29T15:58:01.202Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-laptop",
       "label": "Slickdeals laptop search",
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=laptop&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
-      "dealsKept": 11,
-      "checkedAt": "2026-12-29T07:41:15.106Z",
+      "dealsKept": 13,
+      "checkedAt": "2026-12-29T15:58:01.203Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-monitor",
       "label": "Slickdeals monitor search",
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=monitor&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
-      "dealsKept": 17,
-      "checkedAt": "2026-12-29T07:41:15.106Z",
+      "dealsKept": 15,
+      "checkedAt": "2026-12-29T15:58:01.203Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sd-gpu",
@@ -2654,10 +2707,10 @@
       "url": "https://slickdeals.net/newsearch.php?src=SearchBarV2&q=rtx%20graphics%20card&searcharea=deals&searchin=first&rss=1",
       "itemsFetched": 25,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.107Z",
+      "checkedAt": "2026-12-29T15:58:01.204Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "reddit-deals",
@@ -2665,11 +2718,11 @@
       "url": "https://www.reddit.com/r/buildapcsales+LaptopDeals+deals+PriceMistakes+glitchdeals/new/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.114Z",
+      "checkedAt": "2026-12-29T15:58:01.211Z",
       "state": "error",
       "httpStatus": 404,
       "message": "HTTP 404",
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "reddit-monitors",
@@ -2677,22 +2730,22 @@
       "url": "https://www.reddit.com/r/Monitors/new/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:18.622Z",
+      "checkedAt": "2026-12-29T15:58:04.753Z",
       "state": "rate-limited",
       "httpStatus": 429,
       "message": "HTTP 429 - rate limited by the site",
-      "checkedAtPT": "Dec 28, 2026, 11:41:18 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:04 AM PST"
     },
     {
       "id": "woot",
       "label": "Woot (computers + electronics)",
       "url": "https://www.woot.com/category/computers",
-      "itemsFetched": 6,
-      "dealsKept": 3,
-      "checkedAt": "2026-12-29T07:41:15.109Z",
+      "itemsFetched": 8,
+      "dealsKept": 4,
+      "checkedAt": "2026-12-29T15:58:01.206Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "sellout",
@@ -2700,10 +2753,10 @@
       "url": "https://sellout.woot.com/",
       "itemsFetched": 4,
       "dealsKept": 1,
-      "checkedAt": "2026-12-29T07:41:15.110Z",
+      "checkedAt": "2026-12-29T15:58:01.207Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "meh",
@@ -2711,21 +2764,21 @@
       "url": "https://meh.com/",
       "itemsFetched": 1,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.111Z",
+      "checkedAt": "2026-12-29T15:58:01.208Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "dealnews-electronics",
       "label": "DealNews Electronics",
       "url": "https://www.dealnews.com/c142/Electronics/?rss=1",
-      "itemsFetched": 26,
-      "dealsKept": 2,
-      "checkedAt": "2026-12-29T07:41:15.111Z",
+      "itemsFetched": 25,
+      "dealsKept": 4,
+      "checkedAt": "2026-12-29T15:58:01.208Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "dealnews-computers",
@@ -2733,10 +2786,10 @@
       "url": "https://www.dealnews.com/c39/Computers/?rss=1",
       "itemsFetched": 25,
       "dealsKept": 9,
-      "checkedAt": "2026-12-29T07:41:15.112Z",
+      "checkedAt": "2026-12-29T15:58:01.209Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "9to5toys",
@@ -2744,10 +2797,10 @@
       "url": "https://9to5toys.com/feed/",
       "itemsFetched": 50,
       "dealsKept": 2,
-      "checkedAt": "2026-12-29T07:41:15.113Z",
+      "checkedAt": "2026-12-29T15:58:01.209Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "techbargains",
@@ -2755,22 +2808,22 @@
       "url": "https://www.techbargains.com/",
       "itemsFetched": 0,
       "dealsKept": 0,
-      "checkedAt": "2026-12-29T07:41:15.113Z",
+      "checkedAt": "2026-12-29T15:58:01.210Z",
       "state": "blocked",
       "httpStatus": 403,
       "message": "HTTP 403 - site blocked this server",
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     },
     {
       "id": "bensbargains",
       "label": "Ben's Bargains",
       "url": "https://bensbargains.com/",
       "itemsFetched": 20,
-      "dealsKept": 1,
-      "checkedAt": "2026-12-29T07:41:15.113Z",
+      "dealsKept": 0,
+      "checkedAt": "2026-12-29T15:58:01.210Z",
       "state": "ok",
       "httpStatus": 200,
-      "checkedAtPT": "Dec 28, 2026, 11:41:15 PM PST"
+      "checkedAtPT": "Dec 29, 2026, 7:58:01 AM PST"
     }
   ],
   "xPosts": [],
@@ -2814,31 +2867,31 @@
       "uri": "https://x.com/dealzbro_"
     }
   ],
-  "rejectedCount": 152,
+  "rejectedCount": 161,
   "rejectionReasonCounts": [
     {
       "reason": "not tech",
-      "count": 88
+      "count": 91
     },
     {
       "reason": "does not match any watch rule",
-      "count": 27
+      "count": 32
     },
     {
       "reason": "multi-item roundup / sale event",
-      "count": 18
+      "count": 17
     },
     {
       "reason": "accessory under $100",
-      "count": 10
+      "count": 9
     },
     {
       "reason": "no item price found",
-      "count": 4
+      "count": 3
     },
     {
-      "reason": "subscription / license",
-      "count": 2
+      "reason": "coupon/discount only, no item price",
+      "count": 3
     },
     {
       "reason": "gift card",
@@ -2849,13 +2902,25 @@
       "count": 1
     },
     {
+      "reason": "price under $5",
+      "count": 1
+    },
+    {
+      "reason": "price range",
+      "count": 1
+    },
+    {
       "reason": "multiple prices without a clear was/now marker ($230, $218.5)",
+      "count": 1
+    },
+    {
+      "reason": "subscription / license",
       "count": 1
     }
   ],
-  "scanSummary": "2 watch-rule matches and 59 hot deals kept from 357 fetched posts across 16/19 working sources; 152 filtered out. 0 flagged as possible price errors.",
-  "scannedAt": "2026-12-29T07:41:15.069Z",
-  "scannedAtPT": "Dec 28, 2026, 11:41:15 PM PST",
+  "scanSummary": "2 watch-rule matches and 60 hot deals kept from 358 fetched posts across 16/19 working sources; 161 filtered out. 0 flagged as possible price errors.",
+  "scannedAt": "2026-12-29T15:58:01.170Z",
+  "scannedAtPT": "Dec 29, 2026, 7:58:01 AM PST",
   "trigger": "schedule",
   "scheduleNote": "GitHub Actions is asked every 5 minutes. GitHub often delays or drops those runs, so this time is when a run actually finished.",
   "queryExecuted": "Free RSS/JSON deal feeds (zero AI, no paid APIs)",

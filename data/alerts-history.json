@@ -1,5 +1,39 @@
 [
   {
+    "id": "woot-1798554617806-uminyipadpro11clearkeybo",
+    "fingerprint": "woot|114.99|uminyipadpro11clearkeyboardcase",
+    "title": "Uminy iPad Pro 11 Clear Keyboard Case",
+    "retailer": "Woot",
+    "store": "Woot",
+    "sourceChannel": "Woot",
+    "price": 114.99,
+    "was": 399.99,
+    "discountPercent": 71,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "kids",
+        "label": "Kids Watch",
+        "reason": "Kids/baby/girls item, 71% off a marked usual price of $399.99"
+      },
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "71% off a marked usual price of $399.99 (≥ 70% off, usual ≥ $100)"
+      }
+    ],
+    "ruleLabels": [
+      "Kids Watch",
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+    "sourceUrl": "https://computers.woot.com/offers/uminy-ipad-pro-11-clear-keyboard-case",
+    "triggeredAt": "2026-12-29T15:58:10.173Z",
+    "triggeredAtPT": "Dec 29, 2026, 7:58:10 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-laptop-1798521007000-141inchdopesplaytriplela",
     "fingerprint": "woot|85.99|141inchdopesplaytriplelaptopscreenextender8599",
     "title": "14.1-Inch Dopesplay Triple Laptop Screen Extender $85.99",
@@ -1369,34 +1403,6 @@
     "sourceUrl": "https://slickdeals.net/f/20548881-mackie-cr-stealthbar-desktop-soundbar-w-bluetooth-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-17T23:57:45.899Z",
     "triggeredAtPT": "Dec 17, 2026, 3:57:45 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-tv-1797506168000-battlestargalacticatheco",
-    "fingerprint": "apple|19.99|battlestargalacticathecompleteseries2005digitalhdtvshow1999viaappletv",
-    "title": "Battlestar Galactica: The Complete Series (2005) (Digital HD TV Show) $19.99 via AppleTV",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals TV search",
-    "price": 19.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $19.99 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=def&utm_medium=RSS2",
-    "triggeredAt": "2026-12-17T16:44:47.743Z",
-    "triggeredAtPT": "Dec 17, 2026, 8:44:47 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
