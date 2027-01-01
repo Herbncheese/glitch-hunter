@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-tv-1798806687000-nightgallerycompletetvse",
+    "fingerprint": "amazon|5.00|nightgallerycompletetvseries1972hddigital5amazonprimevideo",
+    "title": "Night Gallery Complete TV Series (1972) [HD Digital ] $5@ Amazon Prime Video",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 5,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $5.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-hd-digital-5-amazon-prime-video?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-hd-digital-5-amazon-prime-video?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2027-01-01T12:34:19.174Z",
+    "triggeredAtPT": "Jan 1, 2027, 4:34:19 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "dealnews-electronics-1798575045000-activenoisecancellingwir",
     "fingerprint": "amazon|40.00|activenoisecancellingwirelessearbudswearhookschargingcasefor40freeshipping",
     "title": "Active Noise Cancelling Wireless Earbuds w/ Earhooks & Charging Case for $40 + free shipping",
@@ -1375,34 +1403,6 @@
     "sourceUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
     "triggeredAt": "2026-12-18T04:15:38.262Z",
     "triggeredAtPT": "Dec 17, 2026, 8:15:38 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797545219000-lunarremasteredcollectio",
-    "fingerprint": "amazon|37.40|lunarremasteredcollectionnintendoswitch3740",
-    "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
-    "retailer": "Amazon",
-    "store": "Amazon",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 37.4,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $37.40 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-17T23:57:45.899Z",
-    "triggeredAtPT": "Dec 17, 2026, 3:57:45 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
