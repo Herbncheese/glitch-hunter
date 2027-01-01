@@ -1,225 +1,180 @@
 {
-  "count": 174,
-  "scannedAt": "2027-01-01T12:34:12.295Z",
-  "scannedAtPT": "Jan 1, 2027, 4:34:12 AM PST",
+  "count": 153,
+  "scannedAt": "2027-01-01T20:25:01.294Z",
+  "scannedAtPT": "Jan 1, 2027, 12:25:01 PM PST",
   "rejections": [
     {
-      "title": "45W 10000mAh Mokin Fast Charging Power Bank w/ Built-In Usb-C Cable (Pink) $14",
+      "title": "Racokky 3000mAh Rechargeable Magnetic Dimmable 360° LED Wall Light $6",
       "source": "Slickdeals Frontpage",
       "reason": "not tech"
     },
     {
-      "title": "153-Pc Milwaukee 1/4\", 3/8\" & 1/2\" Drive SAE/Metric Ratchet & Socket Mechanics Tools $349 + Free S&H",
+      "title": "3-Port wegear 100W GaN Slim Wall Charger w/ Foldable Plug (2x USB-C, 1x USB-A) $17",
       "source": "Slickdeals Frontpage",
       "reason": "not tech"
     },
     {
-      "title": "Osboo 550W 36V 7.5Ah Foldable Electric Scooter $108.55 + Free S&H",
+      "title": "2-pk ECO-WORTHY 195W N-Type 18BB Bifacial Monocrystalline Solar Panel $150.20 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "RYOBI ONE+ 18V Kit w/ 2.0 Ah + 4.0 Ah Batteries, Charger & 1/2\" Impact Wrench $89 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "Nintendo Switch 2 Console $434 + Free S&H",
       "source": "Slickdeals Frontpage",
       "reason": "does not match any watch rule"
     },
     {
-      "title": "DeWALT 20V MAX 1/2\" Brushless Drill/Driver + 2.0Ah Battery & Charger $99 + Free S&H",
+      "title": "DJI Mini 5 Pro 4K Drone $596.25 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "URLIFE E20 1000W Peak 48V 13Ah E-Bike w/ 20\" Fat Tires & Removable Battery $300.20 + Free S&H",
       "source": "Slickdeals Frontpage",
       "reason": "not tech"
     },
     {
-      "title": "Back to the Future: The Complete Trilogy (DVD) $10",
+      "title": "Costco Members: 65\" LG OLED evo AI 4K Smart TV + 5-Yr Warranty: C6 $1200, G5 $1300 + Free Delivery",
+      "source": "Slickdeals Frontpage",
+      "reason": "multiple prices without a clear was/now marker ($1200, $1300)"
+    },
+    {
+      "title": "DJI Osmo Pocket 3 Creator Combo (Global Int'l Version) $376.70 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "(Refurb) Lenovo IdeaPad Slim 5i Laptop: Intel Ultra 5 322, 16\" WUXGA Touch, 16GB RAM from $569 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "7.5' National Tree Company Kingswood Fir Slim Pre-Lit Artificial Christmas Tree $33 & More + Free S&H w/ Amazon Prime",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "20000mAh TALIX 190W Portable Power Bank w/ Built-In Retractable Cable $39 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "10000mAh TALIX 100W Portable Charger Power Bank w/ Built-In USB-C Cable $15.25",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "Rush - Power Windows (LP 200-gram Vinyl) $18",
       "source": "Slickdeals Frontpage",
       "reason": "movie / game / media"
     },
     {
-      "title": "Fanatical: Build Your Own Bundle (PC Digital Download): 10-Games $9, 3-Games $3",
+      "title": "Philips Norelco All-in-One 7000 22-in-1 Trimmer $54 + Free S&H",
       "source": "Slickdeals Frontpage",
       "reason": "not tech"
     },
     {
-      "title": "Fandango at Home End of Year Sale: Mr. Robot $20, Project Hail Mary (4K) $10 & More",
+      "title": "Banana Republic: Savings on Sale Styles Up to 60% Off + 20% Off + Free S&H on $50+",
       "source": "Slickdeals Frontpage",
-      "reason": "not tech"
+      "reason": "multi-item roundup / sale event"
     },
     {
-      "title": "Middle Earth: Shadow of War Definitive Edition (PC Digital Download) $2.60",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "DeWALT 20V Cordless Drill/Driver & Impact Kit w/ 2x 2.0Ah Batteries $149 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "Prime Members: Anker Nano 45W Smart Display USB-C Charger w/ USB-C Cable (White) $26 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "accessory under $100"
-    },
-    {
-      "title": "RYOBI ONE+ 18V Cordless Compact Glue Gun Kit w/ 1.5 Ah Battery & Charger $39.95 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "Costco Members: Mac Sports Double Camping Chair $40 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "Nike Women's 24.7 PerfectStretch Dri-FIT Shorts (2 Colors) $11.40 + Free S&H on $49+",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "70L adidas Terrex Xperior Expedition Duffel Bag (2 Colors) $63.75 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "RYOBI ONE+ 18V Compact Router + 2.0Ah Battery, 4.0Ah Battery & Charger $89 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "accessory under $100"
-    },
-    {
-      "title": "Suitisbest Leather Bands Compatible for Apple Watch (Various) $14",
+      "title": "45mm Bulova Men's Marine Star Series Chrono Watch (Two Tone Rose Gold/Blue Dial) $280 + Free S&H",
       "source": "Slickdeals Frontpage",
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Polaroid Now Gen3 I-Type Instant Camera (Pokémon Edition, Camera Only) $90 + Free S&H w/ Prime",
+      "title": "21-oz Estwing Fiberglass Sure Strike Framing Hammer + $10 Menards Rebate $14 (in-store purchase)",
       "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink $160 + Free S&H",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "Christmas Decor Clearance (Various): Faux Tabletop Christmas Tree w/ Ornaments $4.80 & More + Free S/H Orders $49+",
+      "source": "Slickdeals Frontpage",
+      "reason": "not tech"
+    },
+    {
+      "title": "5/$5 TSC Pick Up Tractor Supply 0.42L Mini Bucket, Red or White",
+      "source": "Slickdeals Popular",
+      "reason": "not tech"
+    },
+    {
+      "title": "[SnS] $19.70 or $17.63 | 12-Pack 11.5-Oz Premier Protein 30g High Protein Shake (Chocolate Peanut Butter) at Amazon ($1.64 each)",
+      "source": "Slickdeals Popular",
+      "reason": "not tech"
+    },
+    {
+      "title": "Eyliden Non-Electric Hand Push Manual Carpet Sweeper $9.99 + Free shipping w/ Prime or on 35+",
+      "source": "Slickdeals Popular",
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Slime Rancher (PC Digital Download) $2",
-      "source": "Slickdeals Frontpage",
+      "title": "$2.99: Sleeping Dogs: Definitive Edition @ Steam",
+      "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Tetris Effect: Connected (Switch Digital) $20",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "MOSA BEAR Undated A5 Budget Planner & Monthly Bill Organizer w/ Pockets (Green) $4",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "Costco Members: 10-Pc Pyrex Ultimate Glass Food Storage Set $40 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "4-Pk 12-Oz S'well Tempered Glass Nesting Prep Bowl Set (Vintage Pastels) $15",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "FlashForge Creator 5 Pro 3D Printer $517 + Free S&H",
-      "source": "Slickdeals Frontpage",
+      "title": "[Nintendo] MLB The Show 26 - Digital Deluxe Edition (Nintendo Switch Digital Download) - $9.99",
+      "source": "Slickdeals Popular",
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Gyroor G13 All-Terrain Hoverboard (Blue or Pink) $63 + Free S&H",
-      "source": "Slickdeals Frontpage",
-      "reason": "not tech"
-    },
-    {
-      "title": "5-Pack 32GB PNY Elite Class 10 UHS-I microSDHC Memory Cards $37.99 + Free Shipping",
+      "title": "Hallmark Christmas Ornaments Macys clearance $2.39",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Costco Members - Apple Watch Series 12 (GPS + Cellular) 46mm Case with Sport Band (Size M/L), 4 colors - $449.99 + $4.99 S/H",
-      "source": "Slickdeals Popular",
-      "reason": "multiple prices without a clear was/now marker ($449.99, $4.99)"
-    },
-    {
-      "title": "[Prime] Bedsure 35\"x22\" Chew-Resistant Dog Bed for Large Dogs (Black) $23 + Free Shipping",
+      "title": "Rhino Valley 2-3 Person 360° See-Through Pop-Up Hunting Blind (Camo) $59.99 + Free Shipping",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Wayne's World: 30th Anniversary (4K UHD + Digital) $11.02",
+      "title": "Great Wolf Lodge BOGO Free 1 Night Plus Stacks With YMMV Chase Offer of 15% Back on $100+ Spend",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Ryobi ONE+ 18V Starter Kit w/ 4.0Ah Battery, 2.0Ah Battery & Charger + FREE ONE+ Cordless Workshop Blower $89 + Free Shipping",
+      "title": "OUKITEL P1000 Plus 1800W 120V 1024Wh LiFePO4 Power Station w/ 3600W Surge & 100W USB-C $291 + Free Shipping",
+      "source": "Slickdeals Popular",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "3-Count Garnier Micellar Cleansing Reusable Microfiber Eco Pads $5.69 w/ S&S + Free Shipping w/ Prime or on $35+",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Target Circle 360 January 2027 Freebies",
+      "title": "135-Piece CRAFTSMAN Mechanic Tool Set w/ Case (CMMT12124) $89 + Free Shipping",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Columbia Men's Glennaker Lake II Packable Hooded Rain Jacket (Various Colors) $35 + Free Store Pickup at Macy's or Free Shipping on $39+",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "Harborsides Women's Memory Foam Loafer Flats (Various Sizes & Colors) $4.99",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "Takamine Guitars - 3 Models from $1462 + Free S/H",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "Costco - Sekkisei Emulsion Moisturizing Set $22.97 in store only YMMV",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "6-Pack 28-Oz Cento Organic Certified San Marzano Whole Peeled Tomatoes $16.21 w/ S&S",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "4-Piece Magic Bullet Personal Blender (MBR-0401WM) $19.97 + Free Shipping w/ Walmart+ or on $35+",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "20V MAX XR Lithium-Ion Cordless 1/2 in. Impact Wrench with 5.0 Ah Battery and Charger and free tool or hack",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "26.3\" x 16.1\" Sisal Cat Scratcher Lounge Bed w/ Solid Beech Wood Frame $14.99",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "Scarlet Skips - Digital PC Game (Steam) $2.49",
+      "title": "The Sting - 4K Ultra HD + Blu-ray + Digital [4K UHD] $13.32 Amazon.com",
       "source": "Slickdeals Popular",
       "reason": "movie / game / media"
     },
     {
-      "title": "Costco Members - Nike Men's Air Force 1 '07 Shoe - $69.99 + FS",
+      "title": "$1.99: Alan Wake Collector's Edition @ Steam (Base $1.49)",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "Insta360 Ace Pro 2 8K AI-Powered Action Camera w/ Dual Battery $311.79 + Free Shipping",
-      "source": "Slickdeals Popular",
-      "reason": "does not match any watch rule"
-    },
-    {
-      "title": "3-Pc Kikcoin Scalloped Bamboo Cutting Board Set w/ Stand & Juice Grooves $19.24 + Free Shipping w/ Prime or on $35+",
+      "title": "[NEW] $15.34 | Amazon Basics Cash Box with Lock Key, Money Organizer Tray, 11.81\" x 9.45\" x 3.54\", Black at Amazon",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
     {
-      "title": "50x70-In EDUJIN Wearable Heated Blanket Hoodie (Various Colors) $29.99",
-      "source": "Slickdeals Popular",
-      "reason": "not tech"
-    },
-    {
-      "title": "ECO-WORTHY 5.12kWh 48V 100Ah Wall Mount LiFePO4 Battery $652.43 + Free Shipping",
+      "title": "Insignia™ - Universal 3.5 mm to Bluetooth Audio Adapter $17.49",
       "source": "Slickdeals Popular",
       "reason": "not tech"
     },
@@ -234,9 +189,9 @@
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Insologic PEEK 250g $9.99",
-      "source": "Slickdeals \"price mistake\"",
-      "reason": "not tech"
+      "title": "THE INCREDIBLE BURT WONDERSTONE HD Starring Steve Carell, Jim Carrey, Steve Buscemi, Olivia Wilde, Prime Video & Apple TV Digital $1.99",
+      "source": "Slickdeals TV search",
+      "reason": "price under $5"
     },
     {
       "title": "Bestier 63\" LED Fireplace TV Stand w/ Storage Cabinets for TVs up to 70\" (Black/White Faux Marble) $249.99 + Free Shipping",
@@ -274,11 +229,6 @@
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Cowboy Bebop, Samurai Champloo or Paranoia Agent: The Complete Series (Digital HDX Anime TV Show) $5 Each via VUDU/Fandango at Home",
-      "source": "Slickdeals TV search",
-      "reason": "does not match any watch rule"
-    },
-    {
       "title": "Bestier - Fits up to 65\" TVs Gaming Entertainment Center with Adjustable Shelves for PS5 57\"TV Stand - Black Marble $99.99",
       "source": "Slickdeals TV search",
       "reason": "not tech"
@@ -294,8 +244,28 @@
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Resident Evil (2026) (4K UHD Digital, Movies Anywhere) - Amazon, Fandango & Apple TV $12.99",
-      "source": "Slickdeals TV search",
+      "title": "Dell - 15.3\" 2K Touchscreen Laptop - Intel Core 5 Series 3 2026 - 8GB, 512GB $600",
+      "source": "Slickdeals laptop search",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "HP - OmniBook X Flip 2-in-1 - 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 7 445 (2026) - 24GB, 1TB $1100",
+      "source": "Slickdeals laptop search",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "Lenovo - IdeaPad Slim 3i 17.3\" 2k Laptop - Core 3 Processor 304 (2026) - 8GB, 128GB $350",
+      "source": "Slickdeals laptop search",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "The North Face Men's Jester Pro Travel Backpack w/ 16\" Laptop Sleeve (3 Colors) $66 + Free Shipping",
+      "source": "Slickdeals laptop search",
+      "reason": "accessory under $100"
+    },
+    {
+      "title": "ASUS VivoBook S16: 16\" FHD+ IPS, Snapdragon X1 26 101, 8GB LPDDR5, 256GB SSD $399.99",
+      "source": "Slickdeals laptop search",
       "reason": "does not match any watch rule"
     },
     {
@@ -309,17 +279,7 @@
       "reason": "multiple prices without a clear was/now marker ($1000, $999.99)"
     },
     {
-      "title": "(Cert. Refurb) MSI Cyborg 15: 15.6\" FHD IPS 144Hz, Intel Core 7 240H, RTX 5060, 16GB DDR5, 1TB SSD $869.99",
-      "source": "Slickdeals laptop search",
-      "reason": "does not match any watch rule"
-    },
-    {
       "title": "(Cert. Refurb) MSI Cyborg 15: 15.6\" FHD IPS 144Hz, i5-13420H, RTX 5050, 16GB DDR5, 512GB SSD $699.99",
-      "source": "Slickdeals laptop search",
-      "reason": "does not match any watch rule"
-    },
-    {
-      "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti, 32GB DDR5, 1TB SSD $1849.99",
       "source": "Slickdeals laptop search",
       "reason": "does not match any watch rule"
     },
@@ -354,24 +314,9 @@
       "reason": "accessory under $100"
     },
     {
-      "title": "27L The North Face Vault Laptop Backpack (Anthracite Grey) $39.20 w/ Coupon",
-      "source": "Slickdeals laptop search",
-      "reason": "accessory under $100"
-    },
-    {
-      "title": "30L Quilted Duffle Bag w/ Wet Pocket & Laptop Sleeve (Various Colors) $9.99 + Free Shipping w/ Prime or on $35+",
-      "source": "Slickdeals laptop search",
-      "reason": "accessory under $100"
-    },
-    {
-      "title": "Champion Center Backpack w/ Padded Laptop Pocket (Various Colors) $12 + Free Shipping",
-      "source": "Slickdeals laptop search",
-      "reason": "accessory under $100"
-    },
-    {
-      "title": "ACEMAGIC RX16 Intel® Core™ Ultra X7 358H Flagship AI laptop 24GB LPDDR5 + 1TB SSD - $999",
-      "source": "Slickdeals laptop search",
-      "reason": "does not match any watch rule"
+      "title": "Samsung - 27\" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (DisplayPort, HDMI) - Black",
+      "source": "Slickdeals monitor search",
+      "reason": "no item price found"
     },
     {
       "title": "HelloBaby Baby Monitor No WiFi with Mount",
@@ -394,24 +339,9 @@
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Garmin Index BPM Smart Blood Pressure Monitor $149.99 + Free Shipping",
-      "source": "Slickdeals monitor search",
-      "reason": "not tech"
-    },
-    {
-      "title": "Automatic Upper Arm El Blood Pressure Monitor with 2 Cuffs $20.00",
-      "source": "Slickdeals monitor search",
-      "reason": "not tech"
-    },
-    {
-      "title": "Beurer BM92 Bluetooth Upper Arm Blood Pressure Monitor w/ Talking Function $33.24 + Free Shipping",
-      "source": "Slickdeals monitor search",
-      "reason": "not tech"
-    },
-    {
-      "title": "BESTEK Automatic Upper Arm Blood Pressure Monitor w/ 9\"-17\" Adjustable Cuff $14.99",
-      "source": "Slickdeals monitor search",
-      "reason": "not tech"
+      "title": "(Cert. Refurb) MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5090, 32GB DDR5, 1TB SSD, Win 11 Pro $2899.99",
+      "source": "Slickdeals GPU search",
+      "reason": "does not match any watch rule"
     },
     {
       "title": "GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466",
@@ -464,7 +394,122 @@
       "reason": "not tech"
     },
     {
-      "title": "Amazon Winter Sale: Up to 60% off + free shipping w/ Prime",
+      "title": "Belkin 108W 4-Port USB-C & USB-A Desktop Charging Station for $28 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "accessory under $100"
+    },
+    {
+      "title": "Insignia 65W 3-Port USB-C/USB Wall Charger for $18 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "UGREEN 2-in-1 Bluetooth 6.0 Airplane Transmitter & Receiver Adapter for $20 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "accessory under $100"
+    },
+    {
+      "title": "8-Outlet 4-USB Surge Protector Power Strip w/ 6-Foot Cord for $10 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "INIU Mini 10,000mAh 45W Portable Charger w/ USB-C Lanyard Cable for $30 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "GearGo 30-Amp RV Surge Protector w/ Circuit Analyzer for $30 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "GRENPRO Digital Indoor Thermometer & Humidity Meter for $5 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Digital Indoor Thermometer & Humidity Meter for $5 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "Refurb Unlocked Apple iPhone 17 Pro Max 256GB Smartphone for $984 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "Fitness Tracker w/ 24/7 Heart Rate Monitor, Blood Oxygen, & Sleep for $40 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Google Fitbit Edge Activity Tracker for $149 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Refurb Unlocked Samsung Galaxy Z Fold6 512GB Smartphone for $525 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "Open-Box Apple iPhone 16 Pro Max 256GB Smartphone for $669 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "does not match any watch rule"
+    },
+    {
+      "title": "15.6\" 1080p WiFi Digital Picture Frame w/ Frameo for $100 + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Best Buy Big-Screen 83\"+ TV Deals: Up to 62% off + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Best Buy New Year TV Deals: Up to 63% off + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Best Buy Half-Price (or Better) New Year Electronics Deals: At least 50% off everything + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Google Fitbit Tracker New Year Deals at Best Buy: Up to $30 off + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Insignia Charger & Adapter New Year Deals at Best Buy: Up to 60% off + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Hyper Tough 6-Foot 3-Outlet Indoor Extension Cord 5-Pack for $9 + free shipping w/ $35",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Magnetic Case for Google Pixel 10 Pro XL/9 Pro XL w/ Screen Protector for $9 + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Apple New Year Deals at Best Buy: Up to $250 off + free shipping",
+      "source": "DealNews Electronics",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "Meta AI Glasses at Amazon for $50 Amazon Gift Card for free + free shipping w/ Prime",
+      "source": "DealNews Electronics",
+      "reason": "not tech"
+    },
+    {
+      "title": "Best Buy New Year Tech Sale: Up to 66% off + free shipping",
       "source": "DealNews Electronics",
       "reason": "multi-item roundup / sale event"
     },
@@ -484,79 +529,19 @@
       "reason": "not tech"
     },
     {
-      "title": "UGREEN 15W 2-in-1 MagSafe-Compatible Wireless Charging Stand for $19 + free shipping w/ Prime",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "RIDGID 18V 2Ah, 4Ah, & 6Ah Lithium-Ion Battery & Charger Starter Kit for $129 + free shipping",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Fitbit Sense 2 Health & Fitness Smartwatch for $170 + free shipping",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Hostreat Stop-watt Household Current Regulator Device 6-Pack for $15 + free shipping w/ Prime",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Vivitar SnapShot 12MP 1080p Point & Shoot Digital Camera for $14 + free shipping",
-      "source": "DealNews Electronics",
+      "title": "14\" 1080p IPS Laptop Screen Extender for $70 + free shipping",
+      "source": "DealNews Computers",
       "reason": "does not match any watch rule"
     },
     {
-      "title": "EcoFlow 45W Retractable 3-in-1 Charger w/ USB-C Cable for $11 w/ Prime + free shipping w/ Prime",
-      "source": "DealNews Electronics",
+      "title": "Dell Pro 4-in-1 USB-C Travel Hub for $15 + free shipping",
+      "source": "DealNews Computers",
       "reason": "not tech"
     },
     {
-      "title": "Google Fitbit Air Screenless Activity Tracker for $90 + free shipping w/ Prime",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Fitbit Inspire 3 Health & Fitness Tracker for $69 + free shipping",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Mackie M-Caster Live Livestreaming Mixer for $30 + free shipping",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Anker Nano 45W Smart Display USB-C Charger for $26 w/ Prime + free shipping w/ Prime",
-      "source": "DealNews Electronics",
+      "title": "LISEN Aluminum 360° Rotating Tablet Stand for iPad for $10 + free shipping w/ Prime",
+      "source": "DealNews Computers",
       "reason": "accessory under $100"
-    },
-    {
-      "title": "Walmart Resold Flash Deals: Up to 65% off + free shipping w/ $35",
-      "source": "DealNews Electronics",
-      "reason": "multi-item roundup / sale event"
-    },
-    {
-      "title": "14-in-1 Surge Protector Power Strip w/ Extension Cord for $5 + free shipping w/ $25",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Metro by T-Mobile Free 5G Phones for All: Free w/ new line + free shipping",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Apple AirPods Pro 3 Wireless Earbuds w/ Active Noise Cancellation for $199 + free shipping w/ Prime",
-      "source": "DealNews Electronics",
-      "reason": "not tech"
-    },
-    {
-      "title": "Apple Watch Deals at Amazon: Up to 25% off + free shipping w/ Prime",
-      "source": "DealNews Electronics",
-      "reason": "multi-item roundup / sale event"
     },
     {
       "title": "HP Red Tag Laptop Sale: Up to 52% off + free shipping",
@@ -579,39 +564,9 @@
       "reason": "does not match any watch rule"
     },
     {
-      "title": "Drop The Lord of the Rings Fellowship Desk Mat for $11 + free shipping",
-      "source": "DealNews Computers",
-      "reason": "not tech"
-    },
-    {
-      "title": "Lenovo WL300 5-Button Bluetooth Silent Mouse for $10 + free shipping w/ Prime",
-      "source": "DealNews Computers",
-      "reason": "not tech"
-    },
-    {
-      "title": "Anker 2-in-1 USB-C SD Card Reader 2-Pack for $17 + free shipping w/ Prime",
-      "source": "DealNews Computers",
-      "reason": "not tech"
-    },
-    {
-      "title": "Anker 8-in-1 USB-C Hub w/ 4K HDMI & Ethernet for $39 + free shipping",
-      "source": "DealNews Computers",
-      "reason": "not tech"
-    },
-    {
-      "title": "Anker USB-C to USB-A Adapter 2-Pack for $10 + free shipping w/ Prime",
-      "source": "DealNews Computers",
-      "reason": "not tech"
-    },
-    {
-      "title": "Razer DeathAdder Essential Optical Gaming Mouse for $14 + free shipping w/ Prime",
-      "source": "DealNews Computers",
-      "reason": "does not match any watch rule"
-    },
-    {
-      "title": "8-Piece USB to USB-C Adapter Set for $2 + free shipping w/ $25",
-      "source": "DealNews Computers",
-      "reason": "not tech"
+      "title": "Amazon’s new Android Alexa Tablets just dropped back to all-time lows from $130 (Up to $160 off)",
+      "source": "9to5Toys",
+      "reason": "multi-item roundup / sale event"
     },
     {
       "title": "M6 Mac mini and Mac Studio hit best Amazon prices ever at up to $300 off to kick off 2027",
@@ -724,152 +679,92 @@
       "reason": "multi-item roundup / sale event"
     },
     {
-      "title": "Today’s Android app deals and freebies: Rogue Gambit, Dune, more",
-      "source": "9to5Toys",
-      "reason": "multi-item roundup / sale event"
-    },
-    {
-      "title": "EGO’s 24-inch two-stage cordless snow blower + 2x batteries hits $1,499 low, more at up to $200 off from $299",
-      "source": "9to5Toys",
-      "reason": "multi-item roundup / sale event"
-    },
-    {
-      "title": "Make up to 150 cuts with Greenworks’ 48V (24V x 2) 14-inch cordless chainsaw kit at $179 (Reg. $215)",
-      "source": "9to5Toys",
-      "reason": "not tech"
-    },
-    {
-      "title": "EGO’s 21-inch cordless Touch Drive lawn mower + 7.5Ah battery drops back to $599 2026 low at Amazon ($100 off)",
-      "source": "9to5Toys",
-      "reason": "not tech"
-    },
-    {
-      "title": "Twelve South AirFly Drive Wireless CarPlay & Android Auto Adapter now starts from $29",
-      "source": "9to5Toys",
-      "reason": "not tech"
-    },
-    {
-      "title": "Get even more functionality from Worx’s Aerocart with this firewood carrier attachment down at $33",
-      "source": "9to5Toys",
-      "reason": "not tech"
-    },
-    {
-      "title": "Today’s iOS app deals and freebies: Game of Thrones, Terraforming Mars, Labyrinth City, more",
-      "source": "9to5Toys",
-      "reason": "multi-item roundup / sale event"
-    },
-    {
-      "title": "Land a physical copy of the Zelda Ocarina of Time remake down at $60 or less",
-      "source": "9to5Toys",
-      "reason": "not tech"
-    },
-    {
-      "title": "Amazon’s new HomeView-style Echo Show 16 debuts at $155 off (All-time low)",
-      "source": "9to5Toys",
-      "reason": "coupon/discount only, no item price"
-    },
-    {
-      "title": "New Beats 360 ANC headphones with Black Knit Cushions drop back to all-time low at $100 off",
-      "source": "9to5Toys",
-      "reason": "coupon/discount only, no item price"
-    },
-    {
-      "title": "Up to 73% Off DASH Cookware, Cutlery & More + Extra $5 Off $25+ at Woot!",
+      "title": "Up to 60% off Everything + Extra 50% off at Banana Republic Factory",
       "source": "Ben's Bargains",
       "reason": "multi-item roundup / sale event"
     },
     {
-      "title": "10\" Amazon Basics Locking Adjustable Wrench $11 at Amazon",
+      "title": "20-Pack Art3d 12\" x 24\" Acoustic Wood Slat Wall Panels $96 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "4-Pack Amazon Basics Smart BR30 LED Light Bulbs $11 at Amazon",
+      "title": "Ergodyne 8045X Hi Vis Safety Vest $4.78 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "48oz Bissell Deep Clean Pro 4X Concentrated Carpet Shampoo $15 at Amazon",
+      "title": "KAVAZ Smart App-Controlled Cocktail Maker $20 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "5-Pack 32GB PNY Elite Class 10 UHS-I microSDHC Memory Cards $38 at Amazon",
+      "title": "Purple Dragon Hand Forged Fixed Blade Knife w/ Leather Sheath $33 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "6-Pack Amazon Basics Drain Clog Remover $5.82 at Amazon",
+      "title": "Miele Classic C1 Pure Suction Bagged Canister Vacuum $275 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "8-Piece Amazon Basics Wood Carving Chisel Set with Honing Guide $16 at Amazon",
-      "source": "Ben's Bargains",
-      "reason": "news / discussion post"
-    },
-    {
-      "title": "Furinno Andrey End Table w/ USB-C Charging Station $18 at Amazon",
+      "title": "8-Pack Quartet 12\" x 12\" Natural Cork Bulletin Board Tiles $8.99 at Computers.woot!",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "Amazon Basics 29-Piece Precision Hobby Knife Set $7.34 at Amazon",
+      "title": "1oz Winco Stainless Steel Solid Food Portioner $1.98 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "5-Pack 7.5oz Kettle Brand Krinkle Cut Potato Chips $14 at Amazon",
-      "source": "Ben's Bargains",
-      "reason": "not tech"
-    },
-    {
-      "title": "tchdio 17\" x 29\" Mud Dirt Trapper Non-Slip Mesh Front Door Mat $9.99 at Amazon",
-      "source": "Ben's Bargains",
-      "reason": "not tech"
-    },
-    {
-      "title": "Leagend Permanent Mount 700A Super Capacitor Jump Starter $100 at Amazon",
-      "source": "Ben's Bargains",
-      "reason": "not tech"
-    },
-    {
-      "title": "Aergiatech 10-Port Portable USB-C GaN Charging Station with 120W Output $17 at Amazon",
-      "source": "Ben's Bargains",
-      "reason": "not tech"
-    },
-    {
-      "title": "Up to 78% off Appliance Sale at Amazon",
+      "title": "Up to 85% off Clearance Items + Extra 15% off at Old Navy",
       "source": "Ben's Bargains",
       "reason": "multi-item roundup / sale event"
     },
     {
-      "title": "5.22oz McCormick Signature Chili Garlic Seasoning $2.33 at Amazon",
+      "title": "Amazon Basics Under-Sink Water Filter System $30 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "12-Pack 12oz Liquid Death Iced Tea $8.91 at Amazon",
+      "title": "Eyliden Non-Electric Hand Push Manual Carpet Sweeper $9.99 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "Hatch Chili Company Organic Sauce Enchlda (Red Mild, 15oz) $3.03 at Amazon",
+      "title": "Up to 80% off The North Face Apparel & More at Amazon",
+      "source": "Ben's Bargains",
+      "reason": "multi-item roundup / sale event"
+    },
+    {
+      "title": "2-Pack 5.64oz Catfit 10-in-1 Mushroom Instant Coffee Powder $14 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "4-Pack Cheerios Heart Healthy Gluten Free Breakfast Cereal (Family Size, 18oz each) $12 at Amazon",
+      "title": "Eyliden 360 Swivel Sweeper Mop w/ 36 Disposable Dry & Wet Cloths $9.99 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "2-Pack Fyallaso Rechargeable Hand Warmers w/ LED Display $6.99 at Amazon",
+      "title": "200' VOZUJI Outdoor Dimmable LED String Lights $20 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     },
     {
-      "title": "9.5oz McCormick Grill Mates Sweet & Smoky Rub $5.03 at Amazon",
+      "title": "Lifewit 12-Can 9L Medium Lunch Bag $4.95 at Amazon",
+      "source": "Ben's Bargains",
+      "reason": "not tech"
+    },
+    {
+      "title": "3-Count Garnier Micellar Cleansing Reusable Microfiber Eco Pads $5.69 at Amazon",
+      "source": "Ben's Bargains",
+      "reason": "not tech"
+    },
+    {
+      "title": "Google Fitbit Air Special Edition Stephen Curry Screenless Tracker $100 at Amazon",
       "source": "Ben's Bargains",
       "reason": "not tech"
     }

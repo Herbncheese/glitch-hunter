@@ -1,5 +1,117 @@
 [
   {
+    "id": "bensbargains-1798830840000-intelcoreultra510coredes",
+    "fingerprint": "amazon|80.00|intelcoreultra510coredesktopprocessor225f80atamazon",
+    "title": "Intel Core Ultra 5 10-Core Desktop Processor 225F $80 at Amazon",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Ben's Bargains",
+    "price": 80,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $80.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://bensbargains.com/bargain/intel-core-ultra-5-10-core-desktop-processor-225f-1109816/#rss",
+    "sourceUrl": "https://bensbargains.com/bargain/intel-core-ultra-5-10-core-desktop-processor-225f-1109816/#rss",
+    "triggeredAt": "2027-01-01T20:25:08.274Z",
+    "triggeredAtPT": "Jan 1, 2027, 12:25:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "dealnews-computers-1798832910000-intelcoreultra5225f10cor",
+    "fingerprint": "amazon|80.00|intelcoreultra5225f10coredesktopprocessorfor80freeshipping",
+    "title": "Intel Core Ultra 5 225F 10-Core Desktop Processor for $80 + free shipping",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "DealNews Computers",
+    "price": 80,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $80.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://www.dealnews.com/Intel-Core-Ultra-5-225-F-10-Core-Desktop-Processor-for-80-free-shipping/22557322.html?iref=rss-c39",
+    "sourceUrl": "https://www.dealnews.com/Intel-Core-Ultra-5-225-F-10-Core-Desktop-Processor-for-80-free-shipping/22557322.html?iref=rss-c39",
+    "triggeredAt": "2027-01-01T20:25:08.274Z",
+    "triggeredAtPT": "Jan 1, 2027, 12:25:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-tv-1798806687000-nightgallerycompletetvse",
+    "fingerprint": "amazon|5.00|nightgallerycompletetvseries1972sddigital5amazonprimevideo",
+    "title": "Night Gallery Complete TV Series (1972) [SD Digital ] $5@ Amazon Prime Video",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals TV search",
+    "price": 5,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $5.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-sd-digital-5-amazon-prime-video?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-sd-digital-5-amazon-prime-video?utm_source=rss&utm_content=def&utm_medium=RSS2",
+    "triggeredAt": "2027-01-01T20:25:08.274Z",
+    "triggeredAtPT": "Jan 1, 2027, 12:25:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
+    "id": "sd-frontpage-1798829048000-intelcoreultra5225fdeskt",
+    "fingerprint": "amazon|80.00|intelcoreultra5225fdesktopprocessor80freesh",
+    "title": "Intel Core Ultra 5 225F Desktop Processor $80 + Free S&H",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 80,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "Desktop (not an accessory) at $80.00 ≤ $150"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20614086-intel-core-ultra-5-225f-desktop-processor-81-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20614086-intel-core-ultra-5-225f-desktop-processor-81-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2027-01-01T20:25:08.274Z",
+    "triggeredAtPT": "Jan 1, 2027, 12:25:08 PM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "sd-tv-1798806687000-nightgallerycompletetvse",
     "fingerprint": "amazon|5.00|nightgallerycompletetvseries1972hddigital5amazonprimevideo",
     "title": "Night Gallery Complete TV Series (1972) [HD Digital ] $5@ Amazon Prime Video",
@@ -1291,118 +1403,6 @@
     "sourceUrl": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
     "triggeredAt": "2026-12-18T10:37:28.641Z",
     "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797582395000-blacksailsthecompleteser",
-    "fingerprint": "apple|10.00|blacksailsthecompleteseries2014digitalhdtvshow10",
-    "title": "Black Sails: The Complete Series (2014) (Digital HD TV Show) $10",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 10,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $10.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20547312-black-sails-complete-series-hd-digital-10-fandango-apple-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20547312-black-sails-complete-series-hd-digital-10-fandango-apple-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-18T10:37:28.641Z",
-    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797580945000-battlestargalacticatheco",
-    "fingerprint": "apple|20.00|battlestargalacticathecompleteseriesdigitalhdtvshow20",
-    "title": "Battlestar Galactica: The Complete Series (Digital HD TV Show) $20",
-    "retailer": "Apple",
-    "store": "Apple",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 20,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "TV at $20.00 ≤ $100"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-18T10:37:28.641Z",
-    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-popular-1797553041000-starwarsknightsoftheoldr",
-    "fingerprint": "nintendo|5.99|starwarsknightsoftheoldrepublicnintendoswitch599nintendo",
-    "title": "STAR WARS: Knights of the Old Republic (Nintendo Switch) - $5.99 @ Nintendo",
-    "retailer": "Nintendo",
-    "store": "Nintendo",
-    "sourceChannel": "Slickdeals Popular",
-    "price": 5.99,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Nintendo Switch at $5.99 < $275"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20551224-star-wars-knights-of-the-old-republic-nintendo-switch-5-99-nintendo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20551224-star-wars-knights-of-the-old-republic-nintendo-switch-5-99-nintendo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "triggeredAt": "2026-12-18T04:15:38.262Z",
-    "triggeredAtPT": "Dec 17, 2026, 8:15:38 PM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "dealnews-electronics-1797554004000-mackiecrxseriesstealthba",
-    "fingerprint": "bhphoto|30.00|mackiecrxseriesstealthbardesktoppcsoundbarfor30freeshipping",
-    "title": "Mackie CR-X Series StealthBar Desktop PC Soundbar for $30 + free shipping",
-    "retailer": "B&H Photo",
-    "store": "B&H Photo",
-    "sourceChannel": "DealNews Electronics",
-    "price": 30,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "tech-clearance",
-        "label": "Tech & Clearance",
-        "reason": "Desktop (not an accessory) at $30.00 ≤ $150"
-      }
-    ],
-    "ruleLabels": [
-      "Tech & Clearance"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
-    "sourceUrl": "https://www.dealnews.com/products/Mackie/Mackie-CR-X-Series-Stealth-Bar-Desktop-PC-Soundbar/402566.html?iref=rss-c142",
-    "triggeredAt": "2026-12-18T04:15:38.262Z",
-    "triggeredAtPT": "Dec 17, 2026, 8:15:38 PM PST",
     "discordStatus": "no-webhook"
   }
 ]
