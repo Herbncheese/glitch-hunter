@@ -1,5 +1,33 @@
 [
   {
+    "id": "sd-frontpage-1798883940000-nightgallerythecompletes",
+    "fingerprint": "amazon|5.00|nightgallerythecompleteseriesdigitalsdtvshow5",
+    "title": "Night Gallery: The Complete Series (Digital SD TV Show) $5",
+    "retailer": "Amazon",
+    "store": "Amazon",
+    "sourceChannel": "Slickdeals Frontpage",
+    "price": 5,
+    "was": 0,
+    "discountPercent": 0,
+    "condition": "Unverified condition",
+    "rules": [
+      {
+        "ruleId": "tech-clearance",
+        "label": "Tech & Clearance",
+        "reason": "TV at $5.00 ≤ $100"
+      }
+    ],
+    "ruleLabels": [
+      "Tech & Clearance"
+    ],
+    "isPossiblePriceError": false,
+    "directBuyUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-sd-digital-5-amazon-prime-video?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "sourceUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-sd-digital-5-amazon-prime-video?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "triggeredAt": "2027-01-02T15:15:24.072Z",
+    "triggeredAtPT": "Jan 2, 2027, 7:15:24 AM PST",
+    "discordStatus": "no-webhook"
+  },
+  {
     "id": "bensbargains-1798830840000-intelcoreultra510coredes",
     "fingerprint": "amazon|80.00|intelcoreultra510coredesktopprocessor225f80atamazon",
     "title": "Intel Core Ultra 5 10-Core Desktop Processor 225F $80 at Amazon",
@@ -1375,34 +1403,6 @@
     "sourceUrl": "https://slickdeals.net/f/20555043-call-of-duty-modern-warfare-4-xbox-series-x-or-switch-2-39-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
     "triggeredAt": "2026-12-18T16:29:29.077Z",
     "triggeredAtPT": "Dec 18, 2026, 8:29:29 AM PST",
-    "discordStatus": "no-webhook"
-  },
-  {
-    "id": "sd-frontpage-1797583975000-callofdutymodernwarfare4",
-    "fingerprint": "bestbuy|40.00|callofdutymodernwarfare4ps5xboxseriesxornintendoswitch240freesh",
-    "title": "Call of Duty: Modern Warfare 4 (PS5, Xbox Series X or Nintendo Switch 2) $40 + Free S&H",
-    "retailer": "Best Buy",
-    "store": "Best Buy",
-    "sourceChannel": "Slickdeals Frontpage",
-    "price": 40,
-    "was": 0,
-    "discountPercent": 0,
-    "condition": "Unverified condition",
-    "rules": [
-      {
-        "ruleId": "christmas-2026",
-        "label": "Christmas 2026 Watch",
-        "reason": "Switch 2 at $40.00 < $499"
-      }
-    ],
-    "ruleLabels": [
-      "Christmas 2026 Watch"
-    ],
-    "isPossiblePriceError": false,
-    "directBuyUrl": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "sourceUrl": "https://slickdeals.net/f/20552250-call-of-duty-modern-warfare-4-ps5-xbox-series-x-or-nintendo-switch-2-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "triggeredAt": "2026-12-18T10:37:28.641Z",
-    "triggeredAtPT": "Dec 18, 2026, 2:37:28 AM PST",
     "discordStatus": "no-webhook"
   }
 ]
